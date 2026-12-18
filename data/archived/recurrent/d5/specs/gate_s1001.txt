@@ -1,0 +1,4 @@
+off:NONE:pyr_synaptic_gain_loss:0.4481:s1001
+md1const:/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/tables/pyr_synaptic_gain_loss_s1001_md1const.npz:pyr_synaptic_gain_loss:0.4481:s1001
+intact_off:NONE::0:s1001
+intact_md1const:/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/tables/pyr_synaptic_gain_loss_s1001_md1const.npz::0:s1001

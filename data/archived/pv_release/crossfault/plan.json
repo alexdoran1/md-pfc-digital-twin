@@ -1,0 +1,337 @@
+{
+  "A8_PAIRED_HARM_20261124": {
+    "roster": {
+      "s1001": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt",
+        "checkpoint_sha256": "49f7f121edeec20a54c68647cf321a794f1d42bacaf9ba1029b7b4b61d0c2b04",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.5948
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.4481
+          }
+        }
+      },
+      "s1003": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231640_G3_s1003/checkpoint_E13.pt",
+        "checkpoint_sha256": "b20dab19a6d9c8a7aacc2b5172ca09acc740399497a20bd7f3bd12346417bd05",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.7141
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.2581
+          }
+        }
+      },
+      "s1011": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121549_G3_s1011/checkpoint_E13.pt",
+        "checkpoint_sha256": "273c8e77033b82b628ac717d0246792d416018d3096bcbde3c3d3cc36e3355ba",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.5269
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.6963
+          }
+        }
+      },
+      "s1012": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121634_G3_s1012/checkpoint_E13.pt",
+        "checkpoint_sha256": "47e07fcb2bfd7c23464332a3aeb11be37631163130a804be287a1a531d8f4d64",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.1585
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.3851
+          }
+        }
+      },
+      "s1013": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_193833_G3_s1013/checkpoint_E13.pt",
+        "checkpoint_sha256": "51bc5e9cde23a7d119be398a88340c490482200c01723866f789b90582007b26",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.8
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.6254
+          }
+        }
+      },
+      "s1014": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_231755_G3_s1014/checkpoint_E13.pt",
+        "checkpoint_sha256": "d2db4e0137bbfca6645e7432aec637ad019a581a550557d1105d66565149b857",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.0957
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.439
+          }
+        }
+      },
+      "s1015": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_030207_G3_s1015/checkpoint_E13.pt",
+        "checkpoint_sha256": "a1292b48127c2eca16db6f55cc84e9ad031333bab4b057c5f5ef70ff2f688659",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.1616
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.2957
+          }
+        }
+      },
+      "s1016": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_064554_G3_s1016/checkpoint_E13.pt",
+        "checkpoint_sha256": "b946a6559e0b816cce58b78c5ede91bb60fae4b5cceafcdb49a655da7103e8ae",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.4001
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.5789
+          }
+        }
+      },
+      "s1017": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_102832_G3_s1017/checkpoint_E13.pt",
+        "checkpoint_sha256": "4d96210d0780b8069c5278134a9e84483cee5ad73412d7597dd255fa45204ed9",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.1802
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.6385
+          }
+        }
+      },
+      "s1018": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_141201_G3_s1018/checkpoint_E13.pt",
+        "checkpoint_sha256": "06ca1fc54c5e0d1915a6d9095b7af375a5ba09dbb47d34d474aa1eb02ad02376",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.8
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.5211
+          }
+        }
+      },
+      "s1019": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_175455_G3_s1019/checkpoint_E14.pt",
+        "checkpoint_sha256": "602e286ea15dc3444b2483d5146c52cfa7abb6ae124b3c364208b5df7c45e2c5",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.5827
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.1932
+          }
+        }
+      },
+      "s1020": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_213947_G3_s1020/checkpoint_E13.pt",
+        "checkpoint_sha256": "645566e698f5270d0a8e55e45cc3dd62262790119363cd96cfaa727ad3d1d30a",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.2134
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.293
+          }
+        }
+      },
+      "s1021": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_012454_G3_s1021/checkpoint_E13.pt",
+        "checkpoint_sha256": "12b48e5087194196f404bc85ddb4eba83992ef1735fea39d6fa49401b2b6f777",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.2328
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.2954
+          }
+        }
+      },
+      "s1023": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_085345_G3_s1023/checkpoint_E13.pt",
+        "checkpoint_sha256": "b5df1eb4d0fa45ea379d97a8070984cb145e0e6cda0ccbefec922783198845d2",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.8
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.4535
+          }
+        }
+      },
+      "s456": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_031525_G3_s456/checkpoint_E13.pt",
+        "checkpoint_sha256": "5b0b0bea80160517ab59aff6d8f44a9f0cc627fb3d6f09766941cd29b7441dc2",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.1825
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.4989
+          }
+        }
+      },
+      "s7": {
+        "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_111102_G3_s7/checkpoint_E13.pt",
+        "checkpoint_sha256": "ce648bae130bb9ff1fc30c0f23a95e9cd0050586f035a86f6b5a08b7cfba1598",
+        "states": {
+          "healthy": {
+            "fault": "",
+            "severity": 0
+          },
+          "pv_output_hypo": {
+            "fault": "pv_output_hypo",
+            "severity": 0.8
+          },
+          "pyr_synaptic_gain_loss": {
+            "fault": "pyr_synaptic_gain_loss",
+            "severity": 0.331
+          }
+        }
+      }
+    }
+  },
+  "scale": {
+    "s1001": "0.189",
+    "s1003": "0.1877",
+    "s1011": "0.1871",
+    "s1012": "0.1882",
+    "s1013": "0.1846",
+    "s1014": "0.1893",
+    "s1015": "0.1896",
+    "s1016": "0.1888",
+    "s1017": "0.1891",
+    "s1018": "0.1856",
+    "s1019": "0.1905",
+    "s1020": "0.1888",
+    "s1021": "0.1891",
+    "s1023": "0.183",
+    "s456": "0.1896",
+    "s7": "0.1812"
+  },
+  "pv_choice": {
+    "s1001": "R1",
+    "s1003": "R2",
+    "s1011": "R0p25",
+    "s1012": "R2",
+    "s1013": "R2",
+    "s1014": "R1",
+    "s1015": "R1",
+    "s1016": "R1",
+    "s1017": "R1",
+    "s1018": "W",
+    "s1019": "R0p25",
+    "s1020": "R1",
+    "s1021": "R1",
+    "s1023": "R2",
+    "s456": "R1",
+    "s7": "R2"
+  },
+  "coherence": 0.65,
+  "seed0": 97636000,
+  "created_unix": 1795674940.7746322,
+  "grid_sha256": "06add11158d85ab43ff97da42dcd5a8a17df5a6fc45a4c20dd5600824d058a7d",
+  "c42_roster_sha256": "56f3f3890d02fd8a2db62ec92e01fb5ca61f87a56f6adb4ef3f6ad48928ccf32",
+  "launcher_sha256": "d748b06d27ea983147f499351f638b5909ecbe61343f6bb3929c1fd0bb51a433",
+  "driver_sha256": "649655adba306ba68a6a59423219b9d8313d4423180cf58506cfe97520942652"
+}

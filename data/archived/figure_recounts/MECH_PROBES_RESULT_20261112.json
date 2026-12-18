@@ -1,0 +1,555 @@
+{
+ "prereg": "PREREG_MECHANISM_PROBES_20261112 8bbd6c63 + amend1 582ad870 + amend2 a79e3120 + amend3 (see files)",
+ "s16": {
+  "p_e_ratio": {
+   "per_net": [
+    1.127,
+    1.268,
+    1.01,
+    1.165,
+    2.196,
+    1.074
+   ],
+   "median": 1.1458802406834503,
+   "n_below1": 0
+  },
+  "p_all_ratio": {
+   "per_net": [
+    1.082,
+    1.077,
+    1.177,
+    1.099,
+    1.095,
+    1.169
+   ],
+   "median": 1.09665995912421,
+   "n_below1": 0
+  },
+  "v4_e_ratio": {
+   "per_net": [
+    1.353,
+    1.904,
+    1.337,
+    1.136,
+    1.841,
+    1.078
+   ],
+   "median": 1.3450282301291354,
+   "n_below1": 0
+  },
+  "v4_all_ratio": {
+   "per_net": [
+    1.181,
+    1.41,
+    1.228,
+    1.182,
+    1.274,
+    1.186
+   ],
+   "median": 1.2071034811380876,
+   "n_below1": 0
+  },
+  "v0.2_e_ratio": {
+   "per_net": [
+    1.442,
+    1.502,
+    1.149,
+    1.15,
+    1.929,
+    1.118
+   ],
+   "median": 1.2960083280064372,
+   "n_below1": 0
+  },
+  "v0.8_e_ratio": {
+   "per_net": [
+    1.122,
+    1.961,
+    1.197,
+    1.151,
+    1.661,
+    1.13
+   ],
+   "median": 1.1740248091059442,
+   "n_below1": 0
+  }
+ },
+ "task": {
+  "K_md1_kicked": {
+   "peak_pct": [
+    -2.5745669113782883,
+    5.759432410396273,
+    36.29874952300408,
+    -5.3853747560318235,
+    3.5863487401786296,
+    -2.1340330252199973
+   ],
+   "count_pct": [
+    9.957995055180222,
+    4.355412344841259,
+    1.1325612605839919,
+    11.130599849258585,
+    2.406614054571023,
+    2.709554593971733
+   ],
+   "peak_cls": [
+    "linear",
+    "linear",
+    "supralinear",
+    "sublinear",
+    "linear",
+    "linear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "linear",
+    "linear",
+    "supralinear",
+    "linear",
+    "linear"
+   ]
+  },
+  "K_md2_kicked": {
+   "peak_pct": [
+    -12.467107342575199,
+    1.1346547210924574,
+    13.650785300129973,
+    -14.778677704221582,
+    1.4076702175094014,
+    -7.9962990841650825
+   ],
+   "count_pct": [
+    -13.319333656521591,
+    4.912895669980259,
+    -11.619116787149375,
+    -7.668693618040007,
+    -11.494255182071948,
+    -5.588486832782724
+   ],
+   "peak_cls": [
+    "sublinear",
+    "linear",
+    "supralinear",
+    "sublinear",
+    "linear",
+    "sublinear"
+   ],
+   "count_cls": [
+    "sublinear",
+    "linear",
+    "sublinear",
+    "linear",
+    "linear",
+    "linear"
+   ]
+  },
+  "K_all_kicked": {
+   "peak_pct": [
+    -8.413467662118698,
+    4.778237630465982,
+    22.269682590072502,
+    -13.315423483513449,
+    4.881203832807888,
+    -6.423049469116549
+   ],
+   "count_pct": [
+    -2.0588247809032674,
+    11.21952519765856,
+    -11.031869785910159,
+    2.1034301039666157,
+    3.4482618778333927,
+    1.397114155414112
+   ],
+   "peak_cls": [
+    "sublinear",
+    "linear",
+    "supralinear",
+    "sublinear",
+    "linear",
+    "sublinear"
+   ],
+   "count_cls": [
+    "linear",
+    "supralinear",
+    "sublinear",
+    "linear",
+    "linear",
+    "linear"
+   ]
+  },
+  "EE0.4_md2_kicked": {
+   "peak_pct": [
+    10.693263011257363,
+    24.685777440624623,
+    25.620308763248214,
+    9.054155444088947,
+    21.133413308640588,
+    11.493579484027379
+   ],
+   "count_pct": [
+    18.64872741569788,
+    32.71907347930817,
+    10.86255918887053,
+    15.480740239849858,
+    16.126361756185837,
+    12.300970345197264
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  },
+  "EE0.4_all_kicked": {
+   "peak_pct": [
+    10.340511581413882,
+    22.322834489711436,
+    30.338018187055937,
+    9.707610212996764,
+    19.40226161984019,
+    10.277928900805481
+   ],
+   "count_pct": [
+    20.46378559441906,
+    34.33638321651006,
+    18.173776262590483,
+    18.569246869694975,
+    33.692224547851154,
+    13.479334503306633
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  },
+  "EE0.8_md2_kicked": {
+   "peak_pct": [
+    13.844445363502835,
+    23.609019685303835,
+    19.56931422661829,
+    12.546088918491192,
+    19.249912739702815,
+    13.527802193545417
+   ],
+   "count_pct": [
+    16.042586170186528,
+    26.544900050049904,
+    11.583399967125326,
+    13.365885874201803,
+    10.456200914026816,
+    9.575566898267708
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  },
+  "EE0.8_all_kicked": {
+   "peak_pct": [
+    14.922384836410108,
+    24.40223762791129,
+    23.60820858397548,
+    12.986580980960525,
+    21.102338951681652,
+    14.237086221354254
+   ],
+   "count_pct": [
+    18.753532882777932,
+    33.36839458618805,
+    15.768206231906289,
+    16.422522897798025,
+    31.166096105064543,
+    11.89709453828158
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  },
+  "K_md1_allE": {
+   "peak_pct": [
+    -29.94040332503998,
+    19.138553731275792,
+    74.09736796374767,
+    -16.383122746636513,
+    -45.70824103760273,
+    -5.838858722646945
+   ],
+   "count_pct": [
+    105.59911337524622,
+    5.803026960267893,
+    -21.064054958234976,
+    -259.4968289576367,
+    24.402351468712144,
+    39.895461967614644
+   ],
+   "peak_cls": [
+    "sublinear",
+    "supralinear",
+    "supralinear",
+    "sublinear",
+    "sublinear",
+    "linear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "linear",
+    "linear",
+    "supralinear",
+    "linear",
+    "linear"
+   ]
+  },
+  "K_md2_allE": {
+   "peak_pct": [
+    -28.728870883758674,
+    -32.00690216062793,
+    46.35293436173009,
+    -25.566000391917765,
+    -94.8221121497231,
+    -13.240749156131967
+   ],
+   "count_pct": [
+    37.89091517906943,
+    8.281055990784088,
+    -28.468804817296267,
+    10.297325296644997,
+    -13.066724886611961,
+    -8.362532317322085
+   ],
+   "peak_cls": [
+    "sublinear",
+    "sublinear",
+    "supralinear",
+    "sublinear",
+    "sublinear",
+    "sublinear"
+   ],
+   "count_cls": [
+    "linear",
+    "linear",
+    "linear",
+    "linear",
+    "linear",
+    "linear"
+   ]
+  },
+  "K_all_allE": {
+   "peak_pct": [
+    -40.694978486188305,
+    -31.24630136070605,
+    58.66863167087739,
+    -22.807213556339487,
+    -91.79832726283567,
+    -10.565735047630723
+   ],
+   "count_pct": [
+    55.85963503639892,
+    35.037647894128725,
+    -33.932443332532245,
+    -189.70244011748954,
+    48.63979427164031,
+    106.79458089535991
+   ],
+   "peak_cls": [
+    "sublinear",
+    "sublinear",
+    "supralinear",
+    "sublinear",
+    "sublinear",
+    "sublinear"
+   ],
+   "count_cls": [
+    "linear",
+    "supralinear",
+    "linear",
+    "linear",
+    "supralinear",
+    "linear"
+   ]
+  },
+  "EE0.4_md2_allE": {
+   "peak_pct": [
+    11.197978748014693,
+    26.87822129210133,
+    21.070340947815644,
+    9.05508179019005,
+    21.376250784256232,
+    12.330400299350423
+   ],
+   "count_pct": [
+    20.934806422743858,
+    32.596698292387316,
+    11.526725518643104,
+    15.12176569863556,
+    17.231436400833164,
+    10.472240100909135
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  },
+  "EE0.4_all_allE": {
+   "peak_pct": [
+    11.196713131394866,
+    25.475100031475755,
+    24.478808628841545,
+    8.020546056065035,
+    18.546319169626095,
+    11.573531130125136
+   ],
+   "count_pct": [
+    21.483816853359507,
+    34.043850908330114,
+    17.60311747229777,
+    16.781374474343778,
+    34.16377280357998,
+    13.196721636782259
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  },
+  "EE0.8_md2_allE": {
+   "peak_pct": [
+    14.215916740082989,
+    25.003675064976047,
+    18.453889598616207,
+    12.91612142531235,
+    19.285586396145803,
+    13.998396898137186
+   ],
+   "count_pct": [
+    17.349956007900005,
+    27.189004567909503,
+    11.814839864709395,
+    13.732990857836564,
+    11.22459074426078,
+    7.7425767298141865
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  },
+  "EE0.8_all_allE": {
+   "peak_pct": [
+    14.25773500304772,
+    25.666813469669513,
+    21.526447384468586,
+    12.274339724641194,
+    21.07131138391603,
+    14.22324179323821
+   ],
+   "count_pct": [
+    18.43097032540595,
+    33.09956143660245,
+    15.737304859818098,
+    16.185249146807955,
+    32.13184349271528,
+    10.821384594028137
+   ],
+   "peak_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ],
+   "count_cls": [
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear",
+    "supralinear"
+   ]
+  }
+ }
+}

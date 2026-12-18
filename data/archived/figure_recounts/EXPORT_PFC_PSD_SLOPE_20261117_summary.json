@@ -1,0 +1,64 @@
+{
+ "slope_definition": "regression slope of log10 PSD on log10 f (negative = falling; slope = -exponent); PSD = Welch nperseg 256 Hann, fs 500, trial-averaged; IM.aperiodic_slope two-pass fit",
+ "field": "field_pfc_mazzoni",
+ "s240": {
+  "gain_half": {
+   "n_networks": 23,
+   "median_slope": 0.5489457699063872,
+   "healthy_median_slope_same_networks": 0.10163143870586018,
+   "median_diff_deficit_minus_healthy": 0.44731433120052705,
+   "n_steeper_more_negative": 0,
+   "n_flatter": 23,
+   "wilcoxon_p": 2.384185791015625e-07
+  },
+  "pv_output_hypo": {
+   "n_networks": 18,
+   "median_slope": -0.4973700086299631,
+   "healthy_median_slope_same_networks": 0.11363443310975777,
+   "median_diff_deficit_minus_healthy": -0.751251795908602,
+   "n_steeper_more_negative": 18,
+   "n_flatter": 0,
+   "wilcoxon_p": 7.62939453125e-06
+  },
+  "pyr_synaptic_gain_loss": {
+   "n_networks": 21,
+   "median_slope": 0.12146587157945041,
+   "healthy_median_slope_same_networks": 0.04247132111784802,
+   "median_diff_deficit_minus_healthy": 0.19311853259757494,
+   "n_steeper_more_negative": 1,
+   "n_flatter": 20,
+   "wilcoxon_p": 1.9073486328125e-06
+  },
+  "healthy_median_slope_all": 0.0805419481985129
+ },
+ "s3050": {
+  "gain_half": {
+   "n_networks": 23,
+   "median_slope": -1.7325435203771227,
+   "healthy_median_slope_same_networks": -1.6879473028838847,
+   "median_diff_deficit_minus_healthy": -0.016301294225429697,
+   "n_steeper_more_negative": 13,
+   "n_flatter": 10,
+   "wilcoxon_p": 0.28614330291748047
+  },
+  "pv_output_hypo": {
+   "n_networks": 18,
+   "median_slope": -1.3167670265700555,
+   "healthy_median_slope_same_networks": -1.6708149516997581,
+   "median_diff_deficit_minus_healthy": 0.3323518560557407,
+   "n_steeper_more_negative": 1,
+   "n_flatter": 17,
+   "wilcoxon_p": 1.52587890625e-05
+  },
+  "pyr_synaptic_gain_loss": {
+   "n_networks": 21,
+   "median_slope": -1.6091107574739951,
+   "healthy_median_slope_same_networks": -1.6536826005156318,
+   "median_diff_deficit_minus_healthy": 0.030017018987634536,
+   "n_steeper_more_negative": 7,
+   "n_flatter": 14,
+   "wilcoxon_p": 0.08879852294921875
+  },
+  "healthy_median_slope_all": -1.6879473028838847
+ }
+}

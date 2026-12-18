@@ -1,0 +1,220 @@
+{
+ "mode": "render_fig3_consolidated.py --repair --md1-21",
+ "figure": "FIG_04_repair_v17",
+ "type_standard": "PAPER1_ORIGINAL_FORM_TYPE_20261126",
+ "text_px_at_10.135_px_per_pt": {
+  "regular": 71,
+  "bold": 71,
+  "name": 81
+ },
+ "letter_px": 101,
+ "fonts_sha256": {
+  "arial.ttf": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "arialbd.ttf": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af"
+ },
+ "title": "Model tests of MD compensation",
+ "size_px": [
+  5400,
+  4386
+ ],
+ "sources_sha256": {
+  "FIG3_PSYCHOMETRIC_FINE_ALLFAULTS_20261121.json": "76c415fd3405e3ae51ce08e33c4b9fbaecfb4cdbf1ad1ef6856cf1543d01c639",
+  "EXPORT_FIG3_PSYCHOMETRIC_FINE_ALLFAULTS_20261121.csv": "be51c40e8849e1b699d4d2e65e108b9572000a4556ffa6e4b811778b2beb2ec6",
+  "EXPORT_MDGAIN_FREEZE_FOR_CODEX_20261115.csv": "f55264ec728769bd5a375aeb3c93fde04fed99d970fe1d6a927431d07dc5f7ad",
+  "FIG3_MATCHED_RECURRENT_EI_20261123.json": "44a9122f8fa7176fabf7893afd99dbc2878548e37655579d6b7fbf86ef329a1b",
+  "PV10_RESPONDER_HOLDS_RAW_INDEPENDENT_C1_20261115.json": "fd5df56c9c018e61499cea5587eb57d586c7745d9fb906e3999b4217e1082b60",
+  "28_PAPER1_MECHANISM_CLAIMS_CURRENT.md": "3489cd768e183c879384b180996bb1f02ef916451f4481042d33ceccd9cf348c",
+  "D5_RESULTS.json": "87614c1b1be32a7a0275feefcbcc0b6334203a1eb1c31fffd2a08a7c55a50f9d",
+  "slide38_image35.png": "f8eab7a9cc420f9ebcd166303a3088e990767f8531c9ae85e5c59d15faa9119d"
+ },
+ "panels": {
+  "A": "MD gain-loss accuracy and rule d prime across cue congruence with a whole-MD pulse",
+  "B": "Current E/I, separate causal holds and paired behavioral estimates"
+ },
+ "values": {
+  "gain_psychometric": {
+   "gain_half": {
+    "untreated": [
+     48.881,
+     56.94,
+     61.409,
+     65.292,
+     71.064,
+     79.179,
+     85.061,
+     89.352,
+     95.013
+    ],
+    "treated": [
+     49.377,
+     60.421,
+     65.733,
+     71.14,
+     82.549,
+     89.738,
+     92.547,
+     95.82,
+     97.954
+    ],
+    "toward_intact": [
+     22,
+     23
+    ],
+    "d_untreated": [
+     -0.0644,
+     0.5659,
+     0.8089,
+     1.1311,
+     1.6483,
+     2.1514,
+     2.6227,
+     3.1515,
+     3.991
+    ],
+    "d_treated": [
+     -0.0208,
+     0.713,
+     1.049,
+     1.552,
+     2.3549,
+     2.8625,
+     3.5531,
+     4.0416,
+     4.7221
+    ],
+    "d_intact": [
+     -0.1893,
+     1.0297,
+     1.6435,
+     2.3991,
+     3.7,
+     4.5363,
+     5.3236,
+     5.3236,
+     5.3236
+    ]
+   }
+  },
+  "cue_ei": {
+   "G": [
+    1,
+    0.7244350636906327,
+    0.8376014107643376
+   ],
+   "PV": [
+    1,
+    1.1793475744649498,
+    1.0608069046207633
+   ]
+  },
+  "causal_pathway_checks": {
+   "G": [
+    17,
+    17
+   ],
+   "PV": [
+    9,
+    10
+   ],
+   "EE": {
+    "source": "21_HUB_CLAUDE_CHANNEL.md#codex_recurrent_exact_waveform_swap_20261124",
+    "source_block_sha256": "2d474073edc62b40978be93078fdf1588cd846f39f1aa4906ec53f6aef85321c",
+    "networks": 16,
+    "fitted_minus_swapped_dprime": 1.764,
+    "paired_95ci": [
+     0.807,
+     2.875
+    ],
+    "both_held_dprime_gap": 0.0,
+    "networks_with_zero_gap": 16
+   }
+  },
+  "paired_behavioral_estimates": [
+   {
+    "fault": "Reduced MD gain",
+    "input": "Whole MD: fixed cue-weighted excitation",
+    "color": "#2e7d32",
+    "source": "21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_gain_pulse_20261125",
+    "lesion": [
+     "+0.534",
+     "0.239",
+     "0.793"
+    ],
+    "intact": [
+     "\u22120.747",
+     "\u22121.152",
+     "\u22120.522"
+    ],
+    "n_lesion": 23,
+    "n_intact": 25
+   },
+   {
+    "fault": "Reduced PV output",
+    "input": "Whole MD: calibrated inhibitory conductance",
+    "color": "#1f5aa6",
+    "source": "21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c40_20261125",
+    "lesion": [
+     "+1.188",
+     "0.540",
+     "1.564"
+    ],
+    "intact": [
+     "\u22120.593",
+     "\u22121.134",
+     "\u22120.320"
+    ],
+    "n_lesion": 18,
+    "n_intact": 18
+   },
+   {
+    "fault": "Reduced recurrent excitation",
+    "input": "Whole MD: transferred timing, own fitted dose",
+    "color": "#c99700",
+    "source": "21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c41_20261125",
+    "lesion": [
+     "+0.160",
+     "0.055",
+     "0.283"
+    ],
+    "intact": [
+     "\u22120.282",
+     "\u22120.460",
+     "\u22120.034"
+    ],
+    "n_lesion": 21,
+    "n_intact": 21
+   },
+   {
+    "fault": "Reduced recurrent excitation",
+    "input": "MD1: steady model-only lowering",
+    "color": "#c99700",
+    "source": "D5_RESULTS.json primary_matched_21",
+    "lesion": [
+     "+0.451",
+     "+0.259",
+     "+0.655"
+    ],
+    "intact": [
+     "\u22120.232",
+     "\u22120.420",
+     "+0.189"
+    ],
+    "n_lesion": 21,
+    "n_intact": 21
+   }
+  ],
+  "pv_balanced_accuracy_points": {
+   "lesion": [
+    "+13.50",
+    "5.56",
+    "16.16"
+   ],
+   "intact": [
+    "\u22123.92",
+    "\u221210.09",
+    "\u22121.93"
+   ]
+  }
+ },
+ "limits": "The direct-MD pulse is simulated. PV hyperpolarization and the timed, fitted recurrent assignment are model-only. The full pulse comparison is in Results. The hold assays use distinct waveforms from A. E/I uses the named shared current."
+}

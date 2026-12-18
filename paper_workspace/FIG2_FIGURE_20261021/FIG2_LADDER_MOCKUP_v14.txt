@@ -1,0 +1,177 @@
+# Paper 1 release modes extracted from the registered renderer.
+import os, json, hashlib, re, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+REPO = Path(os.environ.get('FIG2_REPO_ROOT', r"C:/Users/oopad/Downloads/JUNE_SNN_REPO_FINAL/ALEX_MARCH_REPO"))
+
+def route_accuracy_points(ax, records, positions, *, dot_size, dot_edge, dot_color, line_color, line_width):
+    """Draw saved paired absolute accuracies; caller explicitly chooses the network roster."""
+    for row in records:
+        values = [100 * float(row[k]) for k in ('acc_U', 'acc_B', 'acc_C')]
+        ax.plot(positions, values, color=line_color, lw=line_width, zorder=1.5)
+        ax.plot(positions, values, 'o', ms=dot_size, mfc=dot_color, mec='white',
+                mew=dot_edge, zorder=3, ls='none')
+
+
+if "--paper-ladder-original" in sys.argv:
+    import fitz
+    if '--pv-holds' in sys.argv:
+        import io
+        import numpy as np
+        import matplotlib.pyplot as plt
+        import matplotlib.font_manager as fm
+        current = REPO / 'paper_workspace/KEY_FIGURES_20261116/CURRENT'
+        source = current / '03_fig3_fault_ladder_v04.pdf'
+        numbers = HERE / 'FIG2_LADDER_MOCKUP_v14_numbers.json'
+        pins = {source.name: '799a464ea51bf679a434b485a5350046b66f7c1000b91e0742d2e5b0bcf318c2',
+                numbers.name: 'f568f4afd3d7a0da95d07f8d34aa4e24e3bae8b79d840a2b4117538cbb89cc53'}
+        for path in (source, numbers):
+            if hashlib.sha256(path.read_bytes()).hexdigest() != pins[path.name]:
+                raise ValueError(f'Figure 4 input differs: {path}')
+        output = current / '03_fig3_fault_ladder_v07'
+        if any(output.with_suffix(e).exists() for e in ('.png', '.pdf', '.json')):
+            raise FileExistsError(output)
+        saved = json.loads(numbers.read_text())['stagea']
+        records = saved['per_network']['pv_output_hypo']
+        if len(records) != 18 or any(row['write_helps'] for row in records.values()):
+            raise ValueError('Expected the complete 18-network PV screen, with no qualifying responder')
+        if not all(np.isfinite(row[k]) and 0 <= row[k] <= 1 for row in records.values()
+                   for k in ('acc_H', 'acc_F', 'acc_U', 'acc_B', 'acc_C')):
+            raise ValueError('Incomplete PV hold trials')
+        fm.fontManager.addfont(str(Path(os.environ.get('FIG2_FONT_DIR', 'C:/Windows/Fonts')) / 'arial.ttf'))
+        with plt.rc_context({'font.family': 'Arial', 'font.size': 7, 'axes.linewidth': .7,
+                             'xtick.major.width': .7, 'ytick.major.width': .7}):
+            fig = plt.figure(figsize=(79 / 72, 193 / 72))
+            ax = fig.add_axes([14 / 79, 43 / 193, 62 / 79, 95 / 193])
+            route_accuracy_points(ax, [records[n] for n in sorted(records)], [0, 1, 2],
+                                  dot_size=2.8, dot_edge=.45, dot_color='#111111',
+                                  line_color='#c8cbc9', line_width=.65)
+            for key, style in (('acc_H', '-'), ('acc_F', (0, (3, 2)))):
+                ax.axhline(100 * np.median([r[key] for r in records.values()]),
+                           color='#8c8c8c', lw=1, ls=style, zorder=1)
+            ax.set(xlim=(-.5, 2.5), ylim=(0, 105), yticks=[0, 50, 100],
+                   xticks=[0, 1, 2], xticklabels=['write', 'gain\nheld', 'drive\nheld'])
+            ax.spines[['top', 'right']].set_visible(False)
+            ax.tick_params(labelsize=7, length=2.5, pad=1)
+            fig.text(.56, 148 / 193, 'All 18 networks', ha='center', fontsize=7)
+            fig.text(.56, 12 / 193, '0/18 qualified', ha='center', fontsize=7)
+            buf = io.BytesIO(); fig.savefig(buf, format='pdf'); plt.close(fig)
+        patch = fitz.Rect(420, 227, 499, 420)
+        with fitz.open(source) as original, fitz.open(stream=buf.getvalue(), filetype='pdf') as plot:
+            out = fitz.open(); page = out.new_page(width=500, height=656)
+            page.show_pdf_page(page.rect, original, 0)
+            page.draw_rect(patch, color=None, fill=(1, 1, 1))
+            page.show_pdf_page(patch, plot, 0)
+            # Reuse the existing write/gain-held/drive-held circuit pictograms from A.
+            page.show_pdf_page(fitz.Rect(431, 235, 494, 259), original, 0,
+                               clip=fitz.Rect(431, 52, 494, 76))
+            out.save(output.with_suffix('.pdf'), garbage=4, deflate=True)
+            page.get_pixmap(dpi=350).save(output.with_suffix('.png'))
+            out.close()
+        output.with_suffix('.json').write_text(json.dumps({
+            'mode': '--paper-ladder-original --dense --pv-holds', 'source_sha256': pins,
+            'source_stagea_csv_sha256': saved['sha256'], 'changed_region_pt': list(patch),
+            'page_pt': [500, 656], 'PV_networks': records, 'n': 18,
+            'selection': 'All screened PV networks; zero met the existing benefit criterion',
+            'marker_interpretation': 'Black one-network key; not the gray helped-network key',
+            'interpretation': 'Descriptive paired hold outcomes; no loss-of-rescue inference',
+            'data_changed': False, 'other_panels': 'unchanged from v04'}, indent=2), encoding='utf-8')
+        print(f'Saved {output.name}: all 18 PV paired hold trials; 0 qualifying responders')
+        raise SystemExit(0)
+    art_path = HERE / "FIG2_LADDER_MOCKUP_v14_compact.pdf"
+    receipt = json.loads((HERE / "FIG2_LADDER_MOCKUP_v14_numbers.json").read_text())
+    art_sha = hashlib.sha256(art_path.read_bytes()).hexdigest()
+    if art_sha != receipt["outputs"][art_path.name]:
+        raise ValueError("Ladder artwork differs from its checked export")
+    LADDER_DENSE = "--dense" in sys.argv
+    output = REPO / ("paper_workspace/KEY_FIGURES_20261116/CURRENT/03_fig3_fault_ladder_v04" if LADDER_DENSE
+                     else "paper_workspace/KEY_FIGURES_20261116/CURRENT/03_fig3_fault_ladder_v03")
+    if any(output.with_suffix(e).exists() for e in (".png", ".pdf", ".json")):
+        raise SystemExit(f"Figure exists: {output}")
+    font_dir = Path(os.environ.get("FIG2_FONT_DIR", "C:/Windows/Fonts"))
+    files = {True: str(font_dir / "arialbd.ttf"), False: str(font_dir / "arial.ttf")}
+    faces = {k: fitz.Font(fontfile=v) for k, v in files.items()}
+    art = fitz.open(art_path); page = art[0]
+    rows_rect, key_rect = fitz.Rect(0, 176, 500, 794), (fitz.Rect(10, 844, 488, 876) if LADDER_DENSE else fitz.Rect(0, 820, 500, 894))
+    letters = {"C": "A", "D": "B", "E": "C"}          # row letters, set at 10 pt bold
+    names = {"gain loss": "MD gain loss", "PV loss": "PV output loss", "Exc-Exc loss": "Recurrent excitation loss"}
+    new_pt = {(9.0, True): 9, (9.0, False): 8, (8.5, False): 7, (8.0, False): 7, (8.0, True): 7}
+    reset, sizes = [], []
+    for region in (rows_rect, key_rect):
+        for block in page.get_text("rawdict", clip=region)["blocks"]:
+            for line in block.get("lines", []):
+                for span in line["spans"]:
+                    bold, old = "Bold" in span["font"], round(span["size"], 1)
+                    size = new_pt[(old, bold)]
+                    ink_rgb = tuple(((span["color"] >> s) & 255) / 255 for s in (16, 8, 0))
+                    # PyMuPDF joins separate labels on one baseline (tick labels) into one span: split where the gap between
+                    # letters is wider than a word space, so each label keeps its own centre
+                    segments, last_ink = [], None          # last_ink: right edge of the previous visible character
+                    for ch in span["chars"]:
+                        visible = bool(ch["c"].strip())
+                        if not segments or (visible and last_ink is not None and tuple(line["dir"]) == (1.0, 0.0)
+                                            and ch["bbox"][0] - last_ink > .45 * old):
+                            segments.append([])
+                        segments[-1].append(ch)
+                        if visible:
+                            last_ink = ch["bbox"][2]
+                    for seg in segments:
+                        text = "".join(c["c"] for c in seg).replace(chr(0xfffd), chr(0xd7)).strip()
+                        if not text:
+                            continue
+                        ink = [c for c in seg if c["c"].strip()]
+                        box = fitz.Rect(ink[0]["bbox"])
+                        for c in ink[1:]:
+                            box |= fitz.Rect(c["bbox"])
+                        page.add_redact_annot(box, fill=False)
+                        first = next(c for c in seg if c["c"].strip())
+                        reset.append((text, bold, old, size, box, first["origin"], tuple(line["dir"]), ink_rgb))
+    page.apply_redactions(images=0, graphics=0)
+    for text, bold, old, size, box, origin, direction, ink_rgb in reset:
+        shift = .358 * (old - size)                     # keeps the middle of the capital height where it was
+        if bold and old == 9.0 and text in letters and box.x0 < 15:
+            page.insert_text((box.x0, origin[1]), letters[text], fontsize=10, fontname="ladderArialBold", fontfile=files[True])
+            sizes.append(10)
+            continue
+        if bold and old == 9.0 and text in names:
+            text = names[text]
+        width = faces[bold].text_length(text, fontsize=size)
+        name = "ladderArialBold" if bold else "ladderArial"
+        if direction == (0.0, -1.0):                    # axis label reading upward: keep its vertical middle
+            point, rotate = (origin[0] - shift, (box.y0 + box.y1) / 2 + width / 2), 90
+        elif len(text) <= 6:                            # ticks, counts and cell names: keep the centre
+            point, rotate = ((box.x0 + box.x1) / 2 - width / 2, origin[1] - shift), 0
+        else:                                           # labels: keep the left edge
+            point, rotate = (box.x0, origin[1] - shift), 0
+        page.insert_text(point, text, fontsize=size, fontname=name, fontfile=files[bold], color=ink_rgb, rotate=rotate)
+        sizes.append(size)
+    art = fitz.open("pdf", art.tobytes(garbage=3, deflate=True))   # embed the edited page, not the stored original
+    gap = 6
+    height = rows_rect.height + gap + key_rect.height
+    out = fitz.open(); target = out.new_page(width=500, height=height)
+    target.show_pdf_page(fitz.Rect(0, 0, 500, rows_rect.height), art, 0, clip=rows_rect)
+    target.show_pdf_page(fitz.Rect(key_rect.x0, rows_rect.height + gap, key_rect.x1, height), art, 0, clip=key_rect)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    out.save(output.with_suffix(".pdf"), garbage=4, deflate=True)
+    out[0].get_pixmap(dpi=350).save(output.with_suffix(".png"))
+    printed = sorted({round(s["size"], 1) for b in out[0].get_text("dict")["blocks"] for l in b.get("lines", []) for s in l["spans"]})
+    if max(printed) > 10.05 or min(printed) < 6.95:
+        raise ValueError(f"Printed text sizes outside the standard: {printed}")
+    print("printed sizes", printed)
+    output.with_suffix(".json").write_text(json.dumps({
+        "mode": "FIG2_LADDER_MOCKUP_v14.txt --paper-ladder-original" + (" --dense" if LADDER_DENSE else ""),
+        "source": {art_path.name: art_sha, "checked_against": "FIG2_LADDER_MOCKUP_v14_numbers.json outputs"},
+        "same_as_slides": "MD-PFC DBS Figures 1-2_ref.pptx slides 23 to 25 (rows C to E of this export)",
+        "clips_pt": {"rows": list(rows_rect), "key": list(key_rect)}, "page_pt": [500, height],
+        "words_reset": len(reset), "sizes_pt": sorted(set(sizes)),
+        "type_standard": "PAPER1_ORIGINAL_FORM_TYPE_20261126",
+        "fonts": {Path(v).name: hashlib.sha256(Path(v).read_bytes()).hexdigest() for v in files.values()},
+        "to_caption": ["healthy circuit and circuit-change key (red larger, blue smaller, grey no consistent change; + added input; × recurrent gain; thicker larger; // weakened link)",
+                       "gain assignment panel", "Gain replay is internal; MD currents are model inputs; optimization budgets differ."],
+        "data_changed": False}, indent=2), encoding="utf-8")
+    print("Saved", output, "words", len(reset))
+    raise SystemExit(0)
+
+raise SystemExit("Use reproduce-figure.sh with a registered Paper 1 figure.")

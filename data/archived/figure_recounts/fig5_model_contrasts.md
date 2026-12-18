@@ -1,0 +1,9 @@
+**Weak PV output.**
++13.50 points [5.56, 16.16]
+−3.92 points [−10.09, −1.93]
+<a id="sage-md-access-predictions"></a>
+| Fault | Whole MD | MD1 alone, PV-projecting | MD2 alone, VIP-projecting and gain-modulating |
+|---|---|---|---|
+| Reduced MD gain | Fixed cue-weighted 130 Hz excitatory pulse. Lesion n=23, +0.534 [0.239, 0.793]. Intact n=25, −0.747 [−1.152, −0.522]. [Pulse recount](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_gain_pulse_20261125) | Fitted component, n=23 each. Lesion +0.001 [−0.126, 0.088]. Intact +0.094 [−0.425, 0.400]. [C24](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c24_20261125) | Fitted component, n=23 each. Lesion +0.864 [0.617, 1.580]. Intact −1.937 [−2.666, −0.678]. [C24](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c24_20261125) |
+| Reduced PV output | Behaviorally calibrated sustained inhibition, n=18 each. Lesion +1.188 [0.540, 1.564]. Intact −0.593 [−1.134, −0.320]. [C40](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c40_20261125) | Fitted component, n=18 each. Lesion +0.555 [0.064, 1.510]. Intact −0.071 [−0.430, 0.013]. [C24](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c24_20261125) | Fitted component, n=18 each. Lesion +1.028 [0.387, 1.552]. Intact −0.447 [−0.990, 0.117]. [C24](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c24_20261125) |
+| Reduced recurrent excitation | Transferred five-phase template at own fitted dose, n=21 each. Lesion +0.160 [0.055, 0.283]. Intact −0.282 [−0.460, −0.034]. [C41](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c41_20261125) | Steady selective lowering at own fitted absolute input, n=16 each. Lesion +0.462 [0.319, 0.655]. Intact −0.261 [−0.565, 0.318]. [C31](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c31_20261125) | Fitted component, n=21 each. Lesion +0.335 [0.085, 0.552]. Intact −0.917 [−1.438, −0.318]. [C24C](21_HUB_CLAUDE_CHANNEL.md#codex_inbox_ack_c24c_20261125) |

@@ -1,0 +1,3196 @@
+{
+  "consistency": {
+    "C40": {
+      "lesion": {
+        "dprime": {
+          "n": 18,
+          "median": 0.8053385985779035,
+          "ci95": [
+            0.014031127766457319,
+            1.316496925365197
+          ],
+          "improved": 13,
+          "zero": 2,
+          "declined": 3
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": 7.490842490842496,
+          "ci95": [
+            3.534798534798533,
+            12.564102564102555
+          ],
+          "improved": 15,
+          "zero": 2,
+          "declined": 1
+        },
+        "look_points": {
+          "n": 18,
+          "median": 3.076923076923066,
+          "ci95": [
+            0.0,
+            5.384615384615387
+          ],
+          "improved": 11,
+          "zero": 4,
+          "declined": 3
+        },
+        "listen_points": {
+          "n": 18,
+          "median": 9.523809523809526,
+          "ci95": [
+            3.174603174603174,
+            20.63492063492064
+          ],
+          "improved": 15,
+          "zero": 3,
+          "declined": 0
+        },
+        "lost_5_balanced_points": 0
+      },
+      "intact": {
+        "dprime": {
+          "n": 18,
+          "median": -0.41129300514287204,
+          "ci95": [
+            -1.0823678261074454,
+            -0.1289869256313676
+          ],
+          "improved": 2,
+          "zero": 2,
+          "declined": 14
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": -5.4334554334554355,
+          "ci95": [
+            -9.090354090354076,
+            -1.202686202686202
+          ],
+          "improved": 3,
+          "zero": 2,
+          "declined": 13
+        },
+        "look_points": {
+          "n": 18,
+          "median": -3.07692307692308,
+          "ci95": [
+            -7.6923076923077005,
+            0.0
+          ],
+          "improved": 3,
+          "zero": 3,
+          "declined": 12
+        },
+        "listen_points": {
+          "n": 18,
+          "median": -3.1746031746031704,
+          "ci95": [
+            -11.111111111111114,
+            1.5873015873015817
+          ],
+          "improved": 6,
+          "zero": 3,
+          "declined": 9
+        },
+        "lost_5_balanced_points": 10
+      }
+    },
+    "C42": {
+      "lesion": {
+        "dprime": {
+          "n": 18,
+          "median": 0.7945588252664288,
+          "ci95": [
+            0.06405251808132362,
+            1.2090319129923577
+          ],
+          "improved": 13,
+          "zero": 2,
+          "declined": 3
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": 9.487179487179489,
+          "ci95": [
+            3.223443223443226,
+            13.144078144078144
+          ],
+          "improved": 15,
+          "zero": 1,
+          "declined": 2
+        },
+        "look_points": {
+          "n": 18,
+          "median": 1.5384615384615437,
+          "ci95": [
+            0.0,
+            3.846153846153854
+          ],
+          "improved": 11,
+          "zero": 3,
+          "declined": 4
+        },
+        "listen_points": {
+          "n": 18,
+          "median": 11.904761904761905,
+          "ci95": [
+            4.761904761904752,
+            22.242063492063203
+          ],
+          "improved": 14,
+          "zero": 2,
+          "declined": 2
+        },
+        "lost_5_balanced_points": 0
+      },
+      "intact": {
+        "dprime": {
+          "n": 18,
+          "median": -0.7294751595790614,
+          "ci95": [
+            -1.4783762446451718,
+            -0.17254989443672142
+          ],
+          "improved": 3,
+          "zero": 1,
+          "declined": 14
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": -7.466422466422465,
+          "ci95": [
+            -9.810744810744808,
+            -1.611721611721613
+          ],
+          "improved": 2,
+          "zero": 1,
+          "declined": 15
+        },
+        "look_points": {
+          "n": 18,
+          "median": -3.07692307692308,
+          "ci95": [
+            -10.769230769230766,
+            0.0
+          ],
+          "improved": 4,
+          "zero": 2,
+          "declined": 12
+        },
+        "listen_points": {
+          "n": 18,
+          "median": -7.936507936507937,
+          "ci95": [
+            -14.285714285714278,
+            0.7936507936507979
+          ],
+          "improved": 5,
+          "zero": 2,
+          "declined": 11
+        },
+        "lost_5_balanced_points": 12
+      }
+    }
+  },
+  "by_previously_assigned_dose": {
+    "C40": {
+      "0": {
+        "lesion": {
+          "dprime": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "balanced_points": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "listen_points": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "balanced_points": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "listen_points": {
+            "n": 2,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 2,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        }
+      },
+      "0.5": {
+        "lesion": {
+          "dprime": {
+            "n": 2,
+            "median": 0.7779399167619525,
+            "ci95": [
+              -0.32480273476749044,
+              1.8806825682913955
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "balanced_points": {
+            "n": 2,
+            "median": 6.770451770451771,
+            "ci95": [
+              -3.07692307692308,
+              16.617826617826623
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "look_points": {
+            "n": 2,
+            "median": -1.5384615384615365,
+            "ci95": [
+              -6.153846153846153,
+              3.07692307692308
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "listen_points": {
+            "n": 2,
+            "median": 15.079365079365079,
+            "ci95": [
+              0.0,
+              30.158730158730158
+            ],
+            "improved": 1,
+            "zero": 1,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 2,
+            "median": -0.44172562476177313,
+            "ci95": [
+              -0.9376370797732352,
+              0.05418583024968893
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "balanced_points": {
+            "n": 2,
+            "median": -2.2832722832722894,
+            "ci95": [
+              -5.360195360195377,
+              0.7936507936507979
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "look_points": {
+            "n": 2,
+            "median": -6.153846153846153,
+            "ci95": [
+              -12.307692307692307,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 1
+          },
+          "listen_points": {
+            "n": 2,
+            "median": 1.5873015873015888,
+            "ci95": [
+              1.5873015873015817,
+              1.5873015873015959
+            ],
+            "improved": 2,
+            "zero": 0,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 1
+        }
+      },
+      "1": {
+        "lesion": {
+          "dprime": {
+            "n": 10,
+            "median": 0.9614809986136436,
+            "ci95": [
+              0.32256125153828274,
+              1.428702501111593
+            ],
+            "improved": 9,
+            "zero": 0,
+            "declined": 1
+          },
+          "balanced_points": {
+            "n": 10,
+            "median": 9.07814407814407,
+            "ci95": [
+              3.53479853479854,
+              14.188034188034194
+            ],
+            "improved": 10,
+            "zero": 0,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 10,
+            "median": 3.076923076923066,
+            "ci95": [
+              0.0,
+              6.153846153846146
+            ],
+            "improved": 7,
+            "zero": 2,
+            "declined": 1
+          },
+          "listen_points": {
+            "n": 10,
+            "median": 12.698412698412696,
+            "ci95": [
+              5.555555555555554,
+              22.22222222222222
+            ],
+            "improved": 10,
+            "zero": 0,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 10,
+            "median": -0.3615573074181466,
+            "ci95": [
+              -0.9584978447651484,
+              -0.1593160514244829
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 9
+          },
+          "balanced_points": {
+            "n": 10,
+            "median": -5.048840048840049,
+            "ci95": [
+              -8.681318681318672,
+              -1.1782661782661776
+            ],
+            "improved": 2,
+            "zero": 0,
+            "declined": 8
+          },
+          "look_points": {
+            "n": 10,
+            "median": -2.3076923076923066,
+            "ci95": [
+              -6.923076923076927,
+              1.538461538461533
+            ],
+            "improved": 3,
+            "zero": 0,
+            "declined": 7
+          },
+          "listen_points": {
+            "n": 10,
+            "median": -6.349206349206348,
+            "ci95": [
+              -12.698412698412696,
+              1.5873015873015959
+            ],
+            "improved": 3,
+            "zero": 1,
+            "declined": 6
+          },
+          "lost_5_balanced_points": 5
+        }
+      },
+      "2": {
+        "lesion": {
+          "dprime": {
+            "n": 3,
+            "median": 0.6597726029177267,
+            "ci95": [
+              -0.4240576842237225,
+              1.7211224185340988
+            ],
+            "improved": 2,
+            "zero": 0,
+            "declined": 1
+          },
+          "balanced_points": {
+            "n": 3,
+            "median": 7.24053724053725,
+            "ci95": [
+              6.275946275946282,
+              18.852258852258856
+            ],
+            "improved": 3,
+            "zero": 0,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 3,
+            "median": 4.615384615384627,
+            "ci95": [
+              -6.15384615384616,
+              12.307692307692307
+            ],
+            "improved": 2,
+            "zero": 0,
+            "declined": 1
+          },
+          "listen_points": {
+            "n": 3,
+            "median": 20.63492063492064,
+            "ci95": [
+              7.936507936507937,
+              25.396825396825406
+            ],
+            "improved": 3,
+            "zero": 0,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 3,
+            "median": -2.7548178225852844,
+            "ci95": [
+              -2.8384508568717415,
+              -0.39427249269944475
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 3
+          },
+          "balanced_points": {
+            "n": 3,
+            "median": -23.24786324786325,
+            "ci95": [
+              -28.49816849816851,
+              -8.937728937728934
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 3
+          },
+          "look_points": {
+            "n": 3,
+            "median": -35.38461538461539,
+            "ci95": [
+              -36.92307692307692,
+              -4.615384615384627
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 3
+          },
+          "listen_points": {
+            "n": 3,
+            "median": -11.111111111111114,
+            "ci95": [
+              -52.38095238095238,
+              19.047619047619037
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 2
+          },
+          "lost_5_balanced_points": 3
+        }
+      },
+      "3": {
+        "lesion": {
+          "dprime": {
+            "n": 1,
+            "median": 1.140617554870555,
+            "ci95": [
+              1.140617554870555,
+              1.140617554870555
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 0
+          },
+          "balanced_points": {
+            "n": 1,
+            "median": 7.741147741147742,
+            "ci95": [
+              7.741147741147742,
+              7.741147741147742
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 1,
+            "median": 12.30769230769232,
+            "ci95": [
+              12.30769230769232,
+              12.30769230769232
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 0
+          },
+          "listen_points": {
+            "n": 1,
+            "median": 3.1746031746031775,
+            "ci95": [
+              3.1746031746031775,
+              3.1746031746031775
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 1,
+            "median": -4.543913267061799,
+            "ci95": [
+              -4.543913267061799,
+              -4.543913267061799
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 1
+          },
+          "balanced_points": {
+            "n": 1,
+            "median": -48.36385836385836,
+            "ci95": [
+              -48.36385836385836,
+              -48.36385836385836
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 1
+          },
+          "look_points": {
+            "n": 1,
+            "median": -3.07692307692308,
+            "ci95": [
+              -3.07692307692308,
+              -3.07692307692308
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 1
+          },
+          "listen_points": {
+            "n": 1,
+            "median": -93.65079365079364,
+            "ci95": [
+              -93.65079365079364,
+              -93.65079365079364
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 1
+          },
+          "lost_5_balanced_points": 1
+        }
+      }
+    },
+    "C42": {
+      "0": {
+        "lesion": {
+          "dprime": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "balanced_points": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "listen_points": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "balanced_points": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "listen_points": {
+            "n": 1,
+            "median": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        }
+      },
+      "0.25": {
+        "lesion": {
+          "dprime": {
+            "n": 2,
+            "median": -0.042132238831191104,
+            "ci95": [
+              -0.08426447766238221,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 1
+          },
+          "balanced_points": {
+            "n": 2,
+            "median": -0.805860805860803,
+            "ci95": [
+              -2.3809523809523796,
+              0.7692307692307736
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "look_points": {
+            "n": 2,
+            "median": 0.76923076923077,
+            "ci95": [
+              0.0,
+              1.53846153846154
+            ],
+            "improved": 1,
+            "zero": 1,
+            "declined": 0
+          },
+          "listen_points": {
+            "n": 2,
+            "median": -2.380952380952376,
+            "ci95": [
+              -4.761904761904752,
+              0.0
+            ],
+            "improved": 0,
+            "zero": 1,
+            "declined": 1
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 2,
+            "median": -0.06663202687498204,
+            "ci95": [
+              -0.646369154308339,
+              0.5131051005583749
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "balanced_points": {
+            "n": 2,
+            "median": -3.199023199023202,
+            "ci95": [
+              -9.523809523809533,
+              3.125763125763129
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "look_points": {
+            "n": 2,
+            "median": 1.53846153846154,
+            "ci95": [
+              0.0,
+              3.07692307692308
+            ],
+            "improved": 1,
+            "zero": 1,
+            "declined": 0
+          },
+          "listen_points": {
+            "n": 2,
+            "median": -7.936507936507937,
+            "ci95": [
+              -19.04761904761905,
+              3.1746031746031775
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 1
+          },
+          "lost_5_balanced_points": 1
+        }
+      },
+      "1.0": {
+        "lesion": {
+          "dprime": {
+            "n": 10,
+            "median": 1.1592823597758186,
+            "ci95": [
+              0.8731918725975512,
+              1.7823445127439386
+            ],
+            "improved": 10,
+            "zero": 0,
+            "declined": 0
+          },
+          "balanced_points": {
+            "n": 10,
+            "median": 13.443223443223445,
+            "ci95": [
+              8.717948717948715,
+              17.216117216117212
+            ],
+            "improved": 10,
+            "zero": 0,
+            "declined": 0
+          },
+          "look_points": {
+            "n": 10,
+            "median": 2.3076923076923066,
+            "ci95": [
+              0.7692307692307736,
+              10.0
+            ],
+            "improved": 8,
+            "zero": 1,
+            "declined": 1
+          },
+          "listen_points": {
+            "n": 10,
+            "median": 21.428571428571427,
+            "ci95": [
+              11.111111111111114,
+              29.36507936507936
+            ],
+            "improved": 10,
+            "zero": 0,
+            "declined": 0
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 10,
+            "median": -0.6600435571582051,
+            "ci95": [
+              -1.177168072414993,
+              -0.11008439410510995
+            ],
+            "improved": 2,
+            "zero": 0,
+            "declined": 8
+          },
+          "balanced_points": {
+            "n": 10,
+            "median": -6.227106227106226,
+            "ci95": [
+              -8.272283272283268,
+              -0.8180708180708223
+            ],
+            "improved": 1,
+            "zero": 0,
+            "declined": 9
+          },
+          "look_points": {
+            "n": 10,
+            "median": -2.3076923076923066,
+            "ci95": [
+              -7.692307692307693,
+              1.538461538461533
+            ],
+            "improved": 3,
+            "zero": 0,
+            "declined": 7
+          },
+          "listen_points": {
+            "n": 10,
+            "median": -7.936507936507937,
+            "ci95": [
+              -12.698412698412703,
+              0.0
+            ],
+            "improved": 2,
+            "zero": 1,
+            "declined": 7
+          },
+          "lost_5_balanced_points": 6
+        }
+      },
+      "2.0": {
+        "lesion": {
+          "dprime": {
+            "n": 5,
+            "median": 0.12810503616264723,
+            "ci95": [
+              -0.3711717076584189,
+              1.2804185353556323
+            ],
+            "improved": 3,
+            "zero": 0,
+            "declined": 2
+          },
+          "balanced_points": {
+            "n": 5,
+            "median": 4.7130647130647105,
+            "ci95": [
+              -4.566544566544579,
+              11.391941391941401
+            ],
+            "improved": 4,
+            "zero": 0,
+            "declined": 1
+          },
+          "look_points": {
+            "n": 5,
+            "median": -3.07692307692308,
+            "ci95": [
+              -12.307692307692314,
+              32.30769230769232
+            ],
+            "improved": 2,
+            "zero": 0,
+            "declined": 3
+          },
+          "listen_points": {
+            "n": 5,
+            "median": 6.349206349206355,
+            "ci95": [
+              -9.523809523809518,
+              22.22222222222222
+            ],
+            "improved": 4,
+            "zero": 0,
+            "declined": 1
+          },
+          "lost_5_balanced_points": 0
+        },
+        "intact": {
+          "dprime": {
+            "n": 5,
+            "median": -2.1639507686409765,
+            "ci95": [
+              -3.7251657267613103,
+              -0.05029869162344891
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 5
+          },
+          "balanced_points": {
+            "n": 5,
+            "median": -23.272283272283275,
+            "ci95": [
+              -45.09157509157509,
+              -5.83638583638583
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 5
+          },
+          "look_points": {
+            "n": 5,
+            "median": -32.307692307692314,
+            "ci95": [
+              -67.6923076923077,
+              -9.230769230769226
+            ],
+            "improved": 0,
+            "zero": 0,
+            "declined": 5
+          },
+          "listen_points": {
+            "n": 5,
+            "median": -12.698412698412696,
+            "ci95": [
+              -80.95238095238095,
+              20.634920634920633
+            ],
+            "improved": 2,
+            "zero": 0,
+            "declined": 3
+          },
+          "lost_5_balanced_points": 5
+        }
+      }
+    }
+  },
+  "holds": {
+    "C55": {
+      "U-F": {
+        "dprime": {
+          "n": 18,
+          "median": 0.8053385985779035,
+          "ci95": [
+            0.014031127766457319,
+            1.316496925365197
+          ],
+          "improved": 13,
+          "zero": 2,
+          "declined": 3
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": 7.490842490842496,
+          "ci95": [
+            3.534798534798533,
+            12.564102564102555
+          ],
+          "improved": 15,
+          "zero": 2,
+          "declined": 1
+        },
+        "look_points": {
+          "n": 18,
+          "median": 3.076923076923066,
+          "ci95": [
+            0.0,
+            5.384615384615387
+          ],
+          "improved": 11,
+          "zero": 4,
+          "declined": 3
+        },
+        "listen_points": {
+          "n": 18,
+          "median": 9.523809523809526,
+          "ci95": [
+            3.174603174603174,
+            20.63492063492064
+          ],
+          "improved": 15,
+          "zero": 3,
+          "declined": 0
+        },
+        "lost_5_balanced_points": 0
+      },
+      "U-B": {
+        "dprime": {
+          "n": 18,
+          "median": 1.0836589798755158,
+          "ci95": [
+            0.64738472331933,
+            1.783600298637607
+          ],
+          "improved": 16,
+          "zero": 2,
+          "declined": 0
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": 11.00122100122099,
+          "ci95": [
+            6.288156288156287,
+            23.272283272283268
+          ],
+          "improved": 15,
+          "zero": 2,
+          "declined": 1
+        },
+        "look_points": {
+          "n": 18,
+          "median": 5.384615384615376,
+          "ci95": [
+            3.076923076923073,
+            33.07692307692308
+          ],
+          "improved": 14,
+          "zero": 4,
+          "declined": 0
+        },
+        "listen_points": {
+          "n": 18,
+          "median": 11.111111111111114,
+          "ci95": [
+            3.1746031746031704,
+            15.079365079365079
+          ],
+          "improved": 13,
+          "zero": 2,
+          "declined": 3
+        },
+        "lost_5_balanced_points": 0
+      },
+      "B-F": {
+        "dprime": {
+          "n": 18,
+          "median": -0.257275912839698,
+          "ci95": [
+            -1.0256315981257265,
+            0.12753578401543608
+          ],
+          "improved": 6,
+          "zero": 2,
+          "declined": 10
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": 0.0,
+          "ci95": [
+            -16.00732600732601,
+            2.7655677655677664
+          ],
+          "improved": 8,
+          "zero": 2,
+          "declined": 8
+        },
+        "look_points": {
+          "n": 18,
+          "median": -6.92307692307692,
+          "ci95": [
+            -30.769230769230766,
+            0.0
+          ],
+          "improved": 2,
+          "zero": 5,
+          "declined": 11
+        },
+        "listen_points": {
+          "n": 18,
+          "median": 1.5873015873015888,
+          "ci95": [
+            -1.5873015873015888,
+            13.49206349206348
+          ],
+          "improved": 9,
+          "zero": 3,
+          "declined": 6
+        },
+        "lost_5_balanced_points": 7
+      },
+      "half_excess": {
+        "dprime": {
+          "n": 18,
+          "median": 0.7176754862138852,
+          "ci95": [
+            0.18077379519127568,
+            1.6089996600674983
+          ],
+          "improved": 16,
+          "zero": 2,
+          "declined": 0
+        },
+        "balanced_points": {
+          "n": 18,
+          "median": 5.949328449328451,
+          "ci95": [
+            0.4151404151404101,
+            20.518925518925517
+          ],
+          "improved": 13,
+          "zero": 2,
+          "declined": 3
+        },
+        "look_points": {
+          "n": 18,
+          "median": 7.6923076923076845,
+          "ci95": [
+            0.76923076923077,
+            31.923076923076923
+          ],
+          "improved": 13,
+          "zero": 4,
+          "declined": 1
+        },
+        "listen_points": {
+          "n": 18,
+          "median": 3.1746031746031793,
+          "ci95": [
+            -4.76190476190477,
+            7.93650793650794
+          ],
+          "improved": 10,
+          "zero": 2,
+          "declined": 6
+        },
+        "lost_5_balanced_points": 0
+      }
+    },
+    "C47": {
+      "U-F": {
+        "dprime": {
+          "n": 16,
+          "median": 0.2882210541221121,
+          "ci95": [
+            0.07269890137821877,
+            0.6320195933462105
+          ],
+          "improved": 14,
+          "zero": 0,
+          "declined": 2
+        },
+        "balanced_points": {
+          "n": 16,
+          "median": 4.460835429062151,
+          "ci95": [
+            1.935226645402686,
+            8.713120284610213
+          ],
+          "improved": 13,
+          "zero": 0,
+          "declined": 3
+        },
+        "look_points": {
+          "n": 16,
+          "median": 1.0948905109489004,
+          "ci95": [
+            -2.919708029197082,
+            2.189781021897815
+          ],
+          "improved": 10,
+          "zero": 0,
+          "declined": 6
+        },
+        "listen_points": {
+          "n": 16,
+          "median": 4.201680672268914,
+          "ci95": [
+            1.680672268907557,
+            16.806722689075627
+          ],
+          "improved": 13,
+          "zero": 0,
+          "declined": 3
+        },
+        "lost_5_balanced_points": 1
+      },
+      "U-B": {
+        "dprime": {
+          "n": 16,
+          "median": 0.28836885603541595,
+          "ci95": [
+            0.07061245893321888,
+            0.6022509842314787
+          ],
+          "improved": 13,
+          "zero": 0,
+          "declined": 3
+        },
+        "balanced_points": {
+          "n": 16,
+          "median": 3.6757038581856136,
+          "ci95": [
+            1.459854014598534,
+            9.553456419063991
+          ],
+          "improved": 13,
+          "zero": 0,
+          "declined": 3
+        },
+        "look_points": {
+          "n": 16,
+          "median": 1.459854014598534,
+          "ci95": [
+            -2.919708029197082,
+            2.919708029197082
+          ],
+          "improved": 9,
+          "zero": 1,
+          "declined": 6
+        },
+        "listen_points": {
+          "n": 16,
+          "median": 4.201680672268914,
+          "ci95": [
+            0.8403361344537927,
+            17.647058823529413
+          ],
+          "improved": 12,
+          "zero": 1,
+          "declined": 3
+        },
+        "lost_5_balanced_points": 1
+      },
+      "B-F": {
+        "dprime": {
+          "n": 16,
+          "median": 0.0,
+          "ci95": [
+            -0.018608063856120793,
+            0.018312460029513034
+          ],
+          "improved": 5,
+          "zero": 5,
+          "declined": 6
+        },
+        "balanced_points": {
+          "n": 16,
+          "median": 0.0,
+          "ci95": [
+            0.0,
+            0.18248175182481674
+          ],
+          "improved": 6,
+          "zero": 6,
+          "declined": 4
+        },
+        "look_points": {
+          "n": 16,
+          "median": 0.0,
+          "ci95": [
+            -0.729927007299267,
+            0.0
+          ],
+          "improved": 3,
+          "zero": 8,
+          "declined": 5
+        },
+        "listen_points": {
+          "n": 16,
+          "median": 0.0,
+          "ci95": [
+            0.0,
+            0.8403361344537785
+          ],
+          "improved": 5,
+          "zero": 9,
+          "declined": 2
+        },
+        "lost_5_balanced_points": 0
+      },
+      "half_excess": {
+        "dprime": {
+          "n": 16,
+          "median": 0.14587157471732742,
+          "ci95": [
+            0.03530622946660944,
+            0.31071790193656423
+          ],
+          "improved": 12,
+          "zero": 0,
+          "declined": 4
+        },
+        "balanced_points": {
+          "n": 16,
+          "median": 1.6753051585597802,
+          "ci95": [
+            0.23768631540207252,
+            4.8718027356928175
+          ],
+          "improved": 13,
+          "zero": 0,
+          "declined": 3
+        },
+        "look_points": {
+          "n": 16,
+          "median": 0.7299270072992741,
+          "ci95": [
+            -1.459854014598541,
+            1.4598540145985375
+          ],
+          "improved": 9,
+          "zero": 0,
+          "declined": 7
+        },
+        "listen_points": {
+          "n": 16,
+          "median": 2.100840336134457,
+          "ci95": [
+            0.41491596638655803,
+            9.663865546218485
+          ],
+          "improved": 12,
+          "zero": 0,
+          "declined": 4
+        },
+        "lost_5_balanced_points": 0
+      }
+    }
+  },
+  "pv_per_network": {
+    "s1001": {
+      "C40_dose": 0.378,
+      "C40_x": 2,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 1.7211224185340988,
+          "balanced_points": 18.852258852258856,
+          "look_points": 12.307692307692307,
+          "listen_points": 25.396825396825406
+        },
+        "intact": {
+          "dprime": -2.8384508568717415,
+          "balanced_points": -28.49816849816851,
+          "look_points": -4.615384615384627,
+          "listen_points": -52.38095238095238
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 1.7823445127439386,
+          "balanced_points": 17.216117216117212,
+          "look_points": 15.384615384615373,
+          "listen_points": 19.04761904761905
+        },
+        "intact": {
+          "dprime": -0.9031859362212344,
+          "balanced_points": -7.960927960927961,
+          "look_points": 1.538461538461533,
+          "listen_points": -17.460317460317455
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 1.7211224185340988,
+          "balanced_points": 18.852258852258856,
+          "look_points": 12.307692307692307,
+          "listen_points": 25.396825396825406
+        },
+        "U-B": {
+          "dprime": 2.5436552112497472,
+          "balanced_points": 34.66422466422467,
+          "look_points": 66.15384615384616,
+          "listen_points": 3.1746031746031775
+        },
+        "B-F": {
+          "dprime": -0.8225327927156486,
+          "balanced_points": -15.811965811965813,
+          "look_points": -53.846153846153854,
+          "listen_points": 22.22222222222223
+        },
+        "half_excess": {
+          "dprime": 1.6830940019826979,
+          "balanced_points": 25.23809523809524,
+          "look_points": 60.00000000000001,
+          "listen_points": -9.523809523809526
+        }
+      }
+    },
+    "s1003": {
+      "C40_dose": 0.5631,
+      "C40_x": 3,
+      "C42_x": 2.0,
+      "C40": {
+        "lesion": {
+          "dprime": 1.140617554870555,
+          "balanced_points": 7.741147741147742,
+          "look_points": 12.30769230769232,
+          "listen_points": 3.1746031746031775
+        },
+        "intact": {
+          "dprime": -4.543913267061799,
+          "balanced_points": -48.36385836385836,
+          "look_points": -3.07692307692308,
+          "listen_points": -93.65079365079364
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 1.2804185353556323,
+          "balanced_points": 11.391941391941401,
+          "look_points": 32.30769230769232,
+          "listen_points": -9.523809523809518
+        },
+        "intact": {
+          "dprime": -3.7251657267613103,
+          "balanced_points": -45.09157509157509,
+          "look_points": -9.230769230769226,
+          "listen_points": -80.95238095238095
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 1.140617554870555,
+          "balanced_points": 7.741147741147742,
+          "look_points": 12.30769230769232,
+          "listen_points": 3.1746031746031775
+        },
+        "U-B": {
+          "dprime": 2.2925231901314205,
+          "balanced_points": 32.95482295482296,
+          "look_points": 73.84615384615385,
+          "listen_points": -7.9365079365079225
+        },
+        "B-F": {
+          "dprime": -1.1519056352608654,
+          "balanced_points": -25.213675213675216,
+          "look_points": -61.53846153846153,
+          "listen_points": 11.1111111111111
+        },
+        "half_excess": {
+          "dprime": 1.722214412696143,
+          "balanced_points": 29.084249084249088,
+          "look_points": 67.6923076923077,
+          "listen_points": -9.523809523809511
+        }
+      }
+    },
+    "s1004": {
+      "C40_dose": 0.187,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 1.7178058056955696,
+          "balanced_points": 22.96703296703295,
+          "look_points": 3.076923076923066,
+          "listen_points": 42.85714285714284
+        },
+        "intact": {
+          "dprime": -0.43815286025914313,
+          "balanced_points": -4.590964590964603,
+          "look_points": -10.769230769230774,
+          "listen_points": 1.5873015873015959
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 2.1042250267393894,
+          "balanced_points": 24.55433455433453,
+          "look_points": 3.076923076923066,
+          "listen_points": 46.03174603174602
+        },
+        "intact": {
+          "dprime": -0.5075059494666263,
+          "balanced_points": -5.3601953601953625,
+          "look_points": -12.307692307692307,
+          "listen_points": 1.5873015873015959
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 1.7178058056955696,
+          "balanced_points": 22.96703296703295,
+          "look_points": 3.076923076923066,
+          "listen_points": 42.85714285714284
+        },
+        "U-B": {
+          "dprime": 0.9734161761665949,
+          "balanced_points": 9.474969474969456,
+          "look_points": 3.076923076923066,
+          "listen_points": 15.87301587301586
+        },
+        "B-F": {
+          "dprime": 0.7443896295289747,
+          "balanced_points": 13.492063492063494,
+          "look_points": 0.0,
+          "listen_points": 26.98412698412698
+        },
+        "half_excess": {
+          "dprime": 0.11451327331881012,
+          "balanced_points": -2.008547008547019,
+          "look_points": 1.538461538461533,
+          "listen_points": -5.555555555555561
+        }
+      }
+    },
+    "s1009": {
+      "C40_dose": 0.0946,
+      "C40_x": 0.5,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 1.8806825682913955,
+          "balanced_points": 16.617826617826623,
+          "look_points": 3.07692307692308,
+          "listen_points": 30.158730158730158
+        },
+        "intact": {
+          "dprime": -0.9376370797732352,
+          "balanced_points": -5.360195360195377,
+          "look_points": -12.307692307692307,
+          "listen_points": 1.5873015873015817
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 1.137645290629083,
+          "balanced_points": 14.38339438339439,
+          "look_points": -6.153846153846146,
+          "listen_points": 34.92063492063492
+        },
+        "intact": {
+          "dprime": -1.6520568569882763,
+          "balanced_points": -10.91575091575092,
+          "look_points": -12.307692307692307,
+          "listen_points": -9.523809523809518
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 1.8806825682913955,
+          "balanced_points": 16.617826617826623,
+          "look_points": 3.07692307692308,
+          "listen_points": 30.158730158730158
+        },
+        "U-B": {
+          "dprime": 1.6678191744836348,
+          "balanced_points": 12.649572649572647,
+          "look_points": 3.07692307692308,
+          "listen_points": 22.22222222222223
+        },
+        "B-F": {
+          "dprime": 0.21286339380776065,
+          "balanced_points": 3.9682539682539755,
+          "look_points": 0.0,
+          "listen_points": 7.93650793650793
+        },
+        "half_excess": {
+          "dprime": 0.7274778903379371,
+          "balanced_points": 4.340659340659336,
+          "look_points": 1.53846153846154,
+          "listen_points": 7.1428571428571495
+        }
+      }
+    },
+    "s1011": {
+      "C40_dose": 0.0935,
+      "C40_x": 0.5,
+      "C42_x": 0.25,
+      "C40": {
+        "lesion": {
+          "dprime": -0.32480273476749044,
+          "balanced_points": -3.07692307692308,
+          "look_points": -6.153846153846153,
+          "listen_points": 0.0
+        },
+        "intact": {
+          "dprime": 0.05418583024968893,
+          "balanced_points": 0.7936507936507979,
+          "look_points": 0.0,
+          "listen_points": 1.5873015873015959
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 0.0,
+          "balanced_points": 0.7692307692307736,
+          "look_points": 1.53846153846154,
+          "listen_points": 0.0
+        },
+        "intact": {
+          "dprime": 0.5131051005583749,
+          "balanced_points": 3.125763125763129,
+          "look_points": 3.07692307692308,
+          "listen_points": 3.1746031746031775
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": -0.32480273476749044,
+          "balanced_points": -3.07692307692308,
+          "look_points": -6.153846153846153,
+          "listen_points": 0.0
+        },
+        "U-B": {
+          "dprime": 0.6103174492856969,
+          "balanced_points": 7.863247863247864,
+          "look_points": 4.615384615384606,
+          "listen_points": 11.111111111111114
+        },
+        "B-F": {
+          "dprime": -0.9351201840531873,
+          "balanced_points": -10.940170940170944,
+          "look_points": -10.76923076923076,
+          "listen_points": -11.111111111111114
+        },
+        "half_excess": {
+          "dprime": 0.7727188166694421,
+          "balanced_points": 9.401709401709404,
+          "look_points": 7.692307692307683,
+          "listen_points": 11.111111111111114
+        }
+      }
+    },
+    "s1012": {
+      "C40_dose": 0.1882,
+      "C40_x": 1,
+      "C42_x": 2.0,
+      "C40": {
+        "lesion": {
+          "dprime": -0.30327218154312696,
+          "balanced_points": 0.04884004884004867,
+          "look_points": -3.07692307692308,
+          "listen_points": 3.1746031746031704
+        },
+        "intact": {
+          "dprime": -1.2688751137823506,
+          "balanced_points": -8.681318681318672,
+          "look_points": -3.07692307692308,
+          "listen_points": -14.285714285714278
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": -0.3711717076584189,
+          "balanced_points": 2.5030525030525155,
+          "look_points": -7.692307692307693,
+          "listen_points": 12.698412698412696
+        },
+        "intact": {
+          "dprime": -2.1639507686409765,
+          "balanced_points": -18.08302808302807,
+          "look_points": -10.76923076923076,
+          "listen_points": -25.396825396825406
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": -0.30327218154312696,
+          "balanced_points": 0.04884004884004867,
+          "look_points": -3.07692307692308,
+          "listen_points": 3.1746031746031704
+        },
+        "U-B": {
+          "dprime": 0.007560982167560626,
+          "balanced_points": -4.065934065934073,
+          "look_points": 6.153846153846146,
+          "listen_points": -14.285714285714285
+        },
+        "B-F": {
+          "dprime": -0.3108331637106876,
+          "balanced_points": 4.1147741147741215,
+          "look_points": -9.230769230769226,
+          "listen_points": 17.460317460317455
+        },
+        "half_excess": {
+          "dprime": 0.1591970729391241,
+          "balanced_points": -4.090354090354097,
+          "look_points": 7.692307692307686,
+          "listen_points": -15.87301587301587
+        }
+      }
+    },
+    "s1013": {
+      "C40_dose": 0.3692,
+      "C40_x": 2,
+      "C42_x": 2.0,
+      "C40": {
+        "lesion": {
+          "dprime": 0.6597726029177267,
+          "balanced_points": 6.275946275946282,
+          "look_points": 4.615384615384627,
+          "listen_points": 7.936507936507937
+        },
+        "intact": {
+          "dprime": -0.39427249269944475,
+          "balanced_points": -8.937728937728934,
+          "look_points": -36.92307692307692,
+          "listen_points": 19.047619047619037
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 0.4878090848016092,
+          "balanced_points": 4.7130647130647105,
+          "look_points": 3.07692307692308,
+          "listen_points": 6.349206349206355
+        },
+        "intact": {
+          "dprime": -0.05029869162344891,
+          "balanced_points": -5.83638583638583,
+          "look_points": -32.307692307692314,
+          "listen_points": 20.634920634920633
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.6597726029177267,
+          "balanced_points": 6.275946275946282,
+          "look_points": 4.615384615384627,
+          "listen_points": 7.936507936507937
+        },
+        "U-B": {
+          "dprime": 0.5322368189022906,
+          "balanced_points": 3.9682539682539613,
+          "look_points": 0.0,
+          "listen_points": 7.936507936507937
+        },
+        "B-F": {
+          "dprime": 0.12753578401543608,
+          "balanced_points": 2.307692307692321,
+          "look_points": 4.615384615384627,
+          "listen_points": 0.0
+        },
+        "half_excess": {
+          "dprime": 0.20235051744342725,
+          "balanced_points": 0.8302808302808202,
+          "look_points": -2.3076923076923137,
+          "listen_points": 3.9682539682539684
+        }
+      }
+    },
+    "s1014": {
+      "C40_dose": 0.1893,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 0.6170602475436509,
+          "balanced_points": 5.5067155067155085,
+          "look_points": 3.07692307692308,
+          "listen_points": 7.936507936507937
+        },
+        "intact": {
+          "dprime": -0.060658251586230616,
+          "balanced_points": -2.405372405372404,
+          "look_points": 1.538461538461533,
+          "listen_points": -6.349206349206341
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 0.6170602475436509,
+          "balanced_points": 5.531135531135533,
+          "look_points": 1.5384615384615472,
+          "listen_points": 9.523809523809518
+        },
+        "intact": {
+          "dprime": 0.1401106851703351,
+          "balanced_points": -0.8180708180708223,
+          "look_points": 1.538461538461533,
+          "listen_points": -3.1746031746031633
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.6170602475436509,
+          "balanced_points": 5.5067155067155085,
+          "look_points": 3.07692307692308,
+          "listen_points": 7.936507936507937
+        },
+        "U-B": {
+          "dprime": 1.845790651079455,
+          "balanced_points": 21.709401709401718,
+          "look_points": 32.30769230769231,
+          "listen_points": 11.111111111111114
+        },
+        "B-F": {
+          "dprime": -1.2287304035358042,
+          "balanced_points": -16.20268620268621,
+          "look_points": -29.230769230769226,
+          "listen_points": -3.1746031746031775
+        },
+        "half_excess": {
+          "dprime": 1.5372605273076296,
+          "balanced_points": 18.956043956043963,
+          "look_points": 30.769230769230766,
+          "listen_points": 7.142857142857146
+        }
+      }
+    },
+    "s1015": {
+      "C40_dose": 0.1896,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 0.9720574029892068,
+          "balanced_points": 11.904761904761898,
+          "look_points": 0.0,
+          "listen_points": 23.809523809523817
+        },
+        "intact": {
+          "dprime": -1.2265770533168583,
+          "balanced_points": -7.118437118437129,
+          "look_points": -1.538461538461533,
+          "listen_points": -12.698412698412696
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 0.9720574029892068,
+          "balanced_points": 11.904761904761898,
+          "look_points": 0.0,
+          "listen_points": 23.809523809523817
+        },
+        "intact": {
+          "dprime": -1.4511502086087518,
+          "balanced_points": -7.09401709401709,
+          "look_points": -3.07692307692308,
+          "listen_points": -11.1111111111111
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.9720574029892068,
+          "balanced_points": 11.904761904761898,
+          "look_points": 0.0,
+          "listen_points": 23.809523809523817
+        },
+        "U-B": {
+          "dprime": 1.1939017835844368,
+          "balanced_points": 8.681318681318686,
+          "look_points": 3.07692307692308,
+          "listen_points": 14.285714285714299
+        },
+        "B-F": {
+          "dprime": -0.22184438059522993,
+          "balanced_points": 3.223443223443212,
+          "look_points": -3.07692307692308,
+          "listen_points": 9.523809523809518
+        },
+        "half_excess": {
+          "dprime": 0.7078730820898333,
+          "balanced_points": 2.728937728937737,
+          "look_points": 3.07692307692308,
+          "listen_points": 2.3809523809523903
+        }
+      }
+    },
+    "s1016": {
+      "C40_dose": 0.1888,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 0.9509045942380803,
+          "balanced_points": 9.523809523809518,
+          "look_points": 0.0,
+          "listen_points": 19.04761904761905
+        },
+        "intact": {
+          "dprime": -0.17558007687843658,
+          "balanced_points": -5.506715506715494,
+          "look_points": -3.07692307692308,
+          "listen_points": -7.936507936507937
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 1.180919428922554,
+          "balanced_points": 12.673992673992672,
+          "look_points": 1.5384615384615472,
+          "listen_points": 23.80952380952381
+        },
+        "intact": {
+          "dprime": -0.3202076377678935,
+          "balanced_points": -7.838827838827839,
+          "look_points": -6.15384615384616,
+          "listen_points": -9.523809523809533
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.9509045942380803,
+          "balanced_points": 9.523809523809518,
+          "look_points": 0.0,
+          "listen_points": 19.04761904761905
+        },
+        "U-B": {
+          "dprime": 0.684451997352963,
+          "balanced_points": 7.936507936507937,
+          "look_points": 0.0,
+          "listen_points": 15.873015873015873
+        },
+        "B-F": {
+          "dprime": 0.26645259688511724,
+          "balanced_points": 1.5873015873015817,
+          "look_points": 0.0,
+          "listen_points": 3.1746031746031775
+        },
+        "half_excess": {
+          "dprime": 0.2089997002339229,
+          "balanced_points": 3.1746031746031775,
+          "look_points": 0.0,
+          "listen_points": 6.349206349206348
+        }
+      }
+    },
+    "s1017": {
+      "C40_dose": 0.1891,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 0.4878143877251473,
+          "balanced_points": 5.506715506715494,
+          "look_points": 3.076923076923066,
+          "listen_points": 7.9365079365079225
+        },
+        "intact": {
+          "dprime": -0.4283135175862993,
+          "balanced_points": 0.7692307692307736,
+          "look_points": 1.5384615384615472,
+          "listen_points": 0.0
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 0.2537973855588711,
+          "balanced_points": 3.943833943833937,
+          "look_points": 1.538461538461533,
+          "listen_points": 6.349206349206341
+        },
+        "intact": {
+          "dprime": -0.8125811648497838,
+          "balanced_points": -0.7692307692307736,
+          "look_points": -1.538461538461533,
+          "listen_points": 0.0
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.4878143877251473,
+          "balanced_points": 5.506715506715494,
+          "look_points": 3.076923076923066,
+          "listen_points": 7.9365079365079225
+        },
+        "U-B": {
+          "dprime": 2.0215658388242597,
+          "balanced_points": 24.835164835164818,
+          "look_points": 35.38461538461537,
+          "listen_points": 14.285714285714278
+        },
+        "B-F": {
+          "dprime": -1.5337514510991124,
+          "balanced_points": -19.328449328449324,
+          "look_points": -32.30769230769231,
+          "listen_points": -6.349206349206355
+        },
+        "half_excess": {
+          "dprime": 1.777658644961686,
+          "balanced_points": 22.08180708180707,
+          "look_points": 33.84615384615384,
+          "listen_points": 10.317460317460316
+        }
+      }
+    },
+    "s1018": {
+      "C40_dose": 0.0,
+      "C40_x": 0,
+      "C42_x": 0,
+      "C40": {
+        "lesion": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "intact": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "intact": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "U-B": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "B-F": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "half_excess": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        }
+      }
+    },
+    "s1019": {
+      "C40_dose": 0.0,
+      "C40_x": 0,
+      "C42_x": 0.25,
+      "C40": {
+        "lesion": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "intact": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": -0.08426447766238221,
+          "balanced_points": -2.3809523809523796,
+          "look_points": 0.0,
+          "listen_points": -4.761904761904752
+        },
+        "intact": {
+          "dprime": -0.646369154308339,
+          "balanced_points": -9.523809523809533,
+          "look_points": 0.0,
+          "listen_points": -19.04761904761905
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "U-B": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "B-F": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        },
+        "half_excess": {
+          "dprime": 0.0,
+          "balanced_points": 0.0,
+          "look_points": 0.0,
+          "listen_points": 0.0
+        }
+      }
+    },
+    "s1020": {
+      "C40_dose": 0.1888,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 1.2168378679594543,
+          "balanced_points": 15.604395604395592,
+          "look_points": 16.92307692307692,
+          "listen_points": 14.285714285714278
+        },
+        "intact": {
+          "dprime": 0.10003884955767361,
+          "balanced_points": 0.04884004884004867,
+          "look_points": -3.07692307692308,
+          "listen_points": 3.1746031746031775
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 1.4260507460287697,
+          "balanced_points": 17.912087912087912,
+          "look_points": 21.538461538461547,
+          "listen_points": 14.285714285714278
+        },
+        "intact": {
+          "dprime": 0.10003884955767361,
+          "balanced_points": 0.04884004884004867,
+          "look_points": -3.07692307692308,
+          "listen_points": 3.1746031746031775
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 1.2168378679594543,
+          "balanced_points": 15.604395604395592,
+          "look_points": 16.92307692307692,
+          "listen_points": 14.285714285714278
+        },
+        "U-B": {
+          "dprime": 0.8136604108555381,
+          "balanced_points": 15.360195360195362,
+          "look_points": 32.3076923076923,
+          "listen_points": -1.5873015873015817
+        },
+        "B-F": {
+          "dprime": 0.40317745710391617,
+          "balanced_points": 0.24420024420022912,
+          "look_points": -15.38461538461538,
+          "listen_points": 15.87301587301586
+        },
+        "half_excess": {
+          "dprime": 0.20524147687581096,
+          "balanced_points": 7.557997557997567,
+          "look_points": 23.84615384615384,
+          "listen_points": -8.73015873015872
+        }
+      }
+    },
+    "s1021": {
+      "C40_dose": 0.1891,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 1.428702501111593,
+          "balanced_points": 8.632478632478623,
+          "look_points": 6.153846153846146,
+          "listen_points": 11.111111111111114
+        },
+        "intact": {
+          "dprime": -0.9584978447651484,
+          "balanced_points": -9.49938949938948,
+          "look_points": -1.538461538461533,
+          "listen_points": -17.460317460317455
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 1.8570160186978928,
+          "balanced_points": 9.401709401709397,
+          "look_points": 7.692307692307693,
+          "listen_points": 11.111111111111114
+        },
+        "intact": {
+          "dprime": -0.9031859362212344,
+          "balanced_points": -8.705738705738696,
+          "look_points": -1.538461538461533,
+          "listen_points": -15.873015873015873
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 1.428702501111593,
+          "balanced_points": 8.632478632478623,
+          "look_points": 6.153846153846146,
+          "listen_points": 11.111111111111114
+        },
+        "U-B": {
+          "dprime": 1.721409946195759,
+          "balanced_points": 12.527472527472526,
+          "look_points": 10.76923076923076,
+          "listen_points": 14.285714285714292
+        },
+        "B-F": {
+          "dprime": -0.292707445084166,
+          "balanced_points": -3.8949938949939025,
+          "look_points": -4.615384615384613,
+          "listen_points": -3.1746031746031775
+        },
+        "half_excess": {
+          "dprime": 1.0070586956399625,
+          "balanced_points": 8.211233211233214,
+          "look_points": 7.692307692307686,
+          "listen_points": 8.730158730158735
+        }
+      }
+    },
+    "s1023": {
+      "C40_dose": 0.366,
+      "C40_x": 2,
+      "C42_x": 2.0,
+      "C40": {
+        "lesion": {
+          "dprime": -0.4240576842237225,
+          "balanced_points": 7.24053724053725,
+          "look_points": -6.15384615384616,
+          "listen_points": 20.63492063492064
+        },
+        "intact": {
+          "dprime": -2.7548178225852844,
+          "balanced_points": -23.24786324786325,
+          "look_points": -35.38461538461539,
+          "listen_points": -11.111111111111114
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 0.12810503616264723,
+          "balanced_points": 9.572649572649581,
+          "look_points": -3.07692307692308,
+          "listen_points": 22.22222222222222
+        },
+        "intact": {
+          "dprime": -2.7515704331325717,
+          "balanced_points": -23.272283272283275,
+          "look_points": -33.84615384615385,
+          "listen_points": -12.698412698412696
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": -0.4240576842237225,
+          "balanced_points": 7.24053724053725,
+          "look_points": -6.15384615384616,
+          "listen_points": 20.63492063492064
+        },
+        "U-B": {
+          "dprime": 2.5824850875621386,
+          "balanced_points": 43.41880341880342,
+          "look_points": 64.61538461538461,
+          "listen_points": 22.22222222222222
+        },
+        "B-F": {
+          "dprime": -3.006542771785861,
+          "balanced_points": -36.17826617826617,
+          "look_points": -70.76923076923077,
+          "listen_points": -1.5873015873015817
+        },
+        "half_excess": {
+          "dprime": 2.794513929674,
+          "balanced_points": 39.798534798534796,
+          "look_points": 67.6923076923077,
+          "listen_points": 11.904761904761902
+        }
+      }
+    },
+    "s456": {
+      "C40_dose": 0.1896,
+      "C40_x": 1,
+      "C42_x": 1.0,
+      "C40": {
+        "lesion": {
+          "dprime": 1.492376295859839,
+          "balanced_points": 14.188034188034194,
+          "look_points": 6.15384615384616,
+          "listen_points": 22.22222222222222
+        },
+        "intact": {
+          "dprime": -0.2948010972499939,
+          "balanced_points": -2.405372405372404,
+          "look_points": 1.538461538461533,
+          "listen_points": -6.349206349206355
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": 1.1293234976514515,
+          "balanced_points": 14.212454212454219,
+          "look_points": 4.615384615384627,
+          "listen_points": 23.809523809523803
+        },
+        "intact": {
+          "dprime": -0.2948010972499939,
+          "balanced_points": -2.405372405372404,
+          "look_points": 1.538461538461533,
+          "listen_points": -6.349206349206355
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 1.492376295859839,
+          "balanced_points": 14.188034188034194,
+          "look_points": 6.15384615384616,
+          "listen_points": 22.22222222222222
+        },
+        "U-B": {
+          "dprime": 0.8805688413507942,
+          "balanced_points": 4.7130647130647105,
+          "look_points": 3.07692307692308,
+          "listen_points": 6.349206349206341
+        },
+        "B-F": {
+          "dprime": 0.6118074545090448,
+          "balanced_points": 9.474969474969484,
+          "look_points": 3.07692307692308,
+          "listen_points": 15.87301587301588
+        },
+        "half_excess": {
+          "dprime": 0.13438069342087466,
+          "balanced_points": -2.3809523809523867,
+          "look_points": 0.0,
+          "listen_points": -4.76190476190477
+        }
+      }
+    },
+    "s7": {
+      "C40_dose": 0.1812,
+      "C40_x": 1,
+      "C42_x": 2.0,
+      "C40": {
+        "lesion": {
+          "dprime": 0.028062255532914637,
+          "balanced_points": 1.5628815628815715,
+          "look_points": 1.5384615384615472,
+          "listen_points": 1.5873015873015817
+        },
+        "intact": {
+          "dprime": -0.2579738512627352,
+          "balanced_points": -10.744810744810735,
+          "look_points": -23.07692307692308,
+          "listen_points": 1.5873015873015959
+        }
+      },
+      "C42": {
+        "lesion": {
+          "dprime": -0.30088241099131885,
+          "balanced_points": -4.566544566544579,
+          "look_points": -12.307692307692314,
+          "listen_points": 3.1746031746031633
+        },
+        "intact": {
+          "dprime": -1.5056022806815919,
+          "balanced_points": -33.05250305250304,
+          "look_points": -67.6923076923077,
+          "listen_points": 1.5873015873015959
+        }
+      },
+      "C55": {
+        "U-F": {
+          "dprime": 0.028062255532914637,
+          "balanced_points": 1.5628815628815715,
+          "look_points": 1.5384615384615472,
+          "listen_points": 1.5873015873015817
+        },
+        "U-B": {
+          "dprime": 1.6947699205938243,
+          "balanced_points": 26.44688644688646,
+          "look_points": 33.846153846153854,
+          "listen_points": 19.04761904761905
+        },
+        "B-F": {
+          "dprime": -1.6667076650609096,
+          "balanced_points": -24.884004884004888,
+          "look_points": -32.30769230769231,
+          "listen_points": -17.46031746031747
+        },
+        "half_excess": {
+          "dprime": 1.680738792827367,
+          "balanced_points": 25.665445665445674,
+          "look_points": 33.07692307692308,
+          "listen_points": 18.25396825396826
+        }
+      }
+    }
+  },
+  "recurrent_per_network": {
+    "s1001": {
+      "U-F": {
+        "dprime": 0.6214358038731285,
+        "balanced_points": 22.069557750107336,
+        "look_points": -2.919708029197082,
+        "listen_points": 47.058823529411775
+      },
+      "U-B": {
+        "dprime": 0.6214358038731285,
+        "balanced_points": 22.069557750107336,
+        "look_points": -2.919708029197082,
+        "listen_points": 47.058823529411775
+      },
+      "B-F": {
+        "dprime": 0.0,
+        "balanced_points": 0.0,
+        "look_points": 0.0,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.31071790193656423,
+        "balanced_points": 11.034778875053668,
+        "look_points": -1.459854014598541,
+        "listen_points": 23.529411764705888
+      }
+    },
+    "s1010": {
+      "U-F": {
+        "dprime": 0.07061245893321888,
+        "balanced_points": -1.404649451021271,
+        "look_points": -3.649635036496342,
+        "listen_points": 0.8403361344537927
+      },
+      "U-B": {
+        "dprime": 0.07061245893321888,
+        "balanced_points": -1.404649451021271,
+        "look_points": -3.649635036496342,
+        "listen_points": 0.8403361344537927
+      },
+      "B-F": {
+        "dprime": 0.0,
+        "balanced_points": 0.0,
+        "look_points": 0.0,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.03530622946660944,
+        "balanced_points": -0.7023247255106355,
+        "look_points": -1.824817518248171,
+        "listen_points": 0.42016806722689637
+      }
+    },
+    "s1011": {
+      "U-F": {
+        "dprime": -1.0136585764755655,
+        "balanced_points": -7.9617248359197745,
+        "look_points": -5.839416058394164,
+        "listen_points": -10.08403361344537
+      },
+      "U-B": {
+        "dprime": -0.9953857193108366,
+        "balanced_points": -7.596761332270127,
+        "look_points": -5.10948905109489,
+        "listen_points": -10.08403361344537
+      },
+      "B-F": {
+        "dprime": -0.018272857164728817,
+        "balanced_points": -0.3649635036496477,
+        "look_points": -0.7299270072992741,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": -0.4885564310730539,
+        "balanced_points": -3.6158989143102396,
+        "look_points": -2.189781021897808,
+        "listen_points": -5.042016806722685
+      }
+    },
+    "s1012": {
+      "U-F": {
+        "dprime": 0.24451031295171854,
+        "balanced_points": 3.6158989143102644,
+        "look_points": 2.189781021897815,
+        "listen_points": 5.0420168067227
+      },
+      "U-B": {
+        "dprime": 0.24451031295171854,
+        "balanced_points": 3.6158989143102644,
+        "look_points": 2.189781021897815,
+        "listen_points": 5.0420168067227
+      },
+      "B-F": {
+        "dprime": 0.0,
+        "balanced_points": 0.0,
+        "look_points": 0.0,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.12225515647585927,
+        "balanced_points": 1.8079494571551322,
+        "look_points": 1.0948905109489075,
+        "listen_points": 2.52100840336135
+      }
+    },
+    "s1013": {
+      "U-F": {
+        "dprime": 0.30175985820534956,
+        "balanced_points": 2.3553947126295895,
+        "look_points": 2.189781021897815,
+        "listen_points": 2.52100840336135
+      },
+      "U-B": {
+        "dprime": 0.32036792206147036,
+        "balanced_points": 2.720358216279223,
+        "look_points": 2.919708029197082,
+        "listen_points": 2.52100840336135
+      },
+      "B-F": {
+        "dprime": -0.018608063856120793,
+        "balanced_points": -0.3649635036496335,
+        "look_points": -0.729927007299267,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.16948799295879557,
+        "balanced_points": 1.5426608599644283,
+        "look_points": 1.8248175182481745,
+        "listen_points": 1.260504201680675
+      }
+    },
+    "s1014": {
+      "U-F": {
+        "dprime": -0.05986902819548945,
+        "balanced_points": 3.119057842114927,
+        "look_points": 8.759124087591232,
+        "listen_points": -2.52100840336135
+      },
+      "U-B": {
+        "dprime": -0.040897807940527775,
+        "balanced_points": 3.063853278537678,
+        "look_points": 9.489051094890506,
+        "listen_points": -3.3613445378151283
+      },
+      "B-F": {
+        "dprime": -0.018971220254961674,
+        "balanced_points": 0.05520456357724868,
+        "look_points": -0.7299270072992741,
+        "listen_points": 0.8403361344537785
+      },
+      "half_excess": {
+        "dprime": -0.01096329384278305,
+        "balanced_points": 1.5043243574802148,
+        "look_points": 5.10948905109489,
+        "listen_points": -2.1008403361344534
+      }
+    },
+    "s1015": {
+      "U-F": {
+        "dprime": 0.853022995652676,
+        "balanced_points": 12.439428326074946,
+        "look_points": 2.189781021897815,
+        "listen_points": 22.68907563025209
+      },
+      "U-B": {
+        "dprime": 0.8759037697712984,
+        "balanced_points": 12.384223762497697,
+        "look_points": 2.919708029197082,
+        "listen_points": 21.848739495798313
+      },
+      "B-F": {
+        "dprime": -0.022880774118622327,
+        "balanced_points": 0.05520456357724868,
+        "look_points": -0.729927007299267,
+        "listen_points": 0.8403361344537785
+      },
+      "half_excess": {
+        "dprime": 0.44939227194496034,
+        "balanced_points": 6.164509599460224,
+        "look_points": 1.8248175182481745,
+        "listen_points": 10.504201680672267
+      }
+    },
+    "s1016": {
+      "U-F": {
+        "dprime": 0.6320195933462105,
+        "balanced_points": 5.7719438140219665,
+        "look_points": 1.459854014598534,
+        "listen_points": 10.084033613445385
+      },
+      "U-B": {
+        "dprime": 0.6022509842314787,
+        "balanced_points": 5.7719438140219665,
+        "look_points": 1.459854014598534,
+        "listen_points": 10.084033613445385
+      },
+      "B-F": {
+        "dprime": 0.02976860911473178,
+        "balanced_points": 0.0,
+        "look_points": 0.0,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.28624118755837347,
+        "balanced_points": 2.8859719070109833,
+        "look_points": 0.729927007299267,
+        "listen_points": 5.0420168067226925
+      }
+    },
+    "s1017": {
+      "U-F": {
+        "dprime": 0.5496189073091182,
+        "balanced_points": 8.713120284610213,
+        "look_points": 1.4598540145985623,
+        "listen_points": 15.966386554621856
+      },
+      "U-B": {
+        "dprime": 0.5940672668772387,
+        "balanced_points": 9.553456419063991,
+        "look_points": 1.4598540145985623,
+        "listen_points": 17.647058823529413
+      },
+      "B-F": {
+        "dprime": -0.04444835956812043,
+        "balanced_points": -0.8403361344537785,
+        "look_points": 0.0,
+        "listen_points": -1.680672268907557
+      },
+      "half_excess": {
+        "dprime": 0.31925781322267954,
+        "balanced_points": 5.196896276758885,
+        "look_points": 0.7299270072992812,
+        "listen_points": 9.663865546218485
+      }
+    },
+    "s1018": {
+      "U-F": {
+        "dprime": 0.2746822500388746,
+        "balanced_points": 1.205299638103412,
+        "look_points": 0.729927007299267,
+        "listen_points": 1.680672268907557
+      },
+      "U-B": {
+        "dprime": 0.25636979000936155,
+        "balanced_points": 0.8403361344537785,
+        "look_points": 0.0,
+        "listen_points": 1.680672268907557
+      },
+      "B-F": {
+        "dprime": 0.018312460029513034,
+        "balanced_points": 0.3649635036496335,
+        "look_points": 0.729927007299267,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.11902866498992426,
+        "balanced_points": 0.23768631540207252,
+        "look_points": -0.3649635036496335,
+        "listen_points": 0.8403361344537785
+      }
+    },
+    "s1019": {
+      "U-F": {
+        "dprime": 0.04362257856283991,
+        "balanced_points": 8.03839784088818,
+        "look_points": -0.729927007299267,
+        "listen_points": 16.806722689075627
+      },
+      "U-B": {
+        "dprime": 0.0017853174354476309,
+        "balanced_points": 7.198061706434402,
+        "look_points": -0.729927007299267,
+        "listen_points": 15.126050420168063
+      },
+      "B-F": {
+        "dprime": 0.04183726112739228,
+        "balanced_points": 0.8403361344537785,
+        "look_points": 0.0,
+        "listen_points": 1.6806722689075642
+      },
+      "half_excess": {
+        "dprime": -0.020025971845972323,
+        "balanced_points": 3.1788627859903116,
+        "look_points": -0.3649635036496335,
+        "listen_points": 6.7226890756302495
+      }
+    },
+    "s1020": {
+      "U-F": {
+        "dprime": 0.2071264016520158,
+        "balanced_points": 9.743605471385635,
+        "look_points": 21.167883211678834,
+        "listen_points": -1.680672268907557
+      },
+      "U-B": {
+        "dprime": 0.2071264016520158,
+        "balanced_points": 9.743605471385635,
+        "look_points": 21.167883211678834,
+        "listen_points": -1.680672268907557
+      },
+      "B-F": {
+        "dprime": 0.0,
+        "balanced_points": 0.0,
+        "look_points": 0.0,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.1035632008260079,
+        "balanced_points": 4.8718027356928175,
+        "look_points": 10.583941605839417,
+        "listen_points": -0.8403361344537785
+      }
+    },
+    "s1021": {
+      "U-F": {
+        "dprime": 1.1202451006287943,
+        "balanced_points": 12.970005520456354,
+        "look_points": 0.729927007299267,
+        "listen_points": 25.21008403361344
+      },
+      "U-B": {
+        "dprime": 1.3419399064503765,
+        "balanced_points": 13.755137091332884,
+        "look_points": 1.459854014598534,
+        "listen_points": 26.050420168067227
+      },
+      "B-F": {
+        "dprime": -0.22169480582158219,
+        "balanced_points": -0.7851315708765298,
+        "look_points": -0.729927007299267,
+        "listen_points": -0.8403361344537856
+      },
+      "half_excess": {
+        "dprime": 0.7818173561359794,
+        "balanced_points": 7.270134331104707,
+        "look_points": 1.0948905109489004,
+        "listen_points": 13.445378151260506
+      }
+    },
+    "s1022": {
+      "U-F": {
+        "dprime": 0.07269890137821877,
+        "balanced_points": 2.66515365270196,
+        "look_points": 3.649635036496356,
+        "listen_points": 1.6806722689075713
+      },
+      "U-B": {
+        "dprime": -0.015702812658876963,
+        "balanced_points": 1.459854014598534,
+        "look_points": 2.919708029197082,
+        "listen_points": 0.0
+      },
+      "B-F": {
+        "dprime": 0.08840171403709574,
+        "balanced_points": 1.2052996381034262,
+        "look_points": 0.7299270072992741,
+        "listen_points": 1.6806722689075713
+      },
+      "half_excess": {
+        "dprime": -0.05205226334798635,
+        "balanced_points": 0.12727718824755385,
+        "look_points": 1.094890510948904,
+        "listen_points": -0.8403361344537856
+      }
+    },
+    "s1023": {
+      "U-F": {
+        "dprime": 0.6338457106973774,
+        "balanced_points": 5.305771943814037,
+        "look_points": -14.598540145985389,
+        "listen_points": 25.21008403361344
+      },
+      "U-B": {
+        "dprime": 0.5370071399009526,
+        "balanced_points": 3.735508802060963,
+        "look_points": -16.05839416058395,
+        "listen_points": 23.52941176470587
+      },
+      "B-F": {
+        "dprime": 0.09683857079642477,
+        "balanced_points": 1.570263141753074,
+        "look_points": 1.4598540145985623,
+        "listen_points": 1.6806722689075713
+      },
+      "half_excess": {
+        "dprime": 0.22008428455226392,
+        "balanced_points": 1.0826228301539444,
+        "look_points": -8.759124087591257,
+        "listen_points": 10.92436974789915
+      }
+    },
+    "s404": {
+      "U-F": {
+        "dprime": 0.7628967130005477,
+        "balanced_points": -0.14414524934059614,
+        "look_points": -3.649635036496349,
+        "listen_points": 3.3613445378151283
+      },
+      "U-B": {
+        "dprime": 0.7628967130005477,
+        "balanced_points": -0.14414524934059614,
+        "look_points": -3.649635036496349,
+        "listen_points": 3.3613445378151283
+      },
+      "B-F": {
+        "dprime": 0.0,
+        "balanced_points": 0.0,
+        "look_points": 0.0,
+        "listen_points": 0.0
+      },
+      "half_excess": {
+        "dprime": 0.38144835650027387,
+        "balanced_points": -0.07207262467029807,
+        "look_points": -1.8248175182481745,
+        "listen_points": 1.6806722689075642
+      }
+    }
+  },
+  "inputs_sha256": {
+    "/home/alexdoran/b12_b15_20261123/mdgain_source_20261125/SHA256SUMS.txt": "d13e1575afd98eed133faa4b79552dc2203efba8e5084c6de914fb56b79d0a86",
+    "/home/alexdoran/b12_b15_20261123/mdrel_source_20261125/SHA256SUMS.txt": "b30e6402380a7c59a9edeef511b724952a0a64a8de77744b30d0248b956d24c3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/REL_ROSTER_20261125.json": "d113d114c916bae917ca3573109d7ac2ce8c5c02970f65db5ad379a0c689f5f4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/canon_verdict.py": "6061cda527d5d86ce4623dc72180d70d7daf0be0bc850ab585abb0074f99a428",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/mdgain_launch.sh": "9921411941914e1f750f438724443f7aec30b9f0aa36d755c56923cd97fa85a5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/mdrel_launch.sh": "d748b06d27ea983147f499351f638b5909ecbe61343f6bb3929c1fd0bb51a433",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/roster18.json": "56f3f3890d02fd8a2db62ec92e01fb5ca61f87a56f6adb4ef3f6ad48928ccf32",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/roster_doses.txt": "de9f34da404ed1c28434fe44286bd412f7a7bfac7f1c2fdcbdf12eba0b512f86",
+    "/var/tmp/alexdoran_pvhold_20261125/roster_ph.txt": "fd8971058a5230b68f0b1fdf20694a73348ef8ef6038e3796bf6c2c1e0a702cc",
+    "/var/tmp/alexdoran_pvhold_20261125/sepctl_cell.sh": "e3f8ac534b2f4046535caf90acac38e96fdeb28b3055b1e0f7ffd6f03ff61f01",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1001.txt": "c96f5569dabbbc049b69032aab1287782d00a023706dd4c209c59461a43f4edb",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1010.txt": "b7a09b04fbe4f1a5efb8315aac647aa5d4b47bd7cbadfbe04e422764ca533942",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1011.txt": "402f77634de0746303920cf3510e0c2e364480d40ecdf625b374ab48e4b511fe",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1012.txt": "66b658265b1a6de6fb4e104ff288fdf8caed7e68912b7dbad08c0558df757c7f",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1013.txt": "2cccc7df01e6e7fc736875ba281a00cdd1147399cf34ac9106512fb7a79ed5af",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1014.txt": "e6eecf8af8724ae78c51078190cb77fed32617623baeb57c84ff9fea6af08812",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1015.txt": "60630fa5210f9b98783754cd040d995e6702df0020b8d5f2b65399c6ab8af98b",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1016.txt": "ee5511cfba0779704d40152bf417c09022a58d09ded32145534d9bd1b953e32e",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1017.txt": "db0a9a010995891f6d6ee3182640a1d982188f481f14e1b002bd55200ebd1ba7",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1018.txt": "29b2d4c96fedadd9d8bf2e478be1c4eb44f19e6137f5d283925d2a0968219639",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1019.txt": "024c0211b8783a36db2e0e2d3a7433e9e52df26dfd87487d61e2aeb7e962d3a0",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1020.txt": "40e53fdbce7a7edebae498ca67694292d4e08fdb1793c813814e1ae78bcc2c62",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1021.txt": "4bbc1a390b4a036b5d81200203fbe00fa4d287f911609936967476e54c495b0d",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1022.txt": "0fd1c4809d2fbb270a60b0f4cb4dca477f81895eb4d286cbe47a9588d385d1fa",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1023.txt": "368c34e5644fdf3268c09893b9ff71b0b6d9f474be7bf643b60b502b54371cfc",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s404.txt": "f135a0ea7f5c19407ef0fa224c2253a8aea916d0eb631035693a8c8d2e3f8e01",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1001.txt": "7424700ffd0e544824b2648ecdf0e37836b8d09f3077eaadb998d6def05cb831",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1010.txt": "a581999765f3eb5d2727285ed4e685639031de366230fddd323d7953abe7f020",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1011.txt": "79ce485fb162908aefb334e79a9c70be1d95d5e73fd8007fcf0f3077702e5bb0",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1012.txt": "f3ec4aa225db0d101917f3676dc66e2d84e4442ec76e9364451d20e484aa75a6",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1013.txt": "182dcb932667757e390ee1449c5d6e54851e885553b28cc3362eb34531a6bc5f",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1014.txt": "f3fbf29503d1aa95b7a19b25aac883ffb4ba480a56572549cdff0073c68971c6",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1015.txt": "151042ce540d2a7702d24ea63f96b5dc54fdb54e4e2065acd00b2c95a16794cf",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1016.txt": "c386936e71580a0632a1d3ea533c03a2e3e256d55466770f6438b43a9bc02a7c",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1017.txt": "2299c566e47e5fe1b1bd83c35609c8175cccb682c4659ce50eff0610b6ceefa8",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1018.txt": "81db078d4d623af26bd12a3714dd14975532534a85aea1fe2d63169d27b7a296",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1019.txt": "7eab9919a68bb6d19da983a623971d1200485213a1a7cec2d7cdd0278939e9fe",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1020.txt": "3b1887398ac2988e933096e27329e28888b0a644c58b4ae68f2bd799f1b71944",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1021.txt": "03d48d4d03277cd9752f2596fb6cf28e6aa413dedc9b117b96f2850e879f5fc4",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1022.txt": "294e448bc4e0bbac01ca70af392e1dab509e65a630fc174c49d79ba070f38e7f",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1023.txt": "bcbbc45e152e5dcc150a07488dc7d914a4e025c5d2b42ce5d48f4ee399051d9a",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s404.txt": "d2b415d10e8bb19cfbe5eb57b7fad9780a43e90cc93ca67a5fc2137953ce6aff"
+  },
+  "freeze": "CODEX_L4_SEQ2_PINS_20261126",
+  "batch_seeds": [
+    97526000,
+    97526001,
+    97526002,
+    97526003
+  ],
+  "trial_masks_0_based": {
+    "C40_C42_C55": [
+      128,
+      256
+    ],
+    "C47": [
+      0,
+      256
+    ]
+  },
+  "seed0": 97526000,
+  "scorer_sha256": "b1ce51308bc9926da9774eba84f98f592d9a5a7ed1566913250b30677113489d",
+  "driver_sha256": "6f27132e6579fa40f158a745e3e3feed56f6b5d5b932a80d7755c720632dc42f",
+  "raw_sha256": {
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1001_pv_output_hypo/MW_s1001_W.npz": "266250362bfcb09b7911a9b2364455f5f119b28b5aaebce01297fe18ea37a992",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1001_pv_output_hypo/MW_s1001_G0p378.npz": "9abaf3610ebe27ed14436b7cd455f83bf28e6f5c45cce7312db177ed19e12c57",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1001_pv_output_hypo/MW_s1001_H0p378.npz": "08fe2d82961d311b4b1491daf792ac5dda439d2856f2e15b2c5390b1360737c1",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_W.npz": "1850104ce6142f17d98ad039b583d991e3b8037e0df627c2110c8089ac57f20e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_R1.npz": "2b9a2d64a62b643c7043ec94b2d6f13e8e6bf9cc48cdfb6f7822cfd67cb045e9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_G0p378.npz": "4396676a1196a9aecbf53b7b7364801419fa748b67c4e1d1e1974136542ee7c2",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_healthy/MW_s1001_W.npz": "f7804ad90780e428b08ecb32f90947c50f27d7edef929f84a34e99255ed98ac6",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_healthy/MW_s1001_G0p378.npz": "c04148c2b7f493d89adaefdee5c6168f6e9b5186530938e5e63fb719f808548e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_healthy/MW_s1001_R1.npz": "a63174b43a516ac20f8fefa230d8124007a7315a2ba4571bee9b736111fa0dd9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1003_pv_output_hypo/MW_s1003_W.npz": "5c5d65d0ebd8fcacbbb67c2e924ee079e2ff450fda4fa0dc9ba0c130e91b8cf2",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1003_pv_output_hypo/MW_s1003_G0p5631.npz": "fb7fb7cbc949e78e3db4f785f13afede6d2f6e5b8af5457c1f7c2cc479921a38",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1003_pv_output_hypo/MW_s1003_H0p5631.npz": "ba3a159192d6898656f00aa81c7bdd3c40a49084ed97d23ab6055039398f23bd",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1003_pv_output_hypo/MW_s1003_W.npz": "d911b5b8a8dc73e3ee9bc3d33421f8a5dc4c07a94950edbbf21cc38f43625ba3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1003_pv_output_hypo/MW_s1003_R2.npz": "a029a98df87c6291a0321678b0c728a9559a0e1ff56867bcd3d7ff3d29d39502",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1003_pv_output_hypo/MW_s1003_G0p5631.npz": "2bafe698504f45c8e1b5ee88607c5d471b687112ed2553c5e58a0e1c23989d49",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1003_healthy/MW_s1003_W.npz": "42e68ddb04c96a5f07f4ee508dcc08e83a17784b4ced24674f8593716407e8ff",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1003_healthy/MW_s1003_G0p5631.npz": "1f55bc162f28db446c164eb40e11efaad5062ca6f0bb220fcae6b0185fbb60ce",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1003_healthy/MW_s1003_R2.npz": "dcf4811efc3908c4e5bfd4957b64c3ff5f9ab71aebbd3abd1907df8dc5d1d00c",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1004_pv_output_hypo/MW_s1004_W.npz": "7338f27f4559636acb9247b8ac6867526b4935e6486278e8f70b52d2116b5064",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1004_pv_output_hypo/MW_s1004_G0p187.npz": "e3f39e361b5c2c3644ee625466a50d4a035af8636286fe6455689a4eb8c86838",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1004_pv_output_hypo/MW_s1004_H0p187.npz": "850a3709dfab41f5589014c7ef813a40ec0fb1b22def3925dcfac88cad9ed131",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_W.npz": "173b6a2d436147ae4011af602d1c67781cc3cbdc12db9370d9bf011d7ac47e1d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_R1.npz": "d51aaf6bbe8e72ad1b7b5f54463c189d87f0a4472318f032a59852dd773c11a4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_G0p187.npz": "820c8ea3a60d84b831d14eae69f40484af9707e571bc8d193164594aecf548c7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_healthy/MW_s1004_W.npz": "19685de49e92d94b836d21483c2c76fee648e5780b44050f5a75d8eeab99f0e4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_healthy/MW_s1004_G0p187.npz": "3efa64b82c2f9aef2926d297bee46aede58eb6eb8bf6f1a3e7d8513f4170409a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_healthy/MW_s1004_R1.npz": "7b454002b95c2a45252b19924734517d156de3463822d7b993ff5ee6b59072fc",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1009_pv_output_hypo/MW_s1009_W.npz": "4174039f24d0753fa340277c766a11bce968b28ce198de1f135a1fa30d30933e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1009_pv_output_hypo/MW_s1009_G0p0946.npz": "bc717394a0aadb150ef20ecf38b5e807f76cdb346b488934d499460e76e1f4e3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1009_pv_output_hypo/MW_s1009_H0p0946.npz": "3c80610c0f9a422492183780193319b6608d98c0835658f0759346f6084a7628",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1009_pv_output_hypo/MW_s1009_W.npz": "adef37d8389020a7f19c8e2cd47d1fbb1f4c612a9672dee68ce7fcfa97904fad",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1009_pv_output_hypo/MW_s1009_R1.npz": "90935c09e5b99a3c2dcbd6ac63839239ba7822f56e0a5c1a80692f9c6caa8a10",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1009_pv_output_hypo/MW_s1009_G0p0946.npz": "568052f6b7b89bedfb00c4c9143d13c56f144e4d41d691d7eb06fb2c12d44129",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1009_healthy/MW_s1009_W.npz": "5d9ba35c91dc3c96881d9cd67adb8519139a2ef9af8c03735980c4fb80749a4f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1009_healthy/MW_s1009_G0p0946.npz": "abedce090efa2ac805cb04bbbbf674efef13aeb5a1da6f918a3aee2e423d06ec",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1009_healthy/MW_s1009_R1.npz": "1e0b40a3e84d286cf5957090cf740c6b2b904f168b6f99f328a85675a3c53dd6",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1011_pv_output_hypo/MW_s1011_W.npz": "815d64dbfc3d0db38c770d4f848e5d03ad2ddae012922b5708b84880e25ae1df",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1011_pv_output_hypo/MW_s1011_G0p0935.npz": "0726abab48fe1c0bee08a6340400a2e3d5c129fa5b6946befc4126ab815fea95",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1011_pv_output_hypo/MW_s1011_H0p0935.npz": "8040ee7e9f8fc8aee9843e922a162be3013cd90f74f8929faddf9952ae75ab03",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1011_pv_output_hypo/MW_s1011_W.npz": "4009faa63f29be663d4ee0baf92467969af6a7cd925e8e311bde25c1eae66b28",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1011_pv_output_hypo/MW_s1011_R0p25.npz": "0196a12e51bfd3db1377198c597c1f7afa5a32d506cd88f53796278a030adea1",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1011_pv_output_hypo/MW_s1011_G0p0935.npz": "8c4fe531ff1b66f8bb74136f9c1f8ab0b34312e591c55bedc756bc607361b7c8",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1011_healthy/MW_s1011_W.npz": "81f517740f85849544247daaa853e48f6110f75474ef8c305cec8d0376dfc3b2",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1011_healthy/MW_s1011_G0p0935.npz": "41d763c167a41cafe4561506b06ca2aff8ed6f471582710453496d7cd261717e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1011_healthy/MW_s1011_R0p25.npz": "e6ff4039607d05148c4e4117a5e89583b4e6d4826338c520fe928251eeacf304",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1012_pv_output_hypo/MW_s1012_W.npz": "dab044ae93d612ca4936033db381a34ad310fa0f92c3b3cfc7e9ce573f7b6692",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1012_pv_output_hypo/MW_s1012_G0p1882.npz": "102f677a595aae818a0e817bac00275db47b9eaa142927fdbfaa1ba6827828eb",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1012_pv_output_hypo/MW_s1012_H0p1882.npz": "ad8fb541a6cc377a548a2e06616107fd9f862b3d57c237d88de3f8fabfc0aeb9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1012_pv_output_hypo/MW_s1012_W.npz": "75bcf54bf92bb157d9a3825600af2337dce2a4f5bf4e3f8deafe73422f63fd35",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1012_pv_output_hypo/MW_s1012_R2.npz": "a1a7f1d6b968e0ab99ae6ef1bc265aefe0a1f3fdeaca4a25eed8b3083993ecf9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1012_pv_output_hypo/MW_s1012_G0p1882.npz": "31813cd5895e4327ab03649dc8ff2dc4e33cc072579e3bc22fd0bf707968cee8",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1012_healthy/MW_s1012_W.npz": "3ecab9730943fff2ad8d57738301989dff78eb23e87a3ee8425889269cc64505",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1012_healthy/MW_s1012_G0p1882.npz": "009bc9f1218a186a0ef183c11f94757bf16703e33fd2ff1734a8a4000b310b6a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1012_healthy/MW_s1012_R2.npz": "6ce1ab71711effff62979b08eb56ae65b1a70f95f63b3f2f9d8e239b7558e2e2",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1013_pv_output_hypo/MW_s1013_W.npz": "784e4d83064ee4931c0d62e94c1952f9a22c48d776d7b5f0243a7b78bc4c55b9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1013_pv_output_hypo/MW_s1013_G0p3692.npz": "1c3b223180aa72b4ebd80465a57b0e7e089d0f03e4fd3fb24a6b8102e790f886",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1013_pv_output_hypo/MW_s1013_H0p3692.npz": "c0fb345c6e65031b78fd3bc97b59d60f25a380a40b12d3dcd8087b1ddf7e2a0b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1013_pv_output_hypo/MW_s1013_W.npz": "86994f4d7c2787f45260a6200535cb353b7793a7d6778da87f1fa3f36b1f94fc",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1013_pv_output_hypo/MW_s1013_R2.npz": "53622975bed3cb4cc42a62e178b1b3d3bf5eb37d6e2fed3bba872f7a9c616e2b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1013_pv_output_hypo/MW_s1013_G0p3692.npz": "4b85b3f9ceeadc28d3d170f93b52b7ef3fd2a89eb013635b196a78c775b1974e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1013_healthy/MW_s1013_W.npz": "86e3291c2ff01f65cbb34e591abe3b742bb86837fe1f62021705176e5808b2c0",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1013_healthy/MW_s1013_G0p3692.npz": "ec01fce4253a424001ea67df360e0c6f6810f5ba8874179c257205e2c3cacd98",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1013_healthy/MW_s1013_R2.npz": "e115ac7c7e926a83944ee72e03b6d25664f23aa5a3d4d0cc1a4cad4314d08799",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1014_pv_output_hypo/MW_s1014_W.npz": "7f82d4f5c0df0020751e1051e36b3c5636b614c0736cb5bc73ed85167453b593",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1014_pv_output_hypo/MW_s1014_G0p1893.npz": "0cf7e6b0362041c2e8a47d48c38fb4a6a2297bc8d9a7e1a760d08e4beadd4ac1",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1014_pv_output_hypo/MW_s1014_H0p1893.npz": "368370d79d9df31eafe2c867e2a1842de6c7e3f7c489a42a029ebf5b87839128",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1014_pv_output_hypo/MW_s1014_W.npz": "60071af04d57deea67bbdcec4a7ebf97577a7c990f80773720b9f50c7c149962",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1014_pv_output_hypo/MW_s1014_R1.npz": "341173a893ea4fdf5868086713f5248982f92a05afecdb07bb2b38b862e04834",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1014_pv_output_hypo/MW_s1014_G0p1893.npz": "f3e88c47afde17f0c25d2aad1e874f2c02aaed755af718364730918e09f3dbe5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1014_healthy/MW_s1014_W.npz": "f90a5561d9d75d8f659a1ffdce4256943460cfe55b0ea8bcbeb433d1606ff04f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1014_healthy/MW_s1014_G0p1893.npz": "862d489e876594d747adcea6252e76a7036c2788ec710eb218b0f3165c9925b4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1014_healthy/MW_s1014_R1.npz": "1b0fe544e0ba18a8631074799723b3e624dc5d81ab79a5f297b7ade2a84526fe",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1015_pv_output_hypo/MW_s1015_W.npz": "2e87b4d782a12e2e7a1ff43ab685ff8eeccc2abf05f27acc350dc6b002991e76",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1015_pv_output_hypo/MW_s1015_G0p1896.npz": "df23892d4f3dc6901456c0235fc0c45b22eb30d858d46d68d82fcd227a789710",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1015_pv_output_hypo/MW_s1015_H0p1896.npz": "d42c88536ffae9a8d1c3145959ebf7af5ccf6984faf2c019bd68be6921b29ae7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1015_pv_output_hypo/MW_s1015_W.npz": "30687d7aa3ccdd3757490aa6d91bfd750bb121d98682f78145450cf5f0405b6d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1015_pv_output_hypo/MW_s1015_R1.npz": "cc8b1b942872f696cb08d35a1e04b02763f93642342874abf237e693082df11e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1015_pv_output_hypo/MW_s1015_G0p1896.npz": "1cca03841068de004a85b91fc6ad356557c3d1d49650223f726a6e75a6aa1e58",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1015_healthy/MW_s1015_W.npz": "5ea3a11fed55b2340c4ffced5095dc4b93be1a6ccf69437e44ebb44d8c6a760b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1015_healthy/MW_s1015_G0p1896.npz": "ddb9cbeba545e5d4e04dca41cf858629ab6fe2a1269a2667d79a97cc23f9a664",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1015_healthy/MW_s1015_R1.npz": "40b7f7902c96233a1e5dfc6632e80469cd31dfc236f78a6c0610dad2127bcb18",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1016_pv_output_hypo/MW_s1016_W.npz": "877b9a5b936bd3c345cba89bfc2e2247711df658ab533d4fa16887446450ea34",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1016_pv_output_hypo/MW_s1016_G0p1888.npz": "f549f3b778c3edaee59c2e7ace2463284b25be15d0793202e47883699dbbac8a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1016_pv_output_hypo/MW_s1016_H0p1888.npz": "89b997271e9412815b14cd8762911edc6848de91360490179128f931fba4dc25",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1016_pv_output_hypo/MW_s1016_W.npz": "f755d1d27ba8f47f9763dd6a0953cea9c8b3cc00e8c5913956434457971fd3e7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1016_pv_output_hypo/MW_s1016_R1.npz": "76c39c1fcb1465ce2dbf72f93d0e4bdd1fe38e6fce83683fa2697588f3b38434",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1016_pv_output_hypo/MW_s1016_G0p1888.npz": "416e4099458c49d4a608d74350edaf6ab0ee326c752bd0f99c03d0670d6ae9b5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1016_healthy/MW_s1016_W.npz": "642af601c8f3bbe959ceaa5293eddbc09bb2c3e22ba1a6df4945ad903a1d67b0",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1016_healthy/MW_s1016_G0p1888.npz": "fe23c92a7ee74a5f4da6191b390a5dc0aac40d0e737d860f3e0a7b94f7f6287e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1016_healthy/MW_s1016_R1.npz": "35ea8eb1ff15b49b08f0f8cdab72e63df130955b98f499341a622ccce4d0bd55",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1017_pv_output_hypo/MW_s1017_W.npz": "1e15e22e3303ffa4888057284b043ed06c6648fffbb6e24177e2bab5f91f6b4f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1017_pv_output_hypo/MW_s1017_G0p1891.npz": "fa515726a9a6be915b570d5453fec2a3a8dff768b37f420b43b7a777b8c841a0",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1017_pv_output_hypo/MW_s1017_H0p1891.npz": "76cb6617119f598746fa7793e0e7fdff47e1c91f768c8138e11db729a183b173",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1017_pv_output_hypo/MW_s1017_W.npz": "2a646d39eb32333f6bae842b7bb89cd0cf968d01dab9b5cfa35c8a0d7f574005",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1017_pv_output_hypo/MW_s1017_R1.npz": "03ed62414b2af2f48fb9f794c6bd9b446a2fded608d9ab0cc97d9396c5df0e44",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1017_pv_output_hypo/MW_s1017_G0p1891.npz": "61999794bcbe6a5a91e262e8cfc9fff735abe95998cd4e97d44e37a8a6d2396c",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1017_healthy/MW_s1017_W.npz": "bd06753fa7b2584b56b220ecd1f6ea641c6fa47e8c160bc207eaaa5dd678ef12",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1017_healthy/MW_s1017_G0p1891.npz": "73204f96b3ab81b9356f3d0907888aa871fc4178d41d8cc1934142b2fcb79936",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1017_healthy/MW_s1017_R1.npz": "919084c749153b91928a572796bf36c320e539a490e3291040c0cac808107e8f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1018_pv_output_hypo/MW_s1018_W.npz": "13f57f422547226ae35df8918a409d17278e683ed0b1a2d227436c88f668f836",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1018_pv_output_hypo/MW_s1018_W.npz": "60f5e1e873d2325ad565432afdab1020c4960f8d62d0e6ccfc9658bc3035c960",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1018_healthy/MW_s1018_W.npz": "e8703e17a569c1571d65c687515c800451d3d24e81370385ad32edc8e2b6bb10",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1019_pv_output_hypo/MW_s1019_W.npz": "350924a5c032e619ecd26821177b3cad73e95b84c465ae2ac53c192e26bc8dd6",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1019_pv_output_hypo/MW_s1019_W.npz": "58abfd71960d685155dee57b3b24dc2da40ed9eb48a6eede75d20cae1fd95e47",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1019_pv_output_hypo/MW_s1019_R0p25.npz": "e11435f8326564ac86b8b3e8ad1cf8e7d3a825756d4a706ee1beda9ae535a05f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1019_healthy/MW_s1019_W.npz": "707bd531b09bb8def7504bd90aaca85652e5e6614e9ead15650060f6df850e9f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1019_healthy/MW_s1019_R0p25.npz": "4a7d8de48dc811e80d58bd2d5f2fcf7ea39269bfd44eafcd94c87389b2983f24",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1020_pv_output_hypo/MW_s1020_W.npz": "b488ea13937e11a42dc0cf28b9c36cf56876833419cf534010e3164bd8295d0f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1020_pv_output_hypo/MW_s1020_G0p1888.npz": "8fa1af762c81a0ddd9688d6aa8ff3910a4894baef5e874afcab98c1d35661014",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1020_pv_output_hypo/MW_s1020_H0p1888.npz": "bd886cd27f2b0376e47236179f70915956f07aaf98cff5ae1fc7895ac2807ff4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1020_pv_output_hypo/MW_s1020_W.npz": "eb2963ccdaf4e4ac18085b1464d08021bb264b3c0fb306a1f0e10f6f9b9937e8",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1020_pv_output_hypo/MW_s1020_R1.npz": "81dad1b3c347c2513a6e738643fa7d8e02de3311aca1420aada8c025650322b8",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1020_pv_output_hypo/MW_s1020_G0p1888.npz": "5be8705cb823079a32bdf89b0f5e41127ec44f117a5048a455a61777b9c0a799",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1020_healthy/MW_s1020_W.npz": "664c9610dbeba6168922ec6093ec453dbab04ef25d1440d87bf5a828e818786b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1020_healthy/MW_s1020_G0p1888.npz": "0f3c008c08cf8046e21a40f3f9b2ade71e66e8b47204f554316b18d5bc9ceb46",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1020_healthy/MW_s1020_R1.npz": "491a4eb5ba0764d027e3b9dfb7347e2d35051a8bb4a8f5a84a505aa558fe55c9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1021_pv_output_hypo/MW_s1021_W.npz": "8137b34a12bc25c9ce4f5c904566ddaea419ce87804352681be7430f539d653e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1021_pv_output_hypo/MW_s1021_G0p1891.npz": "718e5327d7353142c7786eadcc04141ca0a092f51cac591cc53c70197b4c6ce7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1021_pv_output_hypo/MW_s1021_H0p1891.npz": "e047403934bb50df0640f6dcba20ee2d3b0cf2e02ad842862bb3927747e6d3ed",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1021_pv_output_hypo/MW_s1021_W.npz": "df61160b4358ec1cc8fcd99664dc2fff45cf3862b937a0904d34d7b99a76f27b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1021_pv_output_hypo/MW_s1021_R1.npz": "de0f28da7755af8774860db0585bc968a58a89782e7e98e3c2ba20bc859d5995",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1021_pv_output_hypo/MW_s1021_G0p1891.npz": "12d2066809ae61c5c1d74f042d93036258fbdf1e4a98609568dfb3e628dc353a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1021_healthy/MW_s1021_W.npz": "f821ef4e58533400ae04800bc4d1f23491e81ce687be1c249d733521dec29bce",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1021_healthy/MW_s1021_G0p1891.npz": "b87a79b52cc1745cbda1cf825ae73f7d20d5d7692d005e7e08e8deff344f1e80",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1021_healthy/MW_s1021_R1.npz": "874eb8ecc0bdc481ab57e947c384f19f34a1665c98d9d0b5a5b9f7e303e5c1aa",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1023_pv_output_hypo/MW_s1023_W.npz": "9143c3b10b2fe06e59bc1956b97843535e058586de8d7a73f416153992a93c75",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1023_pv_output_hypo/MW_s1023_G0p366.npz": "80d8b2a3b8a3031e86ed6b81a85773f6ebecf7491cf5fb271fbcf694c59c4f9a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1023_pv_output_hypo/MW_s1023_H0p366.npz": "1e47ff33b3350a31fd8458a9c7c6a5ad746e6d59795e85603b5e4d25b98b1337",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1023_pv_output_hypo/MW_s1023_W.npz": "e99cf6e93d0c8a3b55e80ee910c5be55c20c3589ec4f2ae50389fbe0c2b41492",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1023_pv_output_hypo/MW_s1023_R2.npz": "58236dda1af29a9a14259068c4e98dbc5ddf23ddc57832e027de8eff2e8a0c2b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1023_pv_output_hypo/MW_s1023_G0p366.npz": "0bd7ed3d9d104b3e57e7281b368e9393e79043505a30c22965b8fa68c2d5750e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1023_healthy/MW_s1023_W.npz": "b6151b7c99c26d5d252eb0c3dbf3878da227d8569f8e16958fbaf3b195fe4115",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1023_healthy/MW_s1023_G0p366.npz": "c0a8be11d7cbdc638c0ebcbc47278084f858543bf80543544d3610ebfd121cb2",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1023_healthy/MW_s1023_R2.npz": "ff321b51573cfeef2d4377d6d80a687e73f5f98e85875a4d1d97a86be69e59be",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s456_pv_output_hypo/MW_s456_W.npz": "bb720d267fee5922b31cfff1f1e3abfe7e60f25f65f43b300281e56c5839e9c0",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s456_pv_output_hypo/MW_s456_G0p1896.npz": "7be28f2dce6e515e4ce5b538241025f6e36b5d0667af6bea0acf3d98cfd67565",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s456_pv_output_hypo/MW_s456_H0p1896.npz": "79e90db3edcd257ac026d763d355a2da552834e3b5f344f40c78cbc65222e0a4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s456_pv_output_hypo/MW_s456_W.npz": "a8e6ff16b1da33dcdaf8d4de9bc42b1f833174c11ef73d0c7f258243202c725c",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s456_pv_output_hypo/MW_s456_R1.npz": "c128528f937eddacf8289606afb9daea736d098ec779ad58b2ddb474ca07f5bc",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s456_pv_output_hypo/MW_s456_G0p1896.npz": "2bcd47c8c57b729f53eb1d572b412c5c0b852cb1dfa097936d99a4b9df86fa17",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s456_healthy/MW_s456_W.npz": "9d68da46543f0f24b0bb23cf264456fc20a937a42916382ddb71d2165ce7e60a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s456_healthy/MW_s456_G0p1896.npz": "8d9781184bcba00ad316ff4e290fa1d91cb76bb82ef571f228195bbe05992f2a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s456_healthy/MW_s456_R1.npz": "e0d74aa9001f11f360c93bff0c6e91bafbe26f44b4176bc2f4ce63dc52a4bbff",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s7_pv_output_hypo/MW_s7_W.npz": "91a4ade253214b6e760458066b6bcfc7fdd47470c6cb122cc51952317eb68458",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s7_pv_output_hypo/MW_s7_G0p1812.npz": "186b721e84900dfe166ef9443ced2afdc17c5d3048fdcbe8f23e525fedfdf8ba",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s7_pv_output_hypo/MW_s7_H0p1812.npz": "78d864263e914925745eecf248598f30bd6d768b056b3a08e38128b4a1c41697",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s7_pv_output_hypo/MW_s7_W.npz": "46a7fc57e09f0e6667d81bf56ebedadd7c44af3ba5f98e4132175ea7fa9c8fd0",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s7_pv_output_hypo/MW_s7_R2.npz": "585d337ece0ca7797da0292fefcb49b3569e5c72fa76076e228cb7dcb906f2c9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s7_pv_output_hypo/MW_s7_G0p1812.npz": "4f4b72a89000a8b814091632a6b36141da08697c578e6117b45019f692da7f09",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s7_healthy/MW_s7_W.npz": "c6662a5568bd41a66e09bb1d097e23d32dbe53b9663bbc265dd4f34bcd21ef52",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s7_healthy/MW_s7_G0p1812.npz": "a55191946e5e374d5be954909f089a5a3581db80c56ec27ce03e539c3dff5b6b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s7_healthy/MW_s7_R2.npz": "05fe4bff6ea48c6fa10dd7a49bb8f9539330af846a1f642280c548ecf92428c0",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_off.npz": "67ff5ee8a34cc45ced2c61784adeec105b1fbe653890feab1a689386f2ba38c5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_md1const.npz": "f2c034f0faf4e136b001efc10dacb474d325146abdef73ad17d859267f45e367",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_hold.npz": "ffeb0fe33b8411b084922de08a827500678875f5486715b1af3fd850bdf10c1a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_off.npz": "80aa3548908aa680604499795897239a95bf3375b2a8a0375788f26d0ff6b623",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_md1const.npz": "d55098128700458864790a4684398b6975c0ac31ad0b674bf594a9c92657e069",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_hold.npz": "f6d924cb0289c7f053bb7e6b9e521d0660c3ea4a107e750a21468014728e076d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1011/MW_s1011_off.npz": "244db3cefa7c98e68439938b696a3be0f2475b1c9acc09c0f29243af51f04940",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1011/MW_s1011_md1const.npz": "38ac0381cf7b4d2541b94ea6e5c2d986e48bcc0652e2ac231449b92437abc032",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1011/MW_s1011_hold.npz": "9f03ec8be46d612e7a614ae8857ad2588ebfc150139ead8df3ca14f1b582f9a7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1012/MW_s1012_off.npz": "edfb8a545e3d993096213b1bef9913bb3a2e8f5fd1df752da09476202453d185",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1012/MW_s1012_md1const.npz": "efc62b9fea17758874336acd39b43470b0bddb35090946675e152c98b954e68b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1012/MW_s1012_hold.npz": "0468232250756bc44090a7f9acea78307eb855cfbfb4bdb001bbd2ed51f6dc74",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1013/MW_s1013_off.npz": "336b64e96d4750e6f02d57537f975b37a390c8488810e1fda51105a8847070de",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1013/MW_s1013_md1const.npz": "bbc6445c544bd2cb04d1835c74a183fa5254fcbc22b00afd9557dfa221a1e785",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1013/MW_s1013_hold.npz": "d7a0a320e1705235c7419303f5239fc95bac40cea0cddd876724f006e6a7d902",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1014/MW_s1014_off.npz": "f18cb303752c491f76b3e58a14915428d8c8b9c6041b4db5abd30a8b3f322995",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1014/MW_s1014_md1const.npz": "90ca76f0edce73c2fdaedc7f98c6992d99ef4e9840af1bb74d012335a0c4b3bd",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1014/MW_s1014_hold.npz": "260b4ddef025ef82323375140a6e3982d9f0253d9b09fee454fb49923fbb4ebe",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1015/MW_s1015_off.npz": "080a8afaa9b23590fc2a1b8e3ca342203113ae08e4b822ae962659285c739f08",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1015/MW_s1015_md1const.npz": "59b645f7797eed8da2e3d7c985d4932e6513ae0dd7216cb7b6f73ec60d187a5d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1015/MW_s1015_hold.npz": "9b6964e8c91d4626dd5d4a7b11016351ed34ce03316185e9af59703613bee379",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1016/MW_s1016_off.npz": "038340acc9ef67005507ca2b7601ddf4d14f84321feb5f499d69639da05be211",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1016/MW_s1016_md1const.npz": "15943b571cc84056130a3d8908a4056258187398e87ba2205a9010cf34960da7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1016/MW_s1016_hold.npz": "381e9be89a5b2184a55994fdc52f770a84a6e62d67578d701dc24d8fca576951",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1017/MW_s1017_off.npz": "35f1f3ecdd012981554b1da01bd758300b109fbe96e8c77239438c79e8edd049",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1017/MW_s1017_md1const.npz": "55912d2e2ce45a9bf753856e22471d30dcc19bc97820c778b041baa83695a74f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1017/MW_s1017_hold.npz": "f1e2623be3a755811f163efefa50fe9f1e35825c8701ddb7ef33cd8fb3990a11",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1018/MW_s1018_off.npz": "e417a3b9d0ca264fd0d7be3ab05a41409f66603691fb63bdb040d16644b0f5a7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1018/MW_s1018_md1const.npz": "1b6f5ae4f4c100dda594f65c8fac384fa6f39b059aceb8c79a474ad1469854de",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1018/MW_s1018_hold.npz": "ca58656badc4659dd71ca44cd7e8c5d2187e3a0a7e4005c731361410fe722cc3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1019/MW_s1019_off.npz": "a75cc1cb59f026cf55c136fcbc038cf4997fd3c182c5ebad5953662bed244489",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1019/MW_s1019_md1const.npz": "a3ca2a390b6a008e8751a0b03156cfb2fb063b61d955b0ab4b55cc39231d0024",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1019/MW_s1019_hold.npz": "5eb16d0c921cdc015a91ea6b29956a57d103045cc92f72e7207838167c698917",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1020/MW_s1020_off.npz": "d33e9ec2e8292d18ab7e8963c9013df3cb303b78f1751b687c68ab332927ba07",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1020/MW_s1020_md1const.npz": "a7f9cde97256328ad0e70efd1957cb0ac7d3464eb21075c41cddeec519fd4175",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1020/MW_s1020_hold.npz": "1a6a2e4a9e774625399465e2a6f0addd46e9c9c5568a6b139bd3219c3e9a3253",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1021/MW_s1021_off.npz": "882bb9b0fbc08c18852762dddb509c15902b241e79ebe73eca3b505b3c32f4bc",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1021/MW_s1021_md1const.npz": "f9dcc529be3935c2decfb165d85188f84c8b364f49ac16b6e70bdc5b463de3f9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1021/MW_s1021_hold.npz": "52161db229ac9aa349f717514d020a6866a9f7cc36f6261db1b2e3ba6c190fa8",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1022/MW_s1022_off.npz": "a5d92c890576df8af00e363c30e721e7896d7c3b61c61a76d54b97107cf1215d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1022/MW_s1022_md1const.npz": "87f8c2ba3ead03e179c08758c9e991a56fa138653a066f10b4d414996f9c82e4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1022/MW_s1022_hold.npz": "a2380b022772f127d70f3806ff3130a2fda0050f53dab52325b013b08462ebf5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1023/MW_s1023_off.npz": "70948cb094d804e18ec98c562d58768b3b49f4354211a72401412ff9e65316e3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1023/MW_s1023_md1const.npz": "57aafac627ed401098a7a5313135713d905b8def5e61a27fb9ee931f1644d84a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1023/MW_s1023_hold.npz": "3ba00b8070d7e6e45af0c66efb44a7299d0414951e940c4b19fcca34ac11d3c3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s404/MW_s404_off.npz": "fcfa05a73cb02890c2118d418f4b70c848cb3678030212338c05f988b0126c13",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s404/MW_s404_md1const.npz": "bd9796086b88db263a99c6543cdba78610cc007895925f722b958985f2e1e0a7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s404/MW_s404_hold.npz": "da1fe949dfbcaffb7b717df029cd54f45184187207e545dc217ace758bbcbd52"
+  }
+}

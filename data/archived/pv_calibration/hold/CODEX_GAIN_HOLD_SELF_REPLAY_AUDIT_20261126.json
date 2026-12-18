@@ -1,0 +1,154 @@
+{
+  "s1001_SW": {
+    "raw_arrays": [
+      "batch_trajectory_sha1",
+      "cnt",
+      "ctxhl",
+      "cue",
+      "curr",
+      "exc",
+      "g",
+      "gcell",
+      "inh",
+      "instructed_modality",
+      "lab",
+      "lfpe",
+      "lfpm",
+      "md1c",
+      "md2c",
+      "pred",
+      "resid",
+      "stp",
+      "tc",
+      "winrate"
+    ],
+    "common_scientific_arrays": 20,
+    "source": [
+      "76de846d333d79865be442296e33830ca8ac1b5f70f9994f6709e19e178234f1",
+      "08506ec07ec330ce3bb35853093c419601f691f179fe3f9f36d402bd3aa83e12",
+      "07ef7b7df927e9edd9ca22c1f344c0732d7689a77d98085681fc5a37747ba103"
+    ],
+    "trial_count": 256,
+    "E_gain_step_shapes": [
+      256,
+      820
+    ],
+    "correlation_difference_max": 1.8094039466731715e-07,
+    "runtime_s": 119.99452614784241,
+    "observer_comparisons": "Donor correlation is undefined by design. Held vs expected regularized self-correlation checked. Population mean, per-trial spread, currents, spikes, choices and trajectory IDs reproduced."
+  },
+  "s1001_ST": {
+    "raw_arrays": [
+      "batch_trajectory_sha1",
+      "cnt",
+      "ctxhl",
+      "cue",
+      "curr",
+      "exc",
+      "g",
+      "gcell",
+      "inh",
+      "instructed_modality",
+      "lab",
+      "lfpe",
+      "lfpm",
+      "md1c",
+      "md2c",
+      "pred",
+      "resid",
+      "stp",
+      "tc",
+      "winrate"
+    ],
+    "common_scientific_arrays": 20,
+    "source": [
+      "9d1a6531f2b1b27f0aaab204d083b0f4a729d81d10ec6719a47b7e336a5047a8",
+      "f885091646b1633704b04fea340cd0c2d54ed8fcc43e0c6c0550a5930a3d06c0",
+      "87fdc808870b92d7c7d2f9418f82fc88a7c93047391852b88cd40b3cea7dd4ea"
+    ],
+    "trial_count": 256,
+    "E_gain_step_shapes": [
+      256,
+      820
+    ],
+    "correlation_difference_max": 1.9835603293216764e-07,
+    "runtime_s": 131.60597681999207,
+    "observer_comparisons": "Donor correlation is undefined by design. Held vs expected regularized self-correlation checked. Population mean, per-trial spread, currents, spikes, choices and trajectory IDs reproduced."
+  },
+  "s1004_SW": {
+    "raw_arrays": [
+      "batch_trajectory_sha1",
+      "cnt",
+      "ctxhl",
+      "cue",
+      "curr",
+      "exc",
+      "g",
+      "gcell",
+      "inh",
+      "instructed_modality",
+      "lab",
+      "lfpe",
+      "lfpm",
+      "md1c",
+      "md2c",
+      "pred",
+      "resid",
+      "stp",
+      "tc",
+      "winrate"
+    ],
+    "common_scientific_arrays": 20,
+    "source": [
+      "faa1d05ef6b271bd996e0ca4cfefcbad693d2042c226a37f26b581d07a9de505",
+      "dbf9efce09609e6fe5364a9029bdf76b90da5e40d996cdd264e320df292dbf38",
+      "7ad99aaa94fbc6c511eb055dabf5bb2a14c30d70b6322ea07ae7d30c25459a54"
+    ],
+    "trial_count": 256,
+    "E_gain_step_shapes": [
+      256,
+      820
+    ],
+    "correlation_difference_max": 1.7922485451293824e-07,
+    "runtime_s": 118.39154028892517,
+    "observer_comparisons": "Donor correlation is undefined by design. Held vs expected regularized self-correlation checked. Population mean, per-trial spread, currents, spikes, choices and trajectory IDs reproduced."
+  },
+  "s1004_ST": {
+    "raw_arrays": [
+      "batch_trajectory_sha1",
+      "cnt",
+      "ctxhl",
+      "cue",
+      "curr",
+      "exc",
+      "g",
+      "gcell",
+      "inh",
+      "instructed_modality",
+      "lab",
+      "lfpe",
+      "lfpm",
+      "md1c",
+      "md2c",
+      "pred",
+      "resid",
+      "stp",
+      "tc",
+      "winrate"
+    ],
+    "common_scientific_arrays": 20,
+    "source": [
+      "b9e6660b3350070f5231e09a27a85145a5e116af3c6bac80742687425c64c94c",
+      "d1495690a4c6741f1235227d868dc32332c7f4b73cf2019dd3b07d660dc1c7a2",
+      "61814dd8d1a54d0037d758eea45090cae53c5a77bfb4800821e55607b13c92dc"
+    ],
+    "trial_count": 256,
+    "E_gain_step_shapes": [
+      256,
+      820
+    ],
+    "correlation_difference_max": 1.9404556395041794e-07,
+    "runtime_s": 135.3240327835083,
+    "observer_comparisons": "Donor correlation is undefined by design. Held vs expected regularized self-correlation checked. Population mean, per-trial spread, currents, spikes, choices and trajectory IDs reproduced."
+  }
+}

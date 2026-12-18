@@ -1,0 +1,200 @@
+{
+  "recurrent": {
+    "s1001": {
+      "md_hz_F_U_B": [
+        7.500262372195721,
+        4.120124224573374,
+        4.048463795334101
+      ],
+      "route_counter": [
+        0.06157002086006499,
+        2.005916118621826,
+        343848960.0
+      ],
+      "offself_matching_arrays": 23,
+      "md1self_matching_arrays": 23
+    },
+    "s1010": {
+      "md_hz_F_U_B": [
+        8.187215030193329,
+        5.138871725648642,
+        5.017489939928055
+      ],
+      "route_counter": [
+        0.04101900534237321,
+        1.6379643678665161,
+        343848960.0
+      ],
+      "offself_matching_arrays": 23,
+      "md1self_matching_arrays": 23
+    }
+  },
+  "pv": {
+    "s1001": {
+      "W_equals_R0_arrays": 20,
+      "W_equals_Z_arrays": [
+        20,
+        20
+      ],
+      "parent_mode_unchanged_arrays": [
+        20,
+        20
+      ],
+      "md_hz_off_lowG_lowR": [
+        7.929704338312149,
+        5.487162992358208,
+        6.64363969117403
+      ],
+      "self_matching_arrays": {
+        "selfoff": 20,
+        "selfon": 20
+      },
+      "gain_hold_calls": [
+        0.0,
+        3280.0,
+        4.0,
+        0.0
+      ]
+    },
+    "s1004": {
+      "W_equals_R0_arrays": 20,
+      "W_equals_Z_arrays": [
+        20,
+        20
+      ],
+      "parent_mode_unchanged_arrays": [
+        20,
+        20
+      ],
+      "md_hz_off_lowG_lowR": [
+        9.167620167136192,
+        6.420609913766384,
+        7.708814740180969
+      ],
+      "self_matching_arrays": {
+        "selfoff": 20,
+        "selfon": 20
+      },
+      "gain_hold_calls": [
+        0.0,
+        3280.0,
+        4.0,
+        0.0
+      ]
+    }
+  },
+  "inputs_sha256": {
+    "/home/alexdoran/b12_b15_20261123/mdgain_source_20261125/SHA256SUMS.txt": "d13e1575afd98eed133faa4b79552dc2203efba8e5084c6de914fb56b79d0a86",
+    "/home/alexdoran/b12_b15_20261123/mdrel_source_20261125/SHA256SUMS.txt": "b30e6402380a7c59a9edeef511b724952a0a64a8de77744b30d0248b956d24c3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/REL_ROSTER_20261125.json": "d113d114c916bae917ca3573109d7ac2ce8c5c02970f65db5ad379a0c689f5f4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/canon_verdict.py": "6061cda527d5d86ce4623dc72180d70d7daf0be0bc850ab585abb0074f99a428",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/mdgain_launch.sh": "9921411941914e1f750f438724443f7aec30b9f0aa36d755c56923cd97fa85a5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/mdrel_launch.sh": "d748b06d27ea983147f499351f638b5909ecbe61343f6bb3929c1fd0bb51a433",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/roster18.json": "56f3f3890d02fd8a2db62ec92e01fb5ca61f87a56f6adb4ef3f6ad48928ccf32",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/roster_doses.txt": "de9f34da404ed1c28434fe44286bd412f7a7bfac7f1c2fdcbdf12eba0b512f86",
+    "/var/tmp/alexdoran_pvhold_20261125/roster_ph.txt": "fd8971058a5230b68f0b1fdf20694a73348ef8ef6038e3796bf6c2c1e0a702cc",
+    "/var/tmp/alexdoran_pvhold_20261125/sepctl_cell.sh": "e3f8ac534b2f4046535caf90acac38e96fdeb28b3055b1e0f7ffd6f03ff61f01",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1001.txt": "c96f5569dabbbc049b69032aab1287782d00a023706dd4c209c59461a43f4edb",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1010.txt": "b7a09b04fbe4f1a5efb8315aac647aa5d4b47bd7cbadfbe04e422764ca533942",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1011.txt": "402f77634de0746303920cf3510e0c2e364480d40ecdf625b374ab48e4b511fe",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1012.txt": "66b658265b1a6de6fb4e104ff288fdf8caed7e68912b7dbad08c0558df757c7f",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1013.txt": "2cccc7df01e6e7fc736875ba281a00cdd1147399cf34ac9106512fb7a79ed5af",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1014.txt": "e6eecf8af8724ae78c51078190cb77fed32617623baeb57c84ff9fea6af08812",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1015.txt": "60630fa5210f9b98783754cd040d995e6702df0020b8d5f2b65399c6ab8af98b",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1016.txt": "ee5511cfba0779704d40152bf417c09022a58d09ded32145534d9bd1b953e32e",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1017.txt": "db0a9a010995891f6d6ee3182640a1d982188f481f14e1b002bd55200ebd1ba7",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1018.txt": "29b2d4c96fedadd9d8bf2e478be1c4eb44f19e6137f5d283925d2a0968219639",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1019.txt": "024c0211b8783a36db2e0e2d3a7433e9e52df26dfd87487d61e2aeb7e962d3a0",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1020.txt": "40e53fdbce7a7edebae498ca67694292d4e08fdb1793c813814e1ae78bcc2c62",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1021.txt": "4bbc1a390b4a036b5d81200203fbe00fa4d287f911609936967476e54c495b0d",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1022.txt": "0fd1c4809d2fbb270a60b0f4cb4dca477f81895eb4d286cbe47a9588d385d1fa",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s1023.txt": "368c34e5644fdf3268c09893b9ff71b0b6d9f474be7bf643b60b502b54371cfc",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/ph_s404.txt": "f135a0ea7f5c19407ef0fa224c2253a8aea916d0eb631035693a8c8d2e3f8e01",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1001.txt": "7424700ffd0e544824b2648ecdf0e37836b8d09f3077eaadb998d6def05cb831",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1010.txt": "a581999765f3eb5d2727285ed4e685639031de366230fddd323d7953abe7f020",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1011.txt": "79ce485fb162908aefb334e79a9c70be1d95d5e73fd8007fcf0f3077702e5bb0",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1012.txt": "f3ec4aa225db0d101917f3676dc66e2d84e4442ec76e9364451d20e484aa75a6",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1013.txt": "182dcb932667757e390ee1449c5d6e54851e885553b28cc3362eb34531a6bc5f",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1014.txt": "f3fbf29503d1aa95b7a19b25aac883ffb4ba480a56572549cdff0073c68971c6",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1015.txt": "151042ce540d2a7702d24ea63f96b5dc54fdb54e4e2065acd00b2c95a16794cf",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1016.txt": "c386936e71580a0632a1d3ea533c03a2e3e256d55466770f6438b43a9bc02a7c",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1017.txt": "2299c566e47e5fe1b1bd83c35609c8175cccb682c4659ce50eff0610b6ceefa8",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1018.txt": "81db078d4d623af26bd12a3714dd14975532534a85aea1fe2d63169d27b7a296",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1019.txt": "7eab9919a68bb6d19da983a623971d1200485213a1a7cec2d7cdd0278939e9fe",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1020.txt": "3b1887398ac2988e933096e27329e28888b0a644c58b4ae68f2bd799f1b71944",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1021.txt": "03d48d4d03277cd9752f2596fb6cf28e6aa413dedc9b117b96f2850e879f5fc4",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1022.txt": "294e448bc4e0bbac01ca70af392e1dab509e65a630fc174c49d79ba070f38e7f",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s1023.txt": "bcbbc45e152e5dcc150a07488dc7d914a4e025c5d2b42ce5d48f4ee399051d9a",
+    "/var/tmp/alexdoran_pvhold_20261125/specs/pk_s404.txt": "d2b415d10e8bb19cfbe5eb57b7fad9780a43e90cc93ca67a5fc2137953ce6aff"
+  },
+  "freeze": "CODEX_L4_SEQ2_PINS_20261126",
+  "batch_seeds": [
+    97526000,
+    97526001,
+    97526002,
+    97526003
+  ],
+  "trial_masks_0_based": {
+    "C40_C42_C55": [
+      128,
+      256
+    ],
+    "C47": [
+      0,
+      256
+    ]
+  },
+  "seed0": 97526000,
+  "scorer_sha256": "b1ce51308bc9926da9774eba84f98f592d9a5a7ed1566913250b30677113489d",
+  "driver_sha256": "6f27132e6579fa40f158a745e3e3feed56f6b5d5b932a80d7755c720632dc42f",
+  "raw_sha256": {
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_off.npz": "67ff5ee8a34cc45ced2c61784adeec105b1fbe653890feab1a689386f2ba38c5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_md1const.npz": "f2c034f0faf4e136b001efc10dacb474d325146abdef73ad17d859267f45e367",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_hold.npz": "ffeb0fe33b8411b084922de08a827500678875f5486715b1af3fd850bdf10c1a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_offself.npz": "8780ac38e06c87b04c4fc75416931ad1b22e96e6dc700b06ea80b1da5379468f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1001/MW_s1001_md1self.npz": "e1f7bd207ada9b46d14f4b534eb5bda1bb4b456ba41f346680f5aef3a6fd3250",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_off.npz": "80aa3548908aa680604499795897239a95bf3375b2a8a0375788f26d0ff6b623",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_md1const.npz": "d55098128700458864790a4684398b6975c0ac31ad0b674bf594a9c92657e069",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_hold.npz": "f6d924cb0289c7f053bb7e6b9e521d0660c3ea4a107e750a21468014728e076d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_offself.npz": "ad1638180b471608a2cb564e4904c68545b4137fede71660f56136287e9fbaf2",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/out_seq2rec_s1010/MW_s1010_md1self.npz": "0253e07856f6c2e61e0f02af7f9ea60bf2a81865b5b8bf126cbdd9f7c9cfd26c",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1001_pv_output_hypo/MW_s1001_W.npz": "266250362bfcb09b7911a9b2364455f5f119b28b5aaebce01297fe18ea37a992",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1001_pv_output_hypo/MW_s1001_G0p378.npz": "9abaf3610ebe27ed14436b7cd455f83bf28e6f5c45cce7312db177ed19e12c57",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1001_pv_output_hypo/MW_s1001_H0p378.npz": "08fe2d82961d311b4b1491daf792ac5dda439d2856f2e15b2c5390b1360737c1",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_W.npz": "1850104ce6142f17d98ad039b583d991e3b8037e0df627c2110c8089ac57f20e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_R1.npz": "2b9a2d64a62b643c7043ec94b2d6f13e8e6bf9cc48cdfb6f7822cfd67cb045e9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_G0p378.npz": "4396676a1196a9aecbf53b7b7364801419fa748b67c4e1d1e1974136542ee7c2",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_healthy/MW_s1001_W.npz": "f7804ad90780e428b08ecb32f90947c50f27d7edef929f84a34e99255ed98ac6",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_healthy/MW_s1001_G0p378.npz": "c04148c2b7f493d89adaefdee5c6168f6e9b5186530938e5e63fb719f808548e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_healthy/MW_s1001_R1.npz": "a63174b43a516ac20f8fefa230d8124007a7315a2ba4571bee9b736111fa0dd9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1001_pv_output_hypo/MW_s1001_Z.npz": "2751a8b0454c892e738bdb04bef799580c0e5c4baf599c24f904a27d8b2f6011",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_Z.npz": "991e707382a7ff976583e9955e4f03287e73961c1cab6971f2dbc05f40809f73",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_G0p0945.npz": "6c131686c6e9ec92eafd0827bb67ae2a5a8ae8c31fe20348663bbbdec0aca9f3",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1001_pv_output_hypo/MW_s1001_R0p25.npz": "ce1fcb1ca87ff8c5edc89c755a4b230d964c99e16d7cc6d52132519e94ff6e36",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfoff_s1001_pv_output_hypo/MW_s1001_W.npz": "8e91d808d12e3a3e44926779bf8e296105c9573e89dd8f34547a95859b1538eb",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfoff_s1001_pv_output_hypo/MW_s1001_SW.npz": "b32c6db9d74f91ac6540923fad1b4316c74846a3fb1157730d3aeb98057d4a94",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfon_s1001_pv_output_hypo/MW_s1001_G0p378.npz": "2fd934c2ab92e8f2ef9a6011c3b87c223711f6be35de378a46e4f657849a94be",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfon_s1001_pv_output_hypo/MW_s1001_ST.npz": "79568a675c3c481b776d114fca3ab51010e6117023f3810cab6b0d9bc95ba209",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_zero_s1001/MW_s1001_W.npz": "d88349d21867943dfb8e2bb52e20ebb7f08f16b581d124ec0ffae46b12a569f8",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_zero_s1001/MW_s1001_R0.npz": "98f63caed92e997fb163b1b0e9066cf3a09edc7a2e153b304fa5cddfcb8c1d7f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1004_pv_output_hypo/MW_s1004_W.npz": "7338f27f4559636acb9247b8ac6867526b4935e6486278e8f70b52d2116b5064",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1004_pv_output_hypo/MW_s1004_G0p187.npz": "e3f39e361b5c2c3644ee625466a50d4a035af8636286fe6455689a4eb8c86838",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1004_pv_output_hypo/MW_s1004_H0p187.npz": "850a3709dfab41f5589014c7ef813a40ec0fb1b22def3925dcfac88cad9ed131",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_W.npz": "173b6a2d436147ae4011af602d1c67781cc3cbdc12db9370d9bf011d7ac47e1d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_R1.npz": "d51aaf6bbe8e72ad1b7b5f54463c189d87f0a4472318f032a59852dd773c11a4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_G0p187.npz": "820c8ea3a60d84b831d14eae69f40484af9707e571bc8d193164594aecf548c7",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_healthy/MW_s1004_W.npz": "19685de49e92d94b836d21483c2c76fee648e5780b44050f5a75d8eeab99f0e4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_healthy/MW_s1004_G0p187.npz": "3efa64b82c2f9aef2926d297bee46aede58eb6eb8bf6f1a3e7d8513f4170409a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_healthy/MW_s1004_R1.npz": "7b454002b95c2a45252b19924734517d156de3463822d7b993ff5ee6b59072fc",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/held_s1004_pv_output_hypo/MW_s1004_Z.npz": "363863d5c41bfb4e0a05c6143a0091dccb1059ad551b3f088adb567b38e1232b",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_Z.npz": "e56d65eeda65b2bbe89546b3df6e5249178040a2c73e939945ca4b630d3f365a",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_G0p0935.npz": "741ec63e5b7a71d80c491dbddd437558323fddec55cdfeb9ee1d8b446bf5d813",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_s1004_pv_output_hypo/MW_s1004_R0p25.npz": "9d11fbad18ef261b709d3658e1cda17252a613ab59da42005c4404a4ed77b1e5",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfoff_s1004_pv_output_hypo/MW_s1004_W.npz": "2a9dc6851dc69abe125fc2e4d0ee2572358d149ec29c4a0fbe5851e67d227122",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfoff_s1004_pv_output_hypo/MW_s1004_SW.npz": "fe7edf0018477c47c0ba89d32ceadc739bc1f01392cbc1e39dcb6daf097e81d4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfon_s1004_pv_output_hypo/MW_s1004_G0p187.npz": "a9c6ed629dedc6514a82eeca8719a6f1d907385d82f3530c6d60f5ddff5ed393",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/selfon_s1004_pv_output_hypo/MW_s1004_ST.npz": "09a9b712538270253216fb934ec7c94f13b5bbfe0c15a1caa430b1b76b5dbf18",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_zero_s1004/MW_s1004_W.npz": "7761f772a3fece01db488369ef4d529ed8bdadc8b03b2082dfba1fef04eec9cd",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/release_zero_s1004/MW_s1004_R0.npz": "e67ced87b698fce8c50be7b9bd583efec962d39589cb3e9a92ce31b11ca3b0f7"
+  }
+}

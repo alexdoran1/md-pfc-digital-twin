@@ -1,0 +1,259 @@
+{
+ "A8_PAIRED_HARM_20261124": {
+  "note": "roster only, for the mdcond launcher; 18 PV-output-loss networks of commonmenu_table.txt",
+  "roster": {
+   "s1001": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt",
+    "checkpoint_sha256": "49f7f121edeec20a54c68647cf321a794f1d42bacaf9ba1029b7b4b61d0c2b04",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.5948
+     }
+    }
+   },
+   "s1003": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231640_G3_s1003/checkpoint_E13.pt",
+    "checkpoint_sha256": "b20dab19a6d9c8a7aacc2b5172ca09acc740399497a20bd7f3bd12346417bd05",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.7141
+     }
+    }
+   },
+   "s1004": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231642_G3_s1004/checkpoint_E15.pt",
+    "checkpoint_sha256": "9032bdc1460a94522d9070d25f2eba0c572aac7af3b805481549cedac277e158",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.208
+     }
+    }
+   },
+   "s1009": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121419_G3_s1009/checkpoint_E13.pt",
+    "checkpoint_sha256": "9ee50961af05ce768a488c6135d6638ac59d3d1bae863e5112d2e5939b6c6830",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.33
+     }
+    }
+   },
+   "s1011": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121549_G3_s1011/checkpoint_E13.pt",
+    "checkpoint_sha256": "273c8e77033b82b628ac717d0246792d416018d3096bcbde3c3d3cc36e3355ba",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.5269
+     }
+    }
+   },
+   "s1012": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121634_G3_s1012/checkpoint_E13.pt",
+    "checkpoint_sha256": "47e07fcb2bfd7c23464332a3aeb11be37631163130a804be287a1a531d8f4d64",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.1585
+     }
+    }
+   },
+   "s1013": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_193833_G3_s1013/checkpoint_E13.pt",
+    "checkpoint_sha256": "51bc5e9cde23a7d119be398a88340c490482200c01723866f789b90582007b26",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.8
+     }
+    }
+   },
+   "s1014": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_231755_G3_s1014/checkpoint_E13.pt",
+    "checkpoint_sha256": "d2db4e0137bbfca6645e7432aec637ad019a581a550557d1105d66565149b857",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.0957
+     }
+    }
+   },
+   "s1015": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_030207_G3_s1015/checkpoint_E13.pt",
+    "checkpoint_sha256": "a1292b48127c2eca16db6f55cc84e9ad031333bab4b057c5f5ef70ff2f688659",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.1616
+     }
+    }
+   },
+   "s1016": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_064554_G3_s1016/checkpoint_E13.pt",
+    "checkpoint_sha256": "b946a6559e0b816cce58b78c5ede91bb60fae4b5cceafcdb49a655da7103e8ae",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.4001
+     }
+    }
+   },
+   "s1017": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_102832_G3_s1017/checkpoint_E13.pt",
+    "checkpoint_sha256": "4d96210d0780b8069c5278134a9e84483cee5ad73412d7597dd255fa45204ed9",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.1802
+     }
+    }
+   },
+   "s1018": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_141201_G3_s1018/checkpoint_E13.pt",
+    "checkpoint_sha256": "06ca1fc54c5e0d1915a6d9095b7af375a5ba09dbb47d34d474aa1eb02ad02376",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.8
+     }
+    }
+   },
+   "s1019": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_175455_G3_s1019/checkpoint_E14.pt",
+    "checkpoint_sha256": "602e286ea15dc3444b2483d5146c52cfa7abb6ae124b3c364208b5df7c45e2c5",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.5827
+     }
+    }
+   },
+   "s1020": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_213947_G3_s1020/checkpoint_E13.pt",
+    "checkpoint_sha256": "645566e698f5270d0a8e55e45cc3dd62262790119363cd96cfaa727ad3d1d30a",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.2134
+     }
+    }
+   },
+   "s1021": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_012454_G3_s1021/checkpoint_E13.pt",
+    "checkpoint_sha256": "12b48e5087194196f404bc85ddb4eba83992ef1735fea39d6fa49401b2b6f777",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.2328
+     }
+    }
+   },
+   "s1023": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_085345_G3_s1023/checkpoint_E13.pt",
+    "checkpoint_sha256": "b5df1eb4d0fa45ea379d97a8070984cb145e0e6cda0ccbefec922783198845d2",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.8
+     }
+    }
+   },
+   "s456": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_031525_G3_s456/checkpoint_E13.pt",
+    "checkpoint_sha256": "5b0b0bea80160517ab59aff6d8f44a9f0cc627fb3d6f09766941cd29b7441dc2",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.1825
+     }
+    }
+   },
+   "s7": {
+    "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_111102_G3_s7/checkpoint_E13.pt",
+    "checkpoint_sha256": "ce648bae130bb9ff1fc30c0f23a95e9cd0050586f035a86f6b5a08b7cfba1598",
+    "states": {
+     "healthy": {
+      "fault": "",
+      "severity": 0
+     },
+     "pv_output_hypo": {
+      "fault": "pv_output_hypo",
+      "severity": 0.8
+     }
+    }
+   }
+  }
+ }
+}

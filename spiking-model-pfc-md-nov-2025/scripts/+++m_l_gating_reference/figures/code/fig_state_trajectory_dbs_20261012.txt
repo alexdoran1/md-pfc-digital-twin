@@ -1,0 +1,109 @@
+# Paper 1 clean field signature panel, extracted from the registered renderer.
+import argparse
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+
+def _md5(path):
+    h = hashlib.md5()
+    with open(path, 'rb') as fh:
+        for blk in iter(lambda: fh.read(1 << 24), b''):
+            h.update(blk)
+    return h.hexdigest()
+
+
+def _f3fm_save(fig, outdir, stem, side, svg=False, minimum_version=1, keep_previous=False):
+    """Save png/pdf/json at the next version; review drafts may retain earlier files and set a version floor."""
+    import glob
+    import matplotlib.pyplot as plt
+    os.makedirs(outdir, exist_ok=True)
+    prev = [p for p in glob.glob(os.path.join(outdir, '%s_v*.png' % stem)) if re.search(r'_v(\d+)\.png$', p)]
+    ver = max(minimum_version, 1 + max([int(re.search(r'_v(\d+)\.png$', p).group(1)) for p in prev] or [0]))
+    if prev and not keep_previous:
+        arch = os.path.join(outdir, '_archive'); os.makedirs(arch, exist_ok=True)
+        for p in prev:
+            for ext in ('.png', '.json', '.pdf', '.svg'):
+                q = p.replace('.png', ext)
+                if os.path.exists(q):
+                    os.replace(q, os.path.join(arch, os.path.basename(q)))
+    out = os.path.join(outdir, '%s_v%02d.png' % (stem, ver))
+    fig.savefig(out, dpi=300)
+    fig.savefig(out.replace('.png', '.pdf'))
+    if svg: fig.savefig(out.replace('.png', '.svg'))
+    plt.close(fig)
+    side.update(dict(version=ver, png=out, renderer_md5=_md5(os.path.abspath(__file__)), lint_violations=None, style_lint="not run: shared figure-look rules removed by user 2026-11-13"))
+    json.dump(side, open(out.replace('.png', '.json'), 'w'), indent=1)
+    print(out)
+    return out
+
+
+def _f3se_field_differences(args, data, sha):
+    import matplotlib.pyplot as plt
+
+    faults = (
+        ('gain_loss', 'MD gain loss', '#2e7d32'),
+        ('pv_loss', 'PV output loss', '#285d86'),
+        ('ee_loss', 'Recurrent excitation loss', '#dcaa18'),
+    )
+    measures = (
+        ('P_lr_slow/gamma', 'PFC log power ratio\n1–8 Hz / 30–60 Hz', 1),
+        ('P_slope', 'PFC aperiodic exponent\n2–40 Hz', -1),
+        ('PxM_corr0', 'PFC–MD1 field correlation\nZero lag', 1),
+    )
+    effects = data['effects']['archive|k0']
+    fig, axes = plt.subplots(1, 3, sharey=True, figsize=(180 / 25.4, 72 / 25.4))
+    fig.subplots_adjust(left=.235, right=.98, top=.78, bottom=.36, wspace=.22)
+    fig.text(.235, .93, 'Field signatures of modeled circuit faults', fontsize=12,
+             fontweight='bold', va='top')
+    fig.text(.60, .115, 'Standardized change from the same intact network', ha='center', fontsize=9)
+    fig.text(.60, .045, 'Shown where the 95% interval excludes zero', ha='center', fontsize=8, color='#454545')
+    plotted = {}
+    for panel, (ax, (key, label, sign)) in enumerate(zip(axes, measures)):
+        ax.axvline(0, lw=.75, color='#747474', zorder=1)
+        ax.set(xlim=(-3.4, 2.0), ylim=(2.55, -.65), xticks=(-3, -2, -1, 0, 1, 2), xlabel=label)
+        ax.xaxis.label.set_size(9)
+        ax.tick_params(axis='x', labelsize=8, length=2.7)
+        ax.tick_params(axis='y', labelsize=8.5, length=0, left=False)
+        ax.spines[['top', 'right', 'left']].set_visible(False)
+        ax.spines['bottom'].set_color('#b1b1b1')
+        ax.text(0, 1.07, 'abc'[panel], transform=ax.transAxes, fontsize=11, fontweight='bold')
+        plotted[key] = {}
+        for y, (fault, _, color) in enumerate(faults):
+            value = effects[fault]['measures'][key]
+            low, high = sorted(sign * x for x in value['ci95'])
+            if low <= 0 <= high:
+                continue
+            point = sign * value['median']
+            ax.barh(y, point, height=.45, color=color, zorder=2)
+            ax.errorbar(point, y, xerr=[[point - low], [high - point]], fmt='none',
+                        ecolor='#171717', elinewidth=.8, capsize=2, zorder=3)
+            plotted[key][fault] = dict(n=value['n'], median=point, ci95=[low, high])
+    axes[0].set_yticks(range(3), [f'{label}\n(n = {effects[key]["measures"][measures[0][0]]["n"]})' for key, label, _ in faults])
+    caption = (
+        'Clean 600 ms delay windows from the archived task-aligned model recordings. Each network '
+        'is compared with its own intact field using the pooled trial standard deviation of the two '
+        'conditions; bars are network medians and 95% network-bootstrap intervals (2,000 resamples). '
+        'The exponent is the negative two-pass log–log slope. Field correlation is zero-lag Pearson '
+        'correlation with the MD1 current proxy. The within-model spectral direction did not provide '
+        'reliable four-state classification under the synthetic noise stress.'
+    )
+    side = dict(mode='render_fig3_signature_evidence', data_path=os.path.basename(args.f3se_data),
+                data_sha256=sha, caption_draft=caption, plotted=plotted, panels=['a', 'b', 'c'])
+    return _f3fm_save(fig, args.outdir, 'FIG_03_signature_evidence', side,
+                      minimum_version=11, keep_previous=True)
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Regenerate the Paper 1 Supplementary Figure S1")
+    parser.add_argument("--f3se_data", required=True, type=Path)
+    parser.add_argument("--outdir", required=True, type=Path)
+    args = parser.parse_args()
+    raw = args.f3se_data.read_bytes()
+    digest = hashlib.sha256(raw).hexdigest()
+    if digest != "765fb4233f717aee02aad6c7a445612d40e3f7a9b5b4bd96e1bb0f4f8b03a23a":
+        raise ValueError(f"Supplementary Figure S1 input hash differs: {digest}")
+    _f3se_field_differences(args, json.loads(raw), digest)

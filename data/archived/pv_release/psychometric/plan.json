@@ -1,0 +1,16 @@
+{
+  "started_unix": 1795674117.832735,
+  "runner_sha256": "0768e9440e06c78df9340bc40380bf36f41b4685f3fe4392e764e1e46accd61e",
+  "launcher_sha256": "d748b06d27ea983147f499351f638b5909ecbe61343f6bb3929c1fd0bb51a433",
+  "target": "three cue levels with fixed C42 behavior-selected doses; middle archived; no new fitting",
+  "seed0": 97636000,
+  "score_indices_zero_based": [
+    128,
+    256
+  ],
+  "coherences": [
+    0.55,
+    0.65,
+    0.8
+  ]
+}

@@ -1,0 +1,2095 @@
+{
+  "checks": {
+    "hard_predictions": 186,
+    "mismatch": 0,
+    "networks_paired": 15,
+    "raw_arms": 185,
+    "source_values": 1110
+  },
+  "classifier_results": {
+    "A_stage1|grouped_loo": {
+      "balanced_accuracy": 0.8722826086956521,
+      "calls": {
+        "s1001|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1001|intact": [
+          "other",
+          "other"
+        ],
+        "s1001|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1001|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1003|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1003|intact": [
+          "other",
+          "other"
+        ],
+        "s1003|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1003|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1011|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1011|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1012|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1012|intact": [
+          "other",
+          "PV"
+        ],
+        "s1012|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1012|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1013|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1013|intact": [
+          "other",
+          "other"
+        ],
+        "s1013|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1013|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1014|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1014|intact": [
+          "other",
+          "other"
+        ],
+        "s1014|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1014|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1015|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1015|intact": [
+          "other",
+          "other"
+        ],
+        "s1015|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1015|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1016|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1016|intact": [
+          "other",
+          "PV"
+        ],
+        "s1016|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1016|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1017|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1017|intact": [
+          "other",
+          "PV"
+        ],
+        "s1017|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1017|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1018|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1018|intact": [
+          "other",
+          "PV"
+        ],
+        "s1018|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1018|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1019|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1019|intact": [
+          "other",
+          "other"
+        ],
+        "s1019|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1019|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1020|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1020|intact": [
+          "other",
+          "other"
+        ],
+        "s1020|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1020|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1021|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1021|intact": [
+          "other",
+          "other"
+        ],
+        "s1021|pv_output_hypo": [
+          "PV",
+          "other"
+        ],
+        "s1021|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1023|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1023|intact": [
+          "other",
+          "PV"
+        ],
+        "s1023|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1023|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s456|gain_half": [
+          "other",
+          "other"
+        ],
+        "s456|intact": [
+          "other",
+          "other"
+        ],
+        "s456|pv_output_hypo": [
+          "PV",
+          "other"
+        ],
+        "s456|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s7|gain_half": [
+          "other",
+          "other"
+        ],
+        "s7|intact": [
+          "other",
+          "PV"
+        ],
+        "s7|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s7|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ]
+      },
+      "confusion": [
+        [
+          14,
+          2
+        ],
+        [
+          6,
+          40
+        ]
+      ]
+    },
+    "A_stage1|original_half": {
+      "balanced_accuracy": 0.8333333333333333,
+      "calls": {
+        "s1003|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1003|intact": [
+          "other",
+          "other"
+        ],
+        "s1003|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1003|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1012|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1012|intact": [
+          "other",
+          "PV"
+        ],
+        "s1012|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1012|pyr_synaptic_gain_loss": [
+          "other",
+          "PV"
+        ],
+        "s1014|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1014|intact": [
+          "other",
+          "other"
+        ],
+        "s1014|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1014|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1016|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1016|intact": [
+          "other",
+          "PV"
+        ],
+        "s1016|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1016|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1018|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1018|intact": [
+          "other",
+          "PV"
+        ],
+        "s1018|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1018|pyr_synaptic_gain_loss": [
+          "other",
+          "PV"
+        ],
+        "s1020|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1020|intact": [
+          "other",
+          "PV"
+        ],
+        "s1020|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1020|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s1023|gain_half": [
+          "other",
+          "other"
+        ],
+        "s1023|intact": [
+          "other",
+          "PV"
+        ],
+        "s1023|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s1023|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ],
+        "s7|gain_half": [
+          "other",
+          "other"
+        ],
+        "s7|intact": [
+          "other",
+          "PV"
+        ],
+        "s7|pv_output_hypo": [
+          "PV",
+          "PV"
+        ],
+        "s7|pyr_synaptic_gain_loss": [
+          "other",
+          "other"
+        ]
+      },
+      "confusion": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          16
+        ]
+      ]
+    },
+    "A_stage2|grouped_loo": {
+      "balanced_accuracy": 0.9666666666666667,
+      "calls": {
+        "s1001|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1001|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1003|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1003|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1012|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1012|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1013|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1013|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1014|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1014|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1015|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1015|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1016|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1016|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1017|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1017|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1018|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1018|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1019|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1019|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1020|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1020|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1021|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1021|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1023|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1023|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s456|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s456|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s7|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s7|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ]
+      },
+      "confusion": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ]
+    },
+    "A_stage2|original_half": {
+      "balanced_accuracy": 1.0,
+      "calls": {
+        "s1003|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1003|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1012|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1012|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1014|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1014|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1016|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1016|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1018|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1018|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1020|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1020|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1023|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1023|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s7|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s7|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ]
+      },
+      "confusion": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    "B_som|grouped_loo": {
+      "balanced_accuracy": 0.6666666666666666,
+      "calls": {
+        "s1001|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1001|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ],
+        "s1003|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1003|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ],
+        "s1012|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1012|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1013|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1013|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1014|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1014|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1015|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1015|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1016|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1016|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ],
+        "s1017|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1017|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1018|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1018|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ],
+        "s1019|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1019|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1020|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1020|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1021|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1021|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1023|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1023|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s456|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s456|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s7|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s7|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ]
+      },
+      "confusion": [
+        [
+          10,
+          5
+        ],
+        [
+          5,
+          10
+        ]
+      ]
+    },
+    "B_som|original_half": {
+      "balanced_accuracy": 0.625,
+      "calls": {
+        "s1003|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1003|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ],
+        "s1012|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1012|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1014|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1014|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1016|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1016|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ],
+        "s1018|gain_half": [
+          "gain_half",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1018|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ],
+        "s1020|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1020|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s1023|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s1023|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "pyr_synaptic_gain_loss"
+        ],
+        "s7|gain_half": [
+          "gain_half",
+          "gain_half"
+        ],
+        "s7|pyr_synaptic_gain_loss": [
+          "pyr_synaptic_gain_loss",
+          "gain_half"
+        ]
+      },
+      "confusion": [
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    }
+  },
+  "network_order": [
+    "s1001",
+    "s1003",
+    "s1012",
+    "s1013",
+    "s1014",
+    "s1015",
+    "s1016",
+    "s1017",
+    "s1018",
+    "s1019",
+    "s1020",
+    "s1021",
+    "s1023",
+    "s456",
+    "s7"
+  ],
+  "operator_summary": {
+    "gain_per_MD2_Hz": {
+      "gain": [
+        0.01498762581653415,
+        0.012871434803835282,
+        0.0180536081574806
+      ],
+      "higher": 0,
+      "lower": 15,
+      "paired_difference": [
+        -0.009016390202636414,
+        -0.012252322397140001,
+        -0.00692304520063557
+      ],
+      "recurrent": [
+        0.024545461890775774,
+        0.021047591327442494,
+        0.027069998360117014
+      ]
+    },
+    "gain_per_MD2_Hz_dose": {
+      "q100": [
+        0.014782599585673281,
+        0.012543809777600754,
+        0.017441896559273272
+      ],
+      "q25": [
+        0.014993203027023196,
+        0.012915636804339327,
+        0.01811974404061156
+      ],
+      "q50": [
+        0.01498762581653415,
+        0.012871434803835282,
+        0.0180536081574806
+      ]
+    },
+    "recurrent_current_per_gain": {
+      "gain": [
+        4.570180857978895,
+        3.9028583667742742,
+        6.00551613912774
+      ],
+      "higher": 15,
+      "lower": 0,
+      "paired_difference": [
+        2.1524174518056336,
+        1.0744317374715946,
+        2.8140743227655935
+      ],
+      "recurrent": [
+        2.2455274648760524,
+        1.447375699839249,
+        3.765811328197046
+      ]
+    }
+  },
+  "parent": "/var/tmp/alexdoran_stimwatch_20261126/CODEX_C86_MECHANISM_20261126.json",
+  "parent_sha256": "92bd75603ea9f192d97a3923e907e9f825515f90943da5e6bd20dcfe388c4bf6",
+  "per_network_finite_difference_ratios": {
+    "s1001|gain_half|q100": [
+      0.016720909266089864,
+      3.379619255114589
+    ],
+    "s1001|gain_half|q25": [
+      0.017163944232512957,
+      2.613254743355687
+    ],
+    "s1001|gain_half|q50": [
+      0.017051713588487415,
+      2.698109908883369
+    ],
+    "s1001|pyr_synaptic_gain_loss|q50": [
+      0.02842557039971868,
+      1.9687698278453718
+    ],
+    "s1003|gain_half|q100": [
+      0.018959375391946216,
+      6.980873508263056
+    ],
+    "s1003|gain_half|q25": [
+      0.019784314085810988,
+      5.6248750065719015
+    ],
+    "s1003|gain_half|q50": [
+      0.01957500805057424,
+      6.144802088391939
+    ],
+    "s1003|pyr_synaptic_gain_loss|q50": [
+      0.02560252299201003,
+      4.430356712717059
+    ],
+    "s1012|gain_half|q100": [
+      0.012543809777600754,
+      6.364702936743923
+    ],
+    "s1012|gain_half|q25": [
+      0.012960063413173057,
+      5.636885736391388
+    ],
+    "s1012|gain_half|q50": [
+      0.012871434803835282,
+      5.864297965182089
+    ],
+    "s1012|pyr_synaptic_gain_loss|q50": [
+      0.020754949019798827,
+      2.78231425535927
+    ],
+    "s1013|gain_half|q100": [
+      0.005446244735392902,
+      3.540233757914002
+    ],
+    "s1013|gain_half|q25": [
+      0.005441361199051665,
+      3.3791913835587692
+    ],
+    "s1013|gain_half|q50": [
+      0.005444994114525943,
+      3.3587031141939994
+    ],
+    "s1013|pyr_synaptic_gain_loss|q25": [
+      0.020986369101651095,
+      1.2053756621614444
+    ],
+    "s1013|pyr_synaptic_gain_loss|q50": [
+      0.020416138280178315,
+      1.2062856623883655
+    ],
+    "s1014|gain_half|q100": [
+      0.012135638747768908,
+      2.5265877668697296
+    ],
+    "s1014|gain_half|q25": [
+      0.0122845995435841,
+      2.2973239206900278
+    ],
+    "s1014|gain_half|q50": [
+      0.012238151954259792,
+      2.381128517077431
+    ],
+    "s1014|pyr_synaptic_gain_loss|q50": [
+      0.024490474351399793,
+      2.2271647785596906
+    ],
+    "s1015|gain_half|q100": [
+      0.017441896559273272,
+      6.781582527891042
+    ],
+    "s1015|gain_half|q25": [
+      0.018755278229840803,
+      6.057541365689922
+    ],
+    "s1015|gain_half|q50": [
+      0.018395678187770197,
+      6.318779568654359
+    ],
+    "s1015|pyr_synaptic_gain_loss|q50": [
+      0.022468319558828234,
+      3.1856998964839494
+    ],
+    "s1016|gain_half|q100": [
+      0.013326365142351825,
+      4.1640225123533465
+    ],
+    "s1016|gain_half|q25": [
+      0.013373441967443072,
+      3.7779491799967784
+    ],
+    "s1016|gain_half|q50": [
+      0.01334939438621622,
+      3.9028583667742742
+    ],
+    "s1016|pyr_synaptic_gain_loss|q50": [
+      0.028129942624359378,
+      1.2151313728061819
+    ],
+    "s1017|gain_half|q100": [
+      0.0129137292576363,
+      4.2686494684410965
+    ],
+    "s1017|gain_half|q25": [
+      0.012915636804339327,
+      3.771815276652423
+    ],
+    "s1017|gain_half|q50": [
+      0.01297039764655155,
+      4.061044594657001
+    ],
+    "s1017|pyr_synaptic_gain_loss|q50": [
+      0.024671523176613294,
+      1.447375699839249
+    ],
+    "s1018|gain_half|q100": [
+      0.005806705334243821,
+      3.323977353013422
+    ],
+    "s1018|gain_half|q25": [
+      0.005819086452862824,
+      3.1519320618646764
+    ],
+    "s1018|gain_half|q50": [
+      0.005808981573007991,
+      3.2244500187707548
+    ],
+    "s1018|pyr_synaptic_gain_loss|q50": [
+      0.021047591327442494,
+      1.2788747435191599
+    ],
+    "s1019|gain_half|q100": [
+      0.024545562664875602,
+      6.6671219790564225
+    ],
+    "s1019|gain_half|q25": [
+      0.026222379472474133,
+      5.3478939853749905
+    ],
+    "s1019|gain_half|q50": [
+      0.025633909645631222,
+      5.7099915785523585
+    ],
+    "s1019|pyr_synaptic_gain_loss|q50": [
+      0.03255695484626679,
+      4.635559841080764
+    ],
+    "s1020|gain_half|q100": [
+      0.014782599585673281,
+      4.597438598514684
+    ],
+    "s1020|gain_half|q25": [
+      0.014993203027023196,
+      4.048785990836616
+    ],
+    "s1020|gain_half|q50": [
+      0.01498762581653415,
+      4.216926269803553
+    ],
+    "s1020|pyr_synaptic_gain_loss|q50": [
+      0.025039117715529902,
+      3.784669883640281
+    ],
+    "s1021|gain_half|q100": [
+      0.017772267248007702,
+      5.229842974331936
+    ],
+    "s1021|gain_half|q25": [
+      0.01811974404061156,
+      4.550213599167696
+    ],
+    "s1021|gain_half|q50": [
+      0.0180536081574806,
+      4.570180857978895
+    ],
+    "s1021|pyr_synaptic_gain_loss|q50": [
+      0.027069998360117014,
+      4.198555636824038
+    ],
+    "s1023|gain_half|q100": [
+      0.016044020699946933,
+      6.183883311551285
+    ],
+    "s1023|gain_half|q25": [
+      0.017184803374463445,
+      5.737883800839235
+    ],
+    "s1023|gain_half|q50": [
+      0.01684613015755293,
+      6.00551613912774
+    ],
+    "s1023|pyr_synaptic_gain_loss|q50": [
+      0.021385384730570313,
+      1.8057437442866409
+    ],
+    "s456|gain_half|q100": [
+      0.01626183987179151,
+      5.363617685295296
+    ],
+    "s456|gain_half|q25": [
+      0.016829961817600325,
+      4.699991795975667
+    ],
+    "s456|gain_half|q50": [
+      0.016678544857374335,
+      4.966752706420152
+    ],
+    "s456|pyr_synaptic_gain_loss|q50": [
+      0.024545461890775774,
+      2.2455274648760524
+    ],
+    "s7|gain_half|q100": [
+      0.011316339333981662,
+      7.020057273923434
+    ],
+    "s7|gain_half|q25": [
+      0.011645911919106406,
+      6.576875468206028
+    ],
+    "s7|gain_half|q50": [
+      0.011536608507628282,
+      6.579885650962639
+    ],
+    "s7|pyr_synaptic_gain_loss|q50": [
+      0.019742406640639712,
+      3.765811328197046
+    ]
+  },
+  "raw_sha256_and_trial_hashes": {
+    "s1001|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_gain_half/MW_s1001_off.npz",
+      "bc1f6f5644294ff7c453edc207168cd93a2d9f02f8117dbbcef16ae160e738bd",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_gain_half/MW_s1001_q100.npz",
+      "4eddbbe7cc1dbda7404cf76a658553e2402f00e958be3b99f63732655d3220aa",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_gain_half/MW_s1001_q25.npz",
+      "a5c9fb1e8220413d0bf5d26ff0663399787d693e9bd1c75acb373ffc7ca3ac8d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_gain_half/MW_s1001_q50.npz",
+      "66832ffc0eac9e8edb354981b1883f75d7a8e80508286365acd86f83e9d2b092",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_healthy/MW_s1001_off.npz",
+      "3ebde9070e37ed09d87c663fddcc510259bb842c836897b7258b9304f68fa110",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_healthy/MW_s1001_q100.npz",
+      "efe1533a0aac8ba6a9d0d8c6f143de90260de065e8155d9b94f88afbed00c907",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_healthy/MW_s1001_q25.npz",
+      "05c844feb9936e1034243baef8a2e26584ffadacc1ef7dcd76b402ec18a92d48",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1001_healthy/MW_s1001_q50.npz",
+      "68a5da55166e75971b1e9bb32d4acaaaf06617815deb8793c6c1784cc8b9448c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1001_pv_output_hypo/MW_s1001_off.npz",
+      "2c2e350bc2b8bf880495fe90259ec98592fb02f045096ae6f61f282e8f7c2301",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1001_pv_output_hypo/MW_s1001_q50.npz",
+      "d8d8b9b46cbcebd344198d9dba9f514e6a071a996814dd595609b4a84d77c2bc",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1001_pyr_synaptic_gain_loss/MW_s1001_off.npz",
+      "55c9e9bff79f3e1dd5431d4519ad1a4b9acfb6f3ebf741e1659f970117e1f527",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1001|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1001_pyr_synaptic_gain_loss/MW_s1001_q50.npz",
+      "6852ed42e907a7a7f708d976acba5ca2fa02959469bdc1491b6156fb426e4a36",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_gain_half/MW_s1003_off.npz",
+      "6bda01763534290ea4e57f0db99c23af0b6ee1d07f43c374b9c00c651fba0e27",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_gain_half/MW_s1003_q100.npz",
+      "bac949b4af983f7314f76fc6a81f2fbbf8b65bfb6d354d20335b1ab88fcf76fa",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_gain_half/MW_s1003_q25.npz",
+      "daf0f94410267152f957322f2a24e89c037f24ac05c155c218c3d04b2bdf0be5",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_gain_half/MW_s1003_q50.npz",
+      "42e9dde9a8b53f09e44408e187042c752f908d6246097fe46e3d254621b207b5",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_healthy/MW_s1003_off.npz",
+      "f4ff4b59c4bee43239daba7f1b15fd1ee25a85db61064b12fcbff11165f75665",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_healthy/MW_s1003_q100.npz",
+      "2e58c771c8414035287c9dd2e96b407ce22bf57573933e715ebca4ec94a6c3ca",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_healthy/MW_s1003_q25.npz",
+      "1aefe0c254125e8843946417665a7251d7438238513e6ae4212e324dd345c265",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_pilot_s1003_healthy/MW_s1003_q50.npz",
+      "1bf958e5aeacd83e456f6ce4f45d8760bdb9acdd5a9e7e4030ca053f5f09e710",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1003_pv_output_hypo/MW_s1003_off.npz",
+      "458c5b2d9bd77be5e8960df0c08edfbea5d66b88ebc1f4eb94cdf7adcd0c73d7",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1003_pv_output_hypo/MW_s1003_q50.npz",
+      "1842e99110c22254c513f6537c9116dd297c21dbd35144ff3ae4370cb69b7f65",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1003_pyr_synaptic_gain_loss/MW_s1003_off.npz",
+      "f3d61721ce58e0daeafd77d016b23fac1f193083ef301a2a26081b43fed18a5a",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1003|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1003_pyr_synaptic_gain_loss/MW_s1003_q50.npz",
+      "adcc7f2d58fc5a48ef74169217e7ee1215aa11bca6047f240c8f9cde0a6640a2",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1011|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1011_pv_output_hypo/MW_s1011_off.npz",
+      "a0021f3bcb19797811908be119d7262cf52f06ca5456ca64e47415fb6ae9ade2",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1011|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1011_pv_output_hypo/MW_s1011_q50.npz",
+      "be500b1e68344c2f1fbdb1cce13b3815b4c64bcc133cafff465ab885c8b18213",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1011|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1011_pyr_synaptic_gain_loss/MW_s1011_off.npz",
+      "106633a1d0ae349c94716ccb1ac554ff76c76d9e0da65d2b9d0856d48b9ed9ee",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1011|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1011_pyr_synaptic_gain_loss/MW_s1011_q50.npz",
+      "824617af491cf897680789981d1552bb0ab0719635db806b0a69df0b598b6313",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_gain_half/MW_s1012_off.npz",
+      "8eb5da5a0b5bb367944d8393bfdc737f0a80c512a9e24fe3d2e8f278cd840103",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_gain_half/MW_s1012_q100.npz",
+      "18b2206229d7252202b5f7dfcad8b4655e4fdf4bd9c03c43bb3931aed1c7c946",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_gain_half/MW_s1012_q25.npz",
+      "a9c03638955a4a74d7d28ae09cafe6d8309d5633d034c1ef0c2f1020efdc1b70",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_gain_half/MW_s1012_q50.npz",
+      "8bfb8083c6581eff1bdee4ac8f17cfe8219d49b686591cc514184932f02f21c9",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_healthy/MW_s1012_off.npz",
+      "aeacaf5ee0f64e1890707fb7dffb882f6f00d805829aa919871bc83cdd9a3263",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_healthy/MW_s1012_q100.npz",
+      "cad2996fb90c2df44bcb4178170af312b50320411dd5ffc7309ed996135a35be",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_healthy/MW_s1012_q25.npz",
+      "447a5f7ae550610974babdc8bd153d449c21a64fd44089a708be33f8bb6b1ab8",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1012_healthy/MW_s1012_q50.npz",
+      "9527a4217b5be6093d53fcfcc14a2d804a75c47dee21b46aaf62b88b9243c8a3",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1012_pv_output_hypo/MW_s1012_off.npz",
+      "173e2cb8cd346151d09a769d579dde3ad1fc34ec3d735fe9458090e6b74a0b55",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1012_pv_output_hypo/MW_s1012_q50.npz",
+      "0fc38d7a3e8559edbdf4a44e4ec3dddde9315285a5ce372c7208a41ad13eff0b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1012_pyr_synaptic_gain_loss/MW_s1012_off.npz",
+      "ac2064f5cc8e77f6f1a921ff287651cb42ebe763fd197202698558f071060777",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1012|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1012_pyr_synaptic_gain_loss/MW_s1012_q50.npz",
+      "d7c86184fc39bc037f8de56fa51a76c74fbdd0a5bb82ca9579d0e36a709d331c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_gain_half/MW_s1013_off.npz",
+      "2ad0fa9ef5bd559ee37ecbd52e82a79cd60e59d809ed98d7b30bc82c798bb14c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_gain_half/MW_s1013_q100.npz",
+      "6309a277ab1604da1fc07eb87d36dff2ce77a8b260f9a19544c888f907569aea",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_gain_half/MW_s1013_q25.npz",
+      "feaf62d83ba6994b43dfb4e8e949b23f9cad263e0bd6996062427ad3d849ced5",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_gain_half/MW_s1013_q50.npz",
+      "92786cfba665c60c253537773f4dca4e5b10c1e7e2a7f4ad28e58621ff4feb7d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_healthy/MW_s1013_off.npz",
+      "ffe98057069817f7e5a20e019f8eb10da4e440b395d6af1ea9d1a774f6525a01",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_healthy/MW_s1013_q100.npz",
+      "499d9e4c3d2cda0b67609c16b3c99908e8587bdec437a56ac5a29186380fd9c7",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_healthy/MW_s1013_q25.npz",
+      "265380aae7cf00c932bda15b3cbce3cb0a3931fd215cdc8e9fef6d74fb7b161b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1013_healthy/MW_s1013_q50.npz",
+      "637609bc4877f955da237b2088ad1e32101f1b8c0028214d64d76dcad7add5aa",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1013_pv_output_hypo/MW_s1013_off.npz",
+      "bb331ee962df37968b4568f149af6c91aa7bff5990de90f72b8e899344fcecb1",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1013_pv_output_hypo/MW_s1013_q50.npz",
+      "220076412d8b9d2025463ea70b4aa7e5ad847e65730f6cc5ae2b1d2290dfaa74",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_pilot_s1013_pyr_synaptic_gain_loss/MW_s1013_off.npz",
+      "91de95b6f50a2d548e04417a9c90bbdad65a7085e80fd40dc79ed7cb7ab74a78",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|pyr_synaptic_gain_loss|q25": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_pilot_s1013_pyr_synaptic_gain_loss/MW_s1013_q25.npz",
+      "eeb90557340d5b6adbecd3570a9d1ab0ef38f2266695ce8881ce99f4e35eb404",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1013|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_pilot_s1013_pyr_synaptic_gain_loss/MW_s1013_q50.npz",
+      "1b2cb640ec8b7e4d8cc0e7e2b022f981edba1c985e09681097952edf58f83f5b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_gain_half/MW_s1014_off.npz",
+      "4bd5a1821095432270b05b47ab1007c28277a3bcae901862194e26f03c75017c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_gain_half/MW_s1014_q100.npz",
+      "6a4e670d768b4b0a7f4754b00fcf8ea4dde38ccc4025689b84e8f43460a9ef90",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_gain_half/MW_s1014_q25.npz",
+      "6a8ead6a295e581c184ef07c3db3fd1bbdd7b150af74a95e1bcd0f143941ea00",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_gain_half/MW_s1014_q50.npz",
+      "bf2ffcb400d662c4463d0347dd75915f80df2532dc1513d77d6b38d4a8ece82e",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_healthy/MW_s1014_off.npz",
+      "402b8b951fbdf07208d0bbe4af9775ee826638e191ef33737dc2f529a9b76588",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_healthy/MW_s1014_q100.npz",
+      "d3d2c3a1e5106c2cd28b46e537b2effdfcb9d5432b9d44d022d6daf3f1fb63be",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_healthy/MW_s1014_q25.npz",
+      "733a2e141a1eb38d3e6a9123fc4ec3529ba16c0f77eed410de854c64e2b7f182",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1014_healthy/MW_s1014_q50.npz",
+      "b61d46643082db2a11c647adfe5a670fb19e3220021a1d183ecb46956c68de30",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1014_pv_output_hypo/MW_s1014_off.npz",
+      "32f220e91e44ba911e066c725473970a9843a700bac1cb87a35eca87df4d1dc7",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1014_pv_output_hypo/MW_s1014_q50.npz",
+      "10724fcbf6f6f824307c31490a7e3f4005c8d3672a5ffdc1bf6abb03f537628a",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1014_pyr_synaptic_gain_loss/MW_s1014_off.npz",
+      "b336f08c45bf731615e3c63a1af2292bc52d50cfaf6b5bfc8fa4974360bfe89c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1014|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1014_pyr_synaptic_gain_loss/MW_s1014_q50.npz",
+      "c5a7fea5ea94b0adffb3e483912b99bc3c57873acc96d896f3e6b6bba534a351",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_gain_half/MW_s1015_off.npz",
+      "82f0097a6e45ba1f572b1a1f6fa064230672e6dc55cbb058fa259b1aa6dde77d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_gain_half/MW_s1015_q100.npz",
+      "594e17db9e2716bed4e6aa9bd456419f5b68706eb0f22008f8c0ab7d8f284267",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_gain_half/MW_s1015_q25.npz",
+      "9094c8c5326711b5a4223df94f65733a79ad057a15485a441240e70f48bb5103",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_gain_half/MW_s1015_q50.npz",
+      "2c3b939c8f6bad10dd9161684218675cef814d70535789afc6d72bacaae579c1",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_healthy/MW_s1015_off.npz",
+      "96b7064224d17b4de24cda1a2244a181b1e17493588195e88a20d32b447a8644",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_healthy/MW_s1015_q100.npz",
+      "9de9d62943cf021b1595cafb19f549156060c1d989e7525bdef5a3642be6f271",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_healthy/MW_s1015_q25.npz",
+      "99e55ac9e22872eb228b176d7766101f72fb9e31d33963ffdd12532272bf00d6",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1015_healthy/MW_s1015_q50.npz",
+      "93f4c11a1e5495b506699b4f9c58c421cbf374022404ee5ff7bcb6340e8716e0",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1015_pv_output_hypo/MW_s1015_off.npz",
+      "38a9e207f08e949a981957da790f9d7430c3fa26d43141e648c6ece0c40ba921",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1015_pv_output_hypo/MW_s1015_q50.npz",
+      "4372c8d1d1b38ac9ffb7f3061e7fb1b14b551511f64e175420ff527561662390",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1015_pyr_synaptic_gain_loss/MW_s1015_off.npz",
+      "ceaf060c51b2803571e7dafc4c098f510258c5fe4f0509fb983a7cf9915a803d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1015|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1015_pyr_synaptic_gain_loss/MW_s1015_q50.npz",
+      "007de25e0c8fc98b15b526fcfb56f00403ab9a51f8b7b0ed5c33f1326f80d376",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_gain_half/MW_s1016_off.npz",
+      "9cc08186880017c0d782e898adf1d56d9dbd3b36536caaaf0759428508be27ca",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_gain_half/MW_s1016_q100.npz",
+      "1c44b2a1ea835e63c2488887c29cfe1e19f70201df60578b264c2814c78cc575",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_gain_half/MW_s1016_q25.npz",
+      "c5cdca57cebe1f312da8f608ef6975b05438f1cf0238feffa46f85a3e5053e92",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_gain_half/MW_s1016_q50.npz",
+      "0f9c2a906bfd488b1851128f9b352f5e85d27d19fa38a8ed3d8bfe1126ce877e",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_healthy/MW_s1016_off.npz",
+      "30a43e38b592cc94b77e9823f8a0525b60bb4df9032d053fadf11356f92cc77e",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_healthy/MW_s1016_q100.npz",
+      "4711ce8e3413424fe79f3596d20b37fa6db6dfc4cfdd72fb67fb22fa720895c4",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_healthy/MW_s1016_q25.npz",
+      "65029f4c6f58f4475310b0753bb1ca67fdc983265df9bd14e4815ccfa8f37cf3",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1016_healthy/MW_s1016_q50.npz",
+      "58d12a9d2584bff3ee79611586a5c93f251f741cace05fe5d20adf3ba277115d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1016_pv_output_hypo/MW_s1016_off.npz",
+      "f7b777b32e759e41bddd0265070354a0a889bf9d45761d8fa14c5913858f2369",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1016_pv_output_hypo/MW_s1016_q50.npz",
+      "34f641e2c9d447fb2cd55b7e3464cbb6fa9fa629dc2039e287ed7951664d09a9",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1016_pyr_synaptic_gain_loss/MW_s1016_off.npz",
+      "3918429bd0f45f0900554d8f23a462433abaf0f786569bd900071102de149b3f",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1016|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1016_pyr_synaptic_gain_loss/MW_s1016_q50.npz",
+      "ef2124cfb4a552b55a37d69952518acd80dc4de37584431868777a9a0f25e474",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_gain_half/MW_s1017_off.npz",
+      "01d04357be2af844d732ef3b36a8bbaa8f9a870d873a467e568a7e284ab88859",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_gain_half/MW_s1017_q100.npz",
+      "43e19f427ff12cc0df6c13b31354c37a72cbeca5c4fe10df123271c710a51a2a",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_gain_half/MW_s1017_q25.npz",
+      "9822fada43bd67238513643134285933e9ffd23e1149f408c42a8828513b16e9",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_gain_half/MW_s1017_q50.npz",
+      "73a0c47b19e2e1c4fa1bc47528cb0c3b293549bb523bf6d464b816581cd395ae",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_healthy/MW_s1017_off.npz",
+      "acc8c0106107abcaa949450bccebcac691243b3f8fe25d54d0d6fa6f27437e70",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_healthy/MW_s1017_q100.npz",
+      "8a6a9c383647c63e17f48ee43d1a46d872de1636ef5306c39d55ff3eb34c6668",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_healthy/MW_s1017_q25.npz",
+      "ccf8b4f752584d399f86433a848256d4d19764c6f49f91d499b18241c919b53d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1017_healthy/MW_s1017_q50.npz",
+      "9a063d57258314055343b82d46591bbd20954b811d176732fdff326340a2c6bf",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1017_pv_output_hypo/MW_s1017_off.npz",
+      "4f6e88264d0c1b64902903073ed46ba13d37a45629e1986131bba80648a0b631",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1017_pv_output_hypo/MW_s1017_q50.npz",
+      "63fb15441d05db9ae7fc05fe146849ddf8272343e70a74bd73e7d9eede51c683",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1017_pyr_synaptic_gain_loss/MW_s1017_off.npz",
+      "cb0c4538aecb0b2579cd7b31b638480300ce859ba7329c07a48592647cf7dad8",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1017|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1017_pyr_synaptic_gain_loss/MW_s1017_q50.npz",
+      "c4456e4a41c09e16773ccc0b95e73b5a8c2f229b12bcca0fca910b6fd190ae30",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_gain_half/MW_s1018_off.npz",
+      "33da702f1685cd2cad7a41f080e0c975f5b03aa26d0e20b9738f2e89d81ace75",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_gain_half/MW_s1018_q100.npz",
+      "04bb80b4dadc46e2bc000ee56a231a959615b8a4faaa75f1c10670d515a9fe1d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_gain_half/MW_s1018_q25.npz",
+      "d7ef4ff37aa189c223a44443988070c11768c47d5ed5c97b461cee7448cb14f0",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_gain_half/MW_s1018_q50.npz",
+      "8a02ef3657d81e142f957b149d3ba5e492418dcb77e7f0dcda4e19c6b0cea38f",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_healthy/MW_s1018_off.npz",
+      "53258b9a79fc5ce7f12424a9702f90cb88078bd14c47158f6abee2a11db59adc",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_healthy/MW_s1018_q100.npz",
+      "d8a8dd4941845900811344cd41268f70d4a677bf27b25cfd06acb05eceab6b3f",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_healthy/MW_s1018_q25.npz",
+      "d4f28fb4bad9d354f968ea8eaed00fbfbd1869dad1e43c6b1eb66090dc54226e",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1018_healthy/MW_s1018_q50.npz",
+      "88e834c111249575636486e9487d5ce207eb36280d7f255e2071906115a4970a",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1018_pv_output_hypo/MW_s1018_off.npz",
+      "af4004af8b04a15cb9c73395c6e23f840d8ad54bdeed47dbb0773ef90536ac17",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1018_pv_output_hypo/MW_s1018_q50.npz",
+      "cc313cba5760729b45fba054eba19de68137d78ab6a64792307e6dc71e8f1dae",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1018_pyr_synaptic_gain_loss/MW_s1018_off.npz",
+      "d282a52eb959e2f8dce228be6457623b0ec29ff9f4515ef8af00929ade43f881",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1018|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1018_pyr_synaptic_gain_loss/MW_s1018_q50.npz",
+      "726cd2d505939e3d04471cfc45dc258cb81bc777284a8459578b5614b70dd4f4",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_gain_half/MW_s1019_off.npz",
+      "00228f7520f35756034ed8a67ff423b229f310052c58c24bbfce85976a05a589",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_gain_half/MW_s1019_q100.npz",
+      "4259dd3dcafb7874f01602108b784e2250a1b937f2a78f7a449e494be9797023",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_gain_half/MW_s1019_q25.npz",
+      "9303597ac1bea76cb84a6020c035e529522bc323767fa618b97854cf5d5a054b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_gain_half/MW_s1019_q50.npz",
+      "8b72cd06dcb86e523a412ed2bf283083b4c3875ec502bb98fc742ee182774d41",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_healthy/MW_s1019_off.npz",
+      "3ddc6142c8930061f4cb4b59745ee4560607649e8120ca1de1919ffd7033857a",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_healthy/MW_s1019_q100.npz",
+      "4fa28d146d298edca913741f33ebfe3829cdc58cbd13941a4427c5d262cf978b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_healthy/MW_s1019_q25.npz",
+      "69fc687cbfe80b7222edfd4b2148e1592dabef8e06308b8ffb5e2eea7c3e5e0d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1019_healthy/MW_s1019_q50.npz",
+      "c3fab00637ce8f19acaf1587af925db6601ac9547ea306c5d1e4087676c7fbdb",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1019_pv_output_hypo/MW_s1019_off.npz",
+      "4bd93a3cf4c2a301eea50ed62c2a5713f4dfabf694c49ff0598cc7183a567d1c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1019_pv_output_hypo/MW_s1019_q50.npz",
+      "3de95f1cc901723a39a6e724f7a276716efd0a9d271af51bbcb42b0d67cf2faf",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1019_pyr_synaptic_gain_loss/MW_s1019_off.npz",
+      "29f63b4c825f23a4eaf97c748ca2cfc7f6095eb7cb640ead0d8bb772b6f3c5d6",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1019|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1019_pyr_synaptic_gain_loss/MW_s1019_q50.npz",
+      "e7a34b1d0be5a1b8a11dca334083f15bca541c52b5e6168fe0ba8e0473119107",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_gain_half/MW_s1020_off.npz",
+      "9b3013c3b89306388b0f8f4a2d1871644d48ab27ecf240948515d10c8f9c2de4",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_gain_half/MW_s1020_q100.npz",
+      "5ad16d91b128c5101b6b68e5f3321721f70215a2875e5b250e2f7d181d1e4048",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_gain_half/MW_s1020_q25.npz",
+      "e351ef29111b6e7f25c102614f01be644e90bd1d148905375dadd5d431501d4c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_gain_half/MW_s1020_q50.npz",
+      "f9c800c6b76644a67362f4c295621e1d0673f2ba51590e988710e0a91027e692",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_healthy/MW_s1020_off.npz",
+      "0aa0f19e7af3732fcd2a2f8e381a3fec3daea9e7585f7a7631a2bd2dcefe30ba",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_healthy/MW_s1020_q100.npz",
+      "c03d81cac6c7067445afeb61402e1068b6895bde92bb61e7cb369e42f2fb1a7d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_healthy/MW_s1020_q25.npz",
+      "428d23e9ccd048b18f3b023cafccd533d15901f6731e7158c33f30261f1ac34e",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1020_healthy/MW_s1020_q50.npz",
+      "5df81b604242803a4e78db76a0acbe70bfbbef0abbc1e1717240ae1b76cc402f",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1020_pv_output_hypo/MW_s1020_off.npz",
+      "d8943f3670d0b4defe9540ad16b9ee2d6bcec280f4ea7b65ca1e8e497aba57a0",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1020_pv_output_hypo/MW_s1020_q50.npz",
+      "0bbab30066df15d1c22db2dd86fa84000db9af8aee139b19065c7c5a76f86c6d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1020_pyr_synaptic_gain_loss/MW_s1020_off.npz",
+      "6b34ba747a724240ec3c2e1b6e2a45efa6429716b4e2462ce1bad5254d3b92a4",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1020|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1020_pyr_synaptic_gain_loss/MW_s1020_q50.npz",
+      "04c2779b27db2e344a835ab2490bf36a64031e505ea7117449b52793e31c76b1",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_gain_half/MW_s1021_off.npz",
+      "fb0a182c245696a7c75d9cb508dc4d3655720424ecdf8ad8f1fe49f3553450c0",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_gain_half/MW_s1021_q100.npz",
+      "cc70b2843dac903345bf9ceb23fe624ee0c67f055da4b4319ec624c72e48cdde",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_gain_half/MW_s1021_q25.npz",
+      "79b02d88f592c6e0d72679a84ebc86c85b48ad3fe580442a64b1255f61aef739",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_gain_half/MW_s1021_q50.npz",
+      "8dd51d7c22979c6e1df21991452f00db471ba3f6885e002a76555a48fd4c70a7",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_healthy/MW_s1021_off.npz",
+      "ae767badfe8c5e634899f747a21c4c36396ed3559daf89f28596c4e3e1e62711",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_healthy/MW_s1021_q100.npz",
+      "b7de4bc12f1cfb4937fca64196d53abf3db7c379f46f06469e1d8bf4c8e2e65c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_healthy/MW_s1021_q25.npz",
+      "0837e0a0273eadcd2d049bc92377ef87ade4504f1de324c86e1550103f701896",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1021_healthy/MW_s1021_q50.npz",
+      "a1dd73ccc9788a2e7f86271b6c52566ccc83a83e72a69071aa3d93be8036251a",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1021_pv_output_hypo/MW_s1021_off.npz",
+      "60e82e15d61ffa600a5d34a307b19433970561ec92ac3b125a8df0552fa07074",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1021_pv_output_hypo/MW_s1021_q50.npz",
+      "dccc1328825a9783bbeb557770b3cc4df9b919fdf36f27ed369ab05e04a96385",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1021_pyr_synaptic_gain_loss/MW_s1021_off.npz",
+      "a7a37c8cfb4ed47740ac5064f370dd3fba4f6882d1891ce82256340a7951fde8",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1021|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1021_pyr_synaptic_gain_loss/MW_s1021_q50.npz",
+      "f5e70dfe5a7d8a5b7b321f00dd4937c11a3ef43d50b0c7e0584be916f528b7ea",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_gain_half/MW_s1023_off.npz",
+      "200ef568a49006a36dcfd902763b50bb392fb6577bd36f91b31ca554902461bb",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_gain_half/MW_s1023_q100.npz",
+      "07b6dc4021aa7b4dc6259f0d6a7edb0746b3d82f896a3d6c3474a0b309fd4e47",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_gain_half/MW_s1023_q25.npz",
+      "746024c7ced0f50469f672f2f6974ee98312bcb56157ac0307ba2bec7de508e1",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_gain_half/MW_s1023_q50.npz",
+      "c3faeea2e9a93bfdf3ae735c69763f8e7a0c3783b85809f44f8dff95b005d89d",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_healthy/MW_s1023_off.npz",
+      "eaa813e9e03fdfa534c4723c4bb948e31a09c80653095a2b76ae467fcbc33ceb",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_healthy/MW_s1023_q100.npz",
+      "72610c1cee31d1708853642fa2237fdfc266aeccf0f47e3e151a72e0c6e46408",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_healthy/MW_s1023_q25.npz",
+      "7581969d996c8af477d3c7050551ed60876daa9bcdb86b4dc571498fca7a374c",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s1023_healthy/MW_s1023_q50.npz",
+      "4fd947a9b275c37b7b83488881239ed8e8e601fa3bd76b2b9790249fdddf175f",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1023_pv_output_hypo/MW_s1023_off.npz",
+      "6590035ceef33ceb72bc631563a68fdc60e45bf2b6ca87128ac689242351646b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1023_pv_output_hypo/MW_s1023_q50.npz",
+      "aefbebc6593e19030089f6fdda7ef955666ea38606642f7cf8d83e5e72e62a6e",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1023_pyr_synaptic_gain_loss/MW_s1023_off.npz",
+      "2656f60c13aa66c7e4130fb2a15b9d17457c7e7a7d39ce9c2554a6e19adefa18",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s1023|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s1023_pyr_synaptic_gain_loss/MW_s1023_q50.npz",
+      "e48aae57cce2a3928e2e09efcee8dc0563ed2780db7101c63b80c795896b4e05",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_gain_half/MW_s456_off.npz",
+      "13bb902d6d46fc2eaaf0dc5f3ee2388a0f8ff078228cc654d2d19dd33495a9d0",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_gain_half/MW_s456_q100.npz",
+      "2eabc473b434840a9bafdf08976d9b58b6ef911d021c8b93ed37df54b0c14719",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_gain_half/MW_s456_q25.npz",
+      "35dcf8985d51c9c97e3717d5407f84bdebd9f1e5a044c8835bc9fe45a4f64d87",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_gain_half/MW_s456_q50.npz",
+      "c56f8ec5d7cb37208891ba32695085804d71a25ac6c962fcdbdca4980b93f33f",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_healthy/MW_s456_off.npz",
+      "559f62c09f4facd5527af5bae668d8a90efc998936cc38e6734df0dc3ab71284",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_healthy/MW_s456_q100.npz",
+      "680dc6f012c7559dfd62104a4fe9a2123e581e9a718eb56919358f88922460db",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_healthy/MW_s456_q25.npz",
+      "b0f85b1cb16be5ac08f77c2864fdaec5b03af6672cfdbeeb24c40aa2d5cd1801",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s456_healthy/MW_s456_q50.npz",
+      "252f4939c0d4f6839cdfe2bbd46815c96d6158e34eb1bc8016af2f06aeb845e1",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s456_pv_output_hypo/MW_s456_off.npz",
+      "4790b03104806c3c9d7b47a3977025a3d5af987522221f48a5b767c6939768d7",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s456_pv_output_hypo/MW_s456_q50.npz",
+      "8763cb1ae42ef794bf88b074e257b0ad28d6a4cd287ea0d9ff197fa87362e1ad",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s456_pyr_synaptic_gain_loss/MW_s456_off.npz",
+      "1a70c3ac7c8cb4f1f3f837a0361ff587a677ee7092dacd9fd5cb393c7b2c8c30",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s456|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s456_pyr_synaptic_gain_loss/MW_s456_q50.npz",
+      "14ed887c10bee70b592c617fcdb07cf30b9ffbac1c901c97c5339ae8f4d85134",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|gain_half|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_gain_half/MW_s7_off.npz",
+      "c979945ed4d8c2e89d26dc0baf5e3107095cfd088fd311f46535ec056e31afa1",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|gain_half|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_gain_half/MW_s7_q100.npz",
+      "3704eaaac89b5e25f2f0444f4052eccf3700ebaec2b24667c969827399bf4626",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|gain_half|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_gain_half/MW_s7_q25.npz",
+      "41ff45de61b87e0e609c58f6264680616c4f7021fad909610aa432104dd761c9",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|gain_half|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_gain_half/MW_s7_q50.npz",
+      "a0cf2d6590a3294c1247b226578a10ce34fce6f956314aab3fc9d443b395907b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|intact|off": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_healthy/MW_s7_off.npz",
+      "370dd19e41cb3f14c80a5a7b5623450dcf0c0fa9d4228a4654804619bb571883",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|intact|q100": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_healthy/MW_s7_q100.npz",
+      "113c59224e870c80500f6a2e5949ff4c8ebe30c04269ad306102b56dc6958094",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|intact|q25": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_healthy/MW_s7_q25.npz",
+      "64d9f4ff7d01f982c4392373eaf09bf6120ca2f118605ff9cc921343579fc5a9",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|intact|q50": [
+      "/var/tmp/alexdoran_paper1_finish_20261126/abs130_roster_s7_healthy/MW_s7_q50.npz",
+      "28ecc8cf177da112145b72caf0116c04578a9196f87f619d223bd3b0de048dd5",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|pv_output_hypo|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s7_pv_output_hypo/MW_s7_off.npz",
+      "ba126c4cd4a4cc04143ca8a39d0a06fd4a150352a9682d36307e36ab2275a5d2",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|pv_output_hypo|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s7_pv_output_hypo/MW_s7_q50.npz",
+      "cfd505e7c9f219d7eb87bb799ebc3e9d413869b715aa3d7e2fc1fb5eb0dcf855",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|pyr_synaptic_gain_loss|off": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s7_pyr_synaptic_gain_loss/MW_s7_off.npz",
+      "5fba1bd392162cb87078131c19d7d4c002ecf87fd8c15d261ef759b8bfb3158b",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ],
+    "s7|pyr_synaptic_gain_loss|q50": [
+      "/var/tmp/alexdoran_stimwatch_20261126/abs130x_roster_s7_pyr_synaptic_gain_loss/MW_s7_q50.npz",
+      "80b62dfc3c077393fba599573fe0708c9422c7243c3564290d0f72486c79480f",
+      "efd759de14f41179609899c1f89bb7ff13c775ad102289490543c7f033be7880"
+    ]
+  },
+  "script_sha256": "6f510d0d06256af0e89b2be92d88b95d802e9016d399d692ec3c214453403dc2"
+}

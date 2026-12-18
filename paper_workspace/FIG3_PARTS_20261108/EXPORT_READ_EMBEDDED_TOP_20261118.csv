@@ -1,0 +1,27 @@
+pool,noise,rank,measure,definition_200ms_window,fraction_of_folds_chosen_at_longest_recording
+embedded_40,clean,1,P_lr_alpha/theta,log ratio of PFC power in band alpha/theta (200 ms window),1.0
+embedded_40,clean,2,P_lr_slow/hgamma,log ratio of PFC power in band slow/hgamma (200 ms window),0.88
+embedded_40,clean,3,P_lr_gamma/alpha,log ratio of PFC power in band gamma/alpha (200 ms window),0.76
+embedded_40,clean,4,P_share_theta,fraction of PFC power in the theta band (200 ms window),0.44
+embedded_40,clean,5,P_share_slow,fraction of PFC power in the slow band (200 ms window),0.44
+embedded_40,clean,6,P_share_beta,fraction of PFC power in the beta band (200 ms window),0.28
+embedded_40,clean,7,P_lr_gamma/theta,log ratio of PFC power in band gamma/theta (200 ms window),0.08
+embedded_40,clean,8,M_share_alpha,fraction of MD power in the alpha band (200 ms window),0.04
+embedded_40,clean,9,P_lr_hgamma/theta,log ratio of PFC power in band hgamma/theta (200 ms window),0.04
+embedded_40,clean,10,M_lr_hgamma/gamma,log ratio of MD power in band hgamma/gamma (200 ms window),0.04
+embedded_20_min5Hz,clean,1,M_share_beta,fraction of MD power in the beta band (200 ms window),1.0
+embedded_20_min5Hz,clean,2,M_lr_beta/alpha,log ratio of MD power in band beta/alpha (200 ms window),1.0
+embedded_20_min5Hz,clean,3,P_lr_beta/alpha,log ratio of PFC power in band beta/alpha (200 ms window),0.92
+embedded_20_min5Hz,clean,4,P_share_beta,fraction of PFC power in the beta band (200 ms window),0.92
+embedded_20_min5Hz,clean,5,P_share_gamma,fraction of PFC power in the gamma band (200 ms window),0.08
+embedded_20_min5Hz,clean,6,P_lr_gamma/beta,log ratio of PFC power in band gamma/beta (200 ms window),0.08
+no_kurtosis_minus_entropy,clean,1,P_lr_slow/alpha,log ratio of PFC power in band slow/alpha (200 ms window),0.92
+no_kurtosis_minus_entropy,clean,2,P_share_theta,fraction of PFC power in the theta band (200 ms window),0.88
+no_kurtosis_minus_entropy,clean,3,P_lr_slow/hgamma,log ratio of PFC power in band slow/hgamma (200 ms window),0.84
+no_kurtosis_minus_entropy,clean,4,P_lr_gamma/alpha,log ratio of PFC power in band gamma/alpha (200 ms window),0.6
+no_kurtosis_minus_entropy,clean,5,PxM_plv_theta,PxM_plv_theta (PFC relative to MD) (200 ms window),0.28
+no_kurtosis_minus_entropy,clean,6,P_share_beta,fraction of PFC power in the beta band (200 ms window),0.2
+no_kurtosis_minus_entropy,clean,7,P_lr_alpha/theta,log ratio of PFC power in band alpha/theta (200 ms window),0.08
+no_kurtosis_minus_entropy,clean,8,P_lr_gamma/theta,log ratio of PFC power in band gamma/theta (200 ms window),0.08
+no_kurtosis_minus_entropy,clean,9,PxM_lr_share_theta,log ratio of PFC to MD power share in the theta band (200 ms window),0.04
+no_kurtosis_minus_entropy,clean,10,P_share_slow,fraction of PFC power in the slow band (200 ms window),0.04

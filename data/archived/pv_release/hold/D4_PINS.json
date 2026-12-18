@@ -1,0 +1,188 @@
+{
+  "roster": {
+    "s1001": {
+      "dose": 1.0,
+      "match_mean": "0.189",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt",
+      "checkpoint_sha256": "49f7f121edeec20a54c68647cf321a794f1d42bacaf9ba1029b7b4b61d0c2b04",
+      "pv_severity": 0.5948,
+      "archive_arm": "R1"
+    },
+    "s1003": {
+      "dose": 2.0,
+      "match_mean": "0.1877",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231640_G3_s1003/checkpoint_E13.pt",
+      "checkpoint_sha256": "b20dab19a6d9c8a7aacc2b5172ca09acc740399497a20bd7f3bd12346417bd05",
+      "pv_severity": 0.7141,
+      "archive_arm": "R2"
+    },
+    "s1004": {
+      "dose": 1.0,
+      "match_mean": "0.187",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231642_G3_s1004/checkpoint_E15.pt",
+      "checkpoint_sha256": "9032bdc1460a94522d9070d25f2eba0c572aac7af3b805481549cedac277e158",
+      "pv_severity": 0.208,
+      "archive_arm": "R1"
+    },
+    "s1009": {
+      "dose": 1.0,
+      "match_mean": "0.1893",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121419_G3_s1009/checkpoint_E13.pt",
+      "checkpoint_sha256": "9ee50961af05ce768a488c6135d6638ac59d3d1bae863e5112d2e5939b6c6830",
+      "pv_severity": 0.33,
+      "archive_arm": "R1"
+    },
+    "s1011": {
+      "dose": 0.25,
+      "match_mean": "0.1871",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121549_G3_s1011/checkpoint_E13.pt",
+      "checkpoint_sha256": "273c8e77033b82b628ac717d0246792d416018d3096bcbde3c3d3cc36e3355ba",
+      "pv_severity": 0.5269,
+      "archive_arm": "R0p25"
+    },
+    "s1012": {
+      "dose": 2.0,
+      "match_mean": "0.1882",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121634_G3_s1012/checkpoint_E13.pt",
+      "checkpoint_sha256": "47e07fcb2bfd7c23464332a3aeb11be37631163130a804be287a1a531d8f4d64",
+      "pv_severity": 0.1585,
+      "archive_arm": "R2"
+    },
+    "s1013": {
+      "dose": 2.0,
+      "match_mean": "0.1846",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_193833_G3_s1013/checkpoint_E13.pt",
+      "checkpoint_sha256": "51bc5e9cde23a7d119be398a88340c490482200c01723866f789b90582007b26",
+      "pv_severity": 0.8,
+      "archive_arm": "R2"
+    },
+    "s1014": {
+      "dose": 1.0,
+      "match_mean": "0.1893",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_231755_G3_s1014/checkpoint_E13.pt",
+      "checkpoint_sha256": "d2db4e0137bbfca6645e7432aec637ad019a581a550557d1105d66565149b857",
+      "pv_severity": 0.0957,
+      "archive_arm": "R1"
+    },
+    "s1015": {
+      "dose": 1.0,
+      "match_mean": "0.1896",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_030207_G3_s1015/checkpoint_E13.pt",
+      "checkpoint_sha256": "a1292b48127c2eca16db6f55cc84e9ad031333bab4b057c5f5ef70ff2f688659",
+      "pv_severity": 0.1616,
+      "archive_arm": "R1"
+    },
+    "s1016": {
+      "dose": 1.0,
+      "match_mean": "0.1888",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_064554_G3_s1016/checkpoint_E13.pt",
+      "checkpoint_sha256": "b946a6559e0b816cce58b78c5ede91bb60fae4b5cceafcdb49a655da7103e8ae",
+      "pv_severity": 0.4001,
+      "archive_arm": "R1"
+    },
+    "s1017": {
+      "dose": 1.0,
+      "match_mean": "0.1891",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_102832_G3_s1017/checkpoint_E13.pt",
+      "checkpoint_sha256": "4d96210d0780b8069c5278134a9e84483cee5ad73412d7597dd255fa45204ed9",
+      "pv_severity": 0.1802,
+      "archive_arm": "R1"
+    },
+    "s1018": {
+      "dose": 0.0,
+      "match_mean": "0.1856",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_141201_G3_s1018/checkpoint_E13.pt",
+      "checkpoint_sha256": "06ca1fc54c5e0d1915a6d9095b7af375a5ba09dbb47d34d474aa1eb02ad02376",
+      "pv_severity": 0.8,
+      "archive_arm": "W"
+    },
+    "s1019": {
+      "dose": 0.25,
+      "match_mean": "0.1905",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_175455_G3_s1019/checkpoint_E14.pt",
+      "checkpoint_sha256": "602e286ea15dc3444b2483d5146c52cfa7abb6ae124b3c364208b5df7c45e2c5",
+      "pv_severity": 0.5827,
+      "archive_arm": "R0p25"
+    },
+    "s1020": {
+      "dose": 1.0,
+      "match_mean": "0.1888",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_213947_G3_s1020/checkpoint_E13.pt",
+      "checkpoint_sha256": "645566e698f5270d0a8e55e45cc3dd62262790119363cd96cfaa727ad3d1d30a",
+      "pv_severity": 0.2134,
+      "archive_arm": "R1"
+    },
+    "s1021": {
+      "dose": 1.0,
+      "match_mean": "0.1891",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_012454_G3_s1021/checkpoint_E13.pt",
+      "checkpoint_sha256": "12b48e5087194196f404bc85ddb4eba83992ef1735fea39d6fa49401b2b6f777",
+      "pv_severity": 0.2328,
+      "archive_arm": "R1"
+    },
+    "s1023": {
+      "dose": 2.0,
+      "match_mean": "0.183",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_085345_G3_s1023/checkpoint_E13.pt",
+      "checkpoint_sha256": "b5df1eb4d0fa45ea379d97a8070984cb145e0e6cda0ccbefec922783198845d2",
+      "pv_severity": 0.8,
+      "archive_arm": "R2"
+    },
+    "s456": {
+      "dose": 1.0,
+      "match_mean": "0.1896",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_031525_G3_s456/checkpoint_E13.pt",
+      "checkpoint_sha256": "5b0b0bea80160517ab59aff6d8f44a9f0cc627fb3d6f09766941cd29b7441dc2",
+      "pv_severity": 0.1825,
+      "archive_arm": "R1"
+    },
+    "s7": {
+      "dose": 2.0,
+      "match_mean": "0.1812",
+      "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_111102_G3_s7/checkpoint_E13.pt",
+      "checkpoint_sha256": "ce648bae130bb9ff1fc30c0f23a95e9cd0050586f035a86f6b5a08b7cfba1598",
+      "pv_severity": 0.8,
+      "archive_arm": "R2"
+    }
+  },
+  "code_or_input_sha256": {
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/finite_release_hold.py": "4a856bb96154eecbf07863380d8733b83f056975a2d92e806e42b4502ca78c57",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/cpu_gate.py": "5cb65553e96878e57ac880b23970a60d48fb22da1f9042445f34acc8dc5b4e9f",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/mdrel_hold_launch.sh": "3d95f0b2c556e4cb48499f563b99620292df36a1056169e83f99e7a58845b2e0",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/src/SHA256SUMS.txt": "3840910dea55e25deda85dbc06dc7df3d288ef9ee2b7b772fbe2e439f3d62e6e",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/src/model_override/norse_lif_rnn.py": "6cae9b86f1cad5881c5066e6c5990bd1d01a7878ecbc068b61556b8c0d00e659",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/src/dbs_eval_mechwire.py": "f1ddb3dbd89248e588bae376cc36dbe6d99c393d911195d66a023bb599446e90",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/src/mechwire_core.py": "2b0da9d11dc58de76b7f2f65533a39403876e5ee3589388eeb780ae2ad739df9",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/score_seq2.py": "b1ce51308bc9926da9774eba84f98f592d9a5a7ed1566913250b30677113489d",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/roster18.json": "56f3f3890d02fd8a2db62ec92e01fb5ca61f87a56f6adb4ef3f6ad48928ccf32",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/roster_doses.txt": "de9f34da404ed1c28434fe44286bd412f7a7bfac7f1c2fdcbdf12eba0b512f86",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/canon_verdict.py": "6061cda527d5d86ce4623dc72180d70d7daf0be0bc850ab585abb0074f99a428",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/REL_ROSTER_20261125.json": "d113d114c916bae917ca3573109d7ac2ce8c5c02970f65db5ad379a0c689f5f4",
+    "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/inputs/mdrel_launch.sh": "d748b06d27ea983147f499351f638b5909ecbe61343f6bb3929c1fd0bb51a433",
+    "/home/alexdoran/b12_b15_20261123/mdgain_source_20261125/mechwire_core.py": "1f0c14c431e7d0369a024e79cf3a34a983a7bfdbd1017ac65510dfef45d8a550",
+    "/home/alexdoran/b12_b15_20261123/mdgain_source_20261125/model_override/norse_lif_rnn.py": "186aa4859bd9f8f630d183466dbc83fc4e51d2b6b8e3c099395133e6fb529a8d",
+    "/home/alexdoran/b12_b15_20261123/mdgain_source_20261125/dbs_eval_mechwire.py": "f1ddb3dbd89248e588bae376cc36dbe6d99c393d911195d66a023bb599446e90",
+    "/home/alexdoran/b12_b15_20261123/mdrel_source_20261125/mechwire_core.py": "8312880c042997cb65f7f9a647f9e21b39d03fb5a8ad14addf64e43ed3a095ca",
+    "/home/alexdoran/b12_b15_20261123/mdrel_source_20261125/model_override/norse_lif_rnn.py": "186aa4859bd9f8f630d183466dbc83fc4e51d2b6b8e3c099395133e6fb529a8d",
+    "/home/alexdoran/b12_b15_20261123/mdrel_source_20261125/dbs_eval_mechwire.py": "f1ddb3dbd89248e588bae376cc36dbe6d99c393d911195d66a023bb599446e90"
+  },
+  "sequence": [
+    97526000,
+    97526001,
+    97526002,
+    97526003
+  ],
+  "paired_trial_mask_zero_based_half_open": [
+    128,
+    256
+  ],
+  "primary": "paired network median (U-B) sensitivity dprime",
+  "secondary": "U-F, B-F, (U-B)-0.5*(U-F); balanced accuracy and both instructions; paired median network bootstrap 10000 rng0",
+  "actuator": "130 Hz across trials, P=0.5 U=0.35 recovery 100 ms decay 10 ms; conductance cap 1.5, original network-matched dose entire sequence",
+  "zero_network": "s1018: explicitly render U and B with zero finite-release dose",
+  "pilots": [
+    "s1001",
+    "s1004"
+  ],
+  "trial_batches": "4 x 64; all 820 substeps and all 1024 cortical cells; MD 256 cells"
+}

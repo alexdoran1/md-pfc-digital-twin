@@ -1,0 +1,256 @@
+[
+ {
+  "net": "s1001",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1001/MW_s1001_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1001/MW_s1001_intact_off.npz"
+ },
+ {
+  "net": "s1002",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1002/MW_s1002_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1002/MW_s1002_intact_off.npz"
+ },
+ {
+  "net": "s1003",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1003/MW_s1003_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1003/MW_s1003_intact_off.npz"
+ },
+ {
+  "net": "s1010",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1010/MW_s1010_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1010/MW_s1010_intact_off.npz"
+ },
+ {
+  "net": "s1011",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1011/MW_s1011_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1011/MW_s1011_intact_off.npz"
+ },
+ {
+  "net": "s1012",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1012/MW_s1012_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1012/MW_s1012_intact_off.npz"
+ },
+ {
+  "net": "s1013",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1013/MW_s1013_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1013/MW_s1013_intact_off.npz"
+ },
+ {
+  "net": "s1014",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1014/MW_s1014_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1014/MW_s1014_intact_off.npz"
+ },
+ {
+  "net": "s1015",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1015/MW_s1015_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1015/MW_s1015_intact_off.npz"
+ },
+ {
+  "net": "s1016",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1016/MW_s1016_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1016/MW_s1016_intact_off.npz"
+ },
+ {
+  "net": "s1017",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1017/MW_s1017_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1017/MW_s1017_intact_off.npz"
+ },
+ {
+  "net": "s1018",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1018/MW_s1018_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1018/MW_s1018_intact_off.npz"
+ },
+ {
+  "net": "s1019",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1019/MW_s1019_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1019/MW_s1019_intact_off.npz"
+ },
+ {
+  "net": "s1020",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1020/MW_s1020_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1020/MW_s1020_intact_off.npz"
+ },
+ {
+  "net": "s1021",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1021/MW_s1021_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1021/MW_s1021_intact_off.npz"
+ },
+ {
+  "net": "s1022",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1022/MW_s1022_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1022/MW_s1022_intact_off.npz"
+ },
+ {
+  "net": "s1023",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1023/MW_s1023_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1023/MW_s1023_intact_off.npz"
+ },
+ {
+  "net": "s21",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s21/MW_s21_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s21/MW_s21_intact_off.npz"
+ },
+ {
+  "net": "s404",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s404/MW_s404_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s404/MW_s404_intact_off.npz"
+ },
+ {
+  "net": "s456",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s456/MW_s456_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s456/MW_s456_intact_off.npz"
+ },
+ {
+  "net": "s7",
+  "fault": "recurrent",
+  "F": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s7/MW_s7_off.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s7/MW_s7_intact_off.npz"
+ },
+ {
+  "net": "s1001",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_pk_s1001/MW_s1001_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_pk_s1001/MW_s1001_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_pk_s1001/MW_s1001_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1001/MW_s1001_intact_off.npz"
+ },
+ {
+  "net": "s1010",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_pk_s1010/MW_s1010_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_pk_s1010/MW_s1010_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_pk_s1010/MW_s1010_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1010/MW_s1010_intact_off.npz"
+ },
+ {
+  "net": "s1011",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1011/MW_s1011_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1011/MW_s1011_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1011/MW_s1011_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1011/MW_s1011_intact_off.npz"
+ },
+ {
+  "net": "s1012",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1012/MW_s1012_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1012/MW_s1012_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1012/MW_s1012_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1012/MW_s1012_intact_off.npz"
+ },
+ {
+  "net": "s1013",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1013/MW_s1013_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1013/MW_s1013_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1013/MW_s1013_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1013/MW_s1013_intact_off.npz"
+ },
+ {
+  "net": "s1014",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1014/MW_s1014_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1014/MW_s1014_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1014/MW_s1014_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1014/MW_s1014_intact_off.npz"
+ },
+ {
+  "net": "s1015",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1015/MW_s1015_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1015/MW_s1015_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1015/MW_s1015_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1015/MW_s1015_intact_off.npz"
+ },
+ {
+  "net": "s1016",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1016/MW_s1016_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1016/MW_s1016_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1016/MW_s1016_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1016/MW_s1016_intact_off.npz"
+ },
+ {
+  "net": "s1017",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1017/MW_s1017_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1017/MW_s1017_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1017/MW_s1017_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1017/MW_s1017_intact_off.npz"
+ },
+ {
+  "net": "s1018",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1018/MW_s1018_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1018/MW_s1018_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1018/MW_s1018_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1018/MW_s1018_intact_off.npz"
+ },
+ {
+  "net": "s1019",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1019/MW_s1019_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1019/MW_s1019_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1019/MW_s1019_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1019/MW_s1019_intact_off.npz"
+ },
+ {
+  "net": "s1020",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1020/MW_s1020_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1020/MW_s1020_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1020/MW_s1020_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1020/MW_s1020_intact_off.npz"
+ },
+ {
+  "net": "s1021",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1021/MW_s1021_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1021/MW_s1021_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1021/MW_s1021_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1021/MW_s1021_intact_off.npz"
+ },
+ {
+  "net": "s1022",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1022/MW_s1022_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1022/MW_s1022_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1022/MW_s1022_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1022/MW_s1022_intact_off.npz"
+ },
+ {
+  "net": "s1023",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1023/MW_s1023_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1023/MW_s1023_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s1023/MW_s1023_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s1023/MW_s1023_intact_off.npz"
+ },
+ {
+  "net": "s404",
+  "fault": "recurrent_selective",
+  "F": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s404/MW_s404_off.npz",
+  "U": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s404/MW_s404_md1const.npz",
+  "B": "/var/tmp/alexdoran_pvhold_20261125/out_ph_s404/MW_s404_hold.npz",
+  "H": "/var/tmp/alexdoran_sepctl_ee_20261125/out_se_s404/MW_s404_intact_off.npz"
+ }
+]

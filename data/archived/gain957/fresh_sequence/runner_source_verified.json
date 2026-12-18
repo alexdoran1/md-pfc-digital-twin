@@ -1,0 +1,15 @@
+{
+ "time": 1795736699.5342405,
+ "snapshot": {
+  "recorded_pins_checked": 162,
+  "partial": [],
+  "mismatch": {},
+  "source_zip": "frozen_gain_entrypoints.zip"
+ },
+ "pins": {
+  "evaluate_clock.py": "ecde85fd19253f03ec48259f3233794bfc536f6ca150f0127fe82a3070cf0bd9",
+  "evaluate_hold.py": "1aaa007e2cf5eedac06e4bf429785dc18d3c5708e4c10565ce25bff9762f05f3",
+  "score_remaining.py": "825633056af41cd1d575b8e9d5adef55f07f52c27a0d9e042a4d9bf3e8fa40b6",
+  "validate_clock.py": "6d5f70f4789136eb1f3581659ce65994c8af2ec695965bc287dbdf6f5403bfa5"
+ }
+}

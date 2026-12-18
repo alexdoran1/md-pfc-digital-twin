@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-26",
+  "network": "s1001",
+  "checkpoint": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt",
+  "checkpoint_sha": "49f7f121edeec20a54c68647cf321a794f1d42bacaf9ba1029b7b4b61d0c2b04",
+  "ee": 0.4481,
+  "source": "/home/alexdoran/b12_b15_20261123/b13formc_source",
+  "native_reference": "/tmp/f3rep_20261122/O/tables/fp_sw_w_const_p130_a100.npz",
+  "pulse_amplitude": 0.0459134615957737,
+  "dt_ms": 2,
+  "packet_period_steps": 615,
+  "fifth_step": 470,
+  "n_steps": 820,
+  "clock": "global index 820*trial + substep; precomputed via three repeating phases",
+  "seed": 95700000,
+  "calibration": "none",
+  "readout": "Behavioural balanced accuracy and rule choice on trials 129-256 at cue .65; run all phases on identical task draws; assign row j to phase j%3, label and clock-independent. Whole-trial net PV->E inhibitory magnitude and gain compared with sham. Pulse test on FIRST complete packet starting from identical prehistory (phase 0, test pulse 470), across 256 paired trials; five minus four vs isolated minus sham at same absolute time. Report peak of trial-averaged evoked PV->E inhibitory magnitude 0-70 ms, full waveform; inspect MD1/MD2 spikes, PV firing and MD1->PV drive for recruitment. Interpret ratio only with resolved isolated and fifth responses. Actual neural states reset between trials. Positive candidate for cohort if loss performance +3 balanced points, reduced net PV inhibition and maintained gain at same setting; inspect intact before promotion. No fitting; one network cannot rank populations or declare all frequencies ineffective.",
+  "roster_source": "/var/tmp/alexdoran_formc_20261125/roster_fc.txt"
+}

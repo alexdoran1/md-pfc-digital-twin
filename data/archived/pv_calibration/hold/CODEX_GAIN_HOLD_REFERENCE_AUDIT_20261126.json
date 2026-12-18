@@ -1,0 +1,634 @@
+{
+  "s1001": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.378 mean after cap 0.378 peak 0.5285 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "7e142a8a8d09219cbeed045739d46391a7ef233ce2fa15b40d7276d0dceb53f3",
+      "b116040728406da579d1dd2de46f0cf22bcad1d87424a04bd600856f989182c8"
+    ],
+    "evaluator_finished_seconds": 136.4142243862152,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.8094039466731715e-07,
+    "selected": "G0p378",
+    "source": {
+      "G0p378": [
+        "ee1c7448ded1da8c7a3d9f5474322a34bd64cc309f32c08611e73a4901539083",
+        "87fdc808870b92d7c7d2f9418f82fc88a7c93047391852b88cd40b3cea7dd4ea"
+      ],
+      "H0p378": [
+        "5ea036dd375a65510c942961229d2a365cfb85321c7eb0401c7ff48e227715eb"
+      ],
+      "W": [
+        "5966c7bbf2d8a1f585857504c9f65e9f8ebb82c6046276c3221307f662086363",
+        "07ef7b7df927e9edd9ca22c1f344c0732d7689a77d98085681fc5a37747ba103"
+      ],
+      "Z": [
+        "87c744393a6d4b39fcc8ecae989e32df785405a3756e3b6f68ba114e5f15a034",
+        "10ce749a38da2a4e91efe842c6b6d486ef4fe76055d37db4321fa353bff78b63"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1003": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.5631 mean after cap 0.5631 peak 0.7873 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "3a8f051842cfcd50c6e3a27c901361e51b37690f2788b664424a7b5837fee534",
+      "4cf0317a03b01622f0483a7b7af1157d01795317089ff463c826e275c45f6be3"
+    ],
+    "evaluator_finished_seconds": 135.67024302482605,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.4943173498593865e-07,
+    "selected": "G0p5631",
+    "source": {
+      "G0p5631": [
+        "64640e2c92843250a8085710cb2a4c83d97715c635838d2c393ee57865e903e5",
+        "d8eda71fc4581a38cef040700c16196a174263a1c1f06e5136a15557659cb352"
+      ],
+      "H0p5631": [
+        "974943755574072f35c778276e48bc5be98367c1f701b96195594553e7b370bd"
+      ],
+      "W": [
+        "9c1c80a13a819756ce2a3fd5547554d835a736615f18b16bf83df4a39efbc34d",
+        "b3253dcaef99e5c802c5061723a5cc60b4fd18628e934901c184df7a231d78ca"
+      ],
+      "Z": [
+        "f5d06a5d37e5fbaa9e954e58634ce87ba05bf4b46dc206bb24f77c9da736bbf6",
+        "f0d7945ae9581f461197e43894ab559461ca450400456aad46b2da2e72644a34"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1004": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.187 mean after cap 0.187 peak 0.2615 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "18acbf6cdca13133f5a7469fa04c1b96c7de4948ddf149a4befc535a0aa58405",
+      "64850f1d03d3d251a45f19adb0946a806d815befda3d8ec5a181f6f9f1cc7b88"
+    ],
+    "evaluator_finished_seconds": 133.41289854049683,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.7922485451293824e-07,
+    "selected": "G0p187",
+    "source": {
+      "G0p187": [
+        "ec1a6edc373eb570eb674366b7986bef732ed996c9e5ec1f669b99cd03ddf9df",
+        "61814dd8d1a54d0037d758eea45090cae53c5a77bfb4800821e55607b13c92dc"
+      ],
+      "H0p187": [
+        "93365cc990831057a0223f857dce34398b0044017719ce139eec21a43502505c"
+      ],
+      "W": [
+        "1ae39faaba6a0abe39263556499565d2c4d7fcfd44b44c132ccf85e46fca5b03",
+        "7ad99aaa94fbc6c511eb055dabf5bb2a14c30d70b6322ea07ae7d30c25459a54"
+      ],
+      "Z": [
+        "4906935ec191fa9b6122fd3520a0e187f3aee359cb469d9e9b2f5c1b61e2f0a2",
+        "7e23cdbc223289583f263f052d0824dded721f7fb3d55f5ae2e5841b6bfd8631"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1009": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.0946 mean after cap 0.0946 peak 0.1323 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "bdd1823f59929aa5f4fd54975c971b681ca68f4d68173259828c22ce8de3cd27",
+      "c27b15e2ffe1ca928397ddf8371574b7768756b7011ee46b5ad587d7fd1e858a"
+    ],
+    "evaluator_finished_seconds": 133.08155369758606,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.7833324161831143e-07,
+    "selected": "G0p0946",
+    "source": {
+      "G0p0946": [
+        "9ad1c20a57aba6ed796668079e7c01b2b55ad7b8315acd64bd37fc55a0a534b0",
+        "3cc0030c5c3eb04433b1066e2f93e910c6cd41c3b12c1ba79b13bdc9e4a0f13d"
+      ],
+      "H0p0946": [
+        "bc588319fdfb35e3d345f17eb07e83e19e12a4697d2a535c24751cb100c73bae"
+      ],
+      "W": [
+        "7f7992155dbee69483d7fb9c1f66d7145ca8cba80c6ce8f9b4315004c88b3ac2",
+        "2b673773373a842563784943f128193af6f02be644a9cb8bea2c232ee00f02df"
+      ],
+      "Z": [
+        "d4dd60f818a8d9ce2402f9a3fa0e0c5723395ea441e91bd023b04d04bb00fb8a",
+        "0a327e09e739f7b5d342a131b860ccb50150edae324845abfa5bfd997e6fb7c8"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1011": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.0935 mean after cap 0.0935 peak 0.1307 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "e013405e96ccbb8f7f39a4abe7cde5f739db894f375907fd8eda4f579e74118c",
+      "6bb72551ee83acbdd5335b4962ef433150f987f74e85c56cf2c3c5ff377da857"
+    ],
+    "evaluator_finished_seconds": 135.10505294799805,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.9408233942197484e-07,
+    "selected": "G0p0935",
+    "source": {
+      "G0p0935": [
+        "e0b8b8799c94e157dbfeafc181d5c61b45b74f98faeeafca4384ff66269f0e07",
+        "c7d62866148cce64fe510a08ce1d1116985eeffa495ea38825ec4b1b2635975c"
+      ],
+      "H0p0935": [
+        "b74d44ecefa8ffe8cea0dd8ad82dd5c2636fe203cd2cbed478d365dcfb6c95d2"
+      ],
+      "W": [
+        "f58ad470e39511cc1c1be08d3898cf3e47606427872446141ac883846a072c1d",
+        "3ade53d358adabcbb895cd8fc5186799eb9f3619170768f9cd366f5ab964ec23"
+      ],
+      "Z": [
+        "8baf52fa82c6d012d1d0a431e74137b9b78ddb2687b3f2d7bea5ff956df8a8ca",
+        "ef68963577b48208d0bd0d699bf7e60d941fabf17999a135e9cfd287407af737"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1012": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1882 mean after cap 0.1882 peak 0.2631 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "615fc80d7a209dca1fc226b38ab1b8cc2af64f2bcb3b6471d2db2217d82e9cd1",
+      "1a4aee48b4c8c17b4cc5d3ab84a75fe988b6161a3076e809a0c9d60a0c70d685"
+    ],
+    "evaluator_finished_seconds": 135.48919129371643,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.8809210122761044e-07,
+    "selected": "G0p1882",
+    "source": {
+      "G0p1882": [
+        "184529cccf624f88644770e6d00a6eb0061d85c537c14a9c4403effd8d5051d1",
+        "6c21eff2e6b6735a41adfc3e2d246888e74123c02f31b0109f2951e57044d6b3"
+      ],
+      "H0p1882": [
+        "4ce333842e8af51f12bafc4366fa25897e83e92896f141c856729558d1865728"
+      ],
+      "W": [
+        "d7285ed50b58ff022d4982f3a93572c454e08b296bc32a3c8ccd422cf31e3797",
+        "eadaed93d3f49ab6d78f9e7f9dc86a4399d8b35d9a98630de81dbe5ce49e53df"
+      ],
+      "Z": [
+        "5bb9a3e313ffc7e9ee41a7ff338dd6408d34e76dcaeb4ef194875f0b58ca31c8",
+        "5d33682d59c56fb77c86afcfacee2ad7d9b6422e3602b96c3dbebaca32f232ba"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1013": {
+    "checks": 61,
+    "conductance": "Identical C40 dose from executable queue and launcher; wrapper failure overwrote run-specific text log",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "a9f4801b913a8498928f0e53f4eef5283e55d7607f7d31d15769036e7a50078e",
+      "58235db42cacd7094c7ac66b86bdf6a437d5c01db4bec3b86e54805211d44e93"
+    ],
+    "evaluator_finished_seconds": 133.39391493797302,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.8098290222035018e-07,
+    "selected": "G0p3692",
+    "source": {
+      "G0p3692": [
+        "4385de23c8089238de0e6ba3698f7a64e648c6e44b51ede8e6e8005403f7afd8",
+        "caf979a95f86da48eb984ab822513fc1d0fca839fe651c17f2d6569f62afb1e6"
+      ],
+      "H0p3692": [
+        "55b27bd8d410cc2884b07e816ab78baf2fde90042943578af1fc4d1def30f2ce"
+      ],
+      "W": [
+        "4a8c25af2c9c2230d44b37e5cef8cdb554cc2b3e422b59ae8dd824cb294c63f3",
+        "6ec5924ffb3ef2aebbc8dd238d3e97c71327555f1decbf14057d4735f4434294"
+      ],
+      "Z": [
+        "e5a7777ee6fb428f954a6d9ee1045e18bb2dcfd777bc62ef3f894b6b6da2e8ae",
+        "095fbb17fe6bd5c8027920369683cad2af0ed76630c520451aea30f9535bb4de"
+      ]
+    },
+    "wrapper_exit": 127
+  },
+  "s1014": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1893 mean after cap 0.1893 peak 0.2647 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "1f385892928f42171dd8b7e30b2422574c9950dc26ac27c7460c59c2b81db998",
+      "789a770f93a645bf5574a993be1f0fcef37b15ed645f5127a913465a2b8efa77"
+    ],
+    "evaluator_finished_seconds": 134.55550456047058,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.472768905719235e-07,
+    "selected": "G0p1893",
+    "source": {
+      "G0p1893": [
+        "ad0b21a81ea66e7d9ec69d7850f4336193807c119e4712f1b6bc9b49649e9947",
+        "847ce10796ac79add0eb63b082df55dc9026d6d91341e8205e79202ef1a8aa25"
+      ],
+      "H0p1893": [
+        "6b5c512b231d20e9cacb4aa23ab675522e2e23d2c648c04b9f12820ad74e9b3c"
+      ],
+      "W": [
+        "bda407dd2a4e7e1bd1943d6f5da0ee54bd45c3eb0c70efb85f41530cf95e258a",
+        "1c67584049b57256243484abe8d34afd0ded6b12429b2c3030cd1a6834edd4a7"
+      ],
+      "Z": [
+        "9bd7e5176e0d909c77d65ba79359ecb2b8a44fda6093e7f43656c6fd0f88f0c1",
+        "52308ba0e75ac7b57535da61906919c65f60ba8550a086f40a5815596ebe0beb"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1015": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1896 mean after cap 0.1896 peak 0.2651 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "9ae09715a725d7234a15c0af0ce700d5a22425db4141bec57ec4fd2fb29df86e",
+      "e9e19149bcd6032afc45ba9bf45e4a9b49e64e89b23b9ec82272f97e126342b1"
+    ],
+    "evaluator_finished_seconds": 133.49484610557556,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.8089097841844648e-07,
+    "selected": "G0p1896",
+    "source": {
+      "G0p1896": [
+        "ab7d1aff4265fc5bbf7bf4306d3a56f9cd204a20ccf71396ad463ac208560666",
+        "ba4640c2e97a949b0f83258a71c3729d801ddda1ed4a8093e9cbf49685650a11"
+      ],
+      "H0p1896": [
+        "42f4bb3afd33e08593c18a64ba9663f3a8b95c7c58b8bd711cfbd760766b2081"
+      ],
+      "W": [
+        "16cebeafd551636e581bcef1cde8e8863a6d68a99a52fea130696e435a799656",
+        "3f6003ae439a7d576c89b39dacccf1bc31357c5f92bde9bbc40ea79d2942050e"
+      ],
+      "Z": [
+        "250c4f89d36f3fb1115a62818d840116eadff04395dd85a4778367e98f92d347",
+        "887e4a0157ac1ac4582b5a3032da46152089b998b8d17845846fad534cc46906"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1016": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1888 mean after cap 0.1888 peak 0.264 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "1ebe0ade6f4c9a6b2d0a8c343e5b3be086d381452b748c1c1daa887fdd832c99",
+      "ab54a1334aea58bb3a9e2d2f0b934421e8d0a42fcac2bad29d7692aab785e962"
+    ],
+    "evaluator_finished_seconds": 133.16194248199463,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.504243534178329e-07,
+    "selected": "G0p1888",
+    "source": {
+      "G0p1888": [
+        "dff2b0c032f4ff47ddc619ef2fcd67803b734eeb31282f9487f3f8fc4476152e",
+        "c193007e628fc1e7ad08504b34074f952d851591d268cad5cee994926c58ab2d"
+      ],
+      "H0p1888": [
+        "b770f848ecd46a9923f7508290ebb7244f75216aab6a7e88ae60ff215b0fff35"
+      ],
+      "W": [
+        "c29e8d4efa20538aca637a0bb82a2e5616cfafa007244c6b21ace030fbe2d28c",
+        "f1aa1fcd5f88499c66794336c46b7dc5cc5d32029b52ef75b57682017dd034fb"
+      ],
+      "Z": [
+        "95551fc5eb3889049b2f6f5b99c225341a59d0ee52d0a8c7547506bf2cd2132d",
+        "99a17d4306870beea9deb525ea066bdcf32c5cc5db8041cbb79d7bd0d56fd54a"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1017": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1891 mean after cap 0.1891 peak 0.2644 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "1e2f0ce74344713d6f4994f7ceb872c389971b7772155e464b47b9971d39bbab",
+      "765a22ac741d4f3e546393e59731e5d7e90d45ae363d22abb04bf3e05aab3138"
+    ],
+    "evaluator_finished_seconds": 136.0859079360962,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.3760025618925198e-07,
+    "selected": "G0p1891",
+    "source": {
+      "G0p1891": [
+        "ee940d029ed132f20c14e6fb143b3b6a8bc275ffe5f3acffc1c8954d2ad1172c",
+        "5b08073037ba603a471e8ef90c4bfcc64fb3371a9faaa2917e7b7f345084d6f7"
+      ],
+      "H0p1891": [
+        "037d9aaad308d628d25490a4268e7132e7039f2c69316fb6a6f100e165c7e365"
+      ],
+      "W": [
+        "3517d29fef11029558268df985bc3ed39d81444d4f0862db07bf192b4232b67b",
+        "e1f2c40a139b7a656e5e69629f8721171e6c7836990cd9e772daed3dd4c22d16"
+      ],
+      "Z": [
+        "c5d482f980cddcd85507a176390108944ed9866cbab27e06049d373f697bb17c",
+        "29ae6874e2d60d55fb3619e88dd1c3553fb162cb5bf8bc501d76292733a75762"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1018": {
+    "checks": 41,
+    "evaluator_final_hash": [
+      "519d58a2e44af5387b3f9265429bcb067b2c3a1d1a9cf2259adf2f81ea26ed88",
+      "54499339c4057a205f36797e8695b817449da26cea8f672d96d86db8f7468869"
+    ],
+    "evaluator_finished_seconds": 105.05890893936157,
+    "selected": "W",
+    "source": {
+      "W": [
+        "411d550c99a289206df7eb2b2fdfa7535ebf1d74c5a29be2a854119b054b833e",
+        "4063db0b8274296fe466ffe478000402292d989e084c8311dd3df68085cbb33a"
+      ],
+      "Z": [
+        "8694d7f6b2fb7f8330c20a7b4d3b265c655254b2ffe0ef0ef5bfd789d8f264e9",
+        "1af9553a048c397ad424a53fc6fd2dff8e3a4f0e86bbdef926fe57b3e22c2ba3"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1019": {
+    "checks": 41,
+    "evaluator_final_hash": [
+      "ae538bd4ba6ca3d7db0ed85d3a0a40ba5decfc3f5a6b47ff1141746a96ecc831",
+      "b16de45018f0f39427c58f2dd320e465946f714658194249eb14cad2e0ead3d6"
+    ],
+    "evaluator_finished_seconds": 102.45355749130249,
+    "selected": "W",
+    "source": {
+      "W": [
+        "44b42222dafe936d419e0f90ef2f81f6755d5585d98d398ebd81592e0ad93400",
+        "cb090658ce11ebc50955af9b24df5b8813c373e9223ec696c8c7265336e105b2"
+      ],
+      "Z": [
+        "c15fac7cf19c4916c5210fc5a309355818889fe097585d4fe22d746015ec5eef",
+        "0d8dd0a0f62113995666348911b8c2805c12788af9200c3a53fd99f5707862b2"
+      ]
+    },
+    "wrapper_exit": 127
+  },
+  "s1020": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1888 mean after cap 0.1888 peak 0.264 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "420a71f26c66ebd3a63ba750b024e37253cc885157d7e9ae3a039ac0b3ad2aa9",
+      "6a70a43fb6894bd6ad008af3444661ae3601ec93be999bb8492e62aa3daf967e"
+    ],
+    "evaluator_finished_seconds": 135.4657166004181,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.8049964067845536e-07,
+    "selected": "G0p1888",
+    "source": {
+      "G0p1888": [
+        "b5bd1b2d896b97e7c3c5b787d5c443623e06a7e9eee03d103258540f44046a10",
+        "423a0630079e8617ce3409b3467c37bd4140d890f77f8b62e08a2e3fd4f7254f"
+      ],
+      "H0p1888": [
+        "a992489bcbb1879100c50d82a42f8d49bed9e82cb6c4d5a84d668d8d876265be"
+      ],
+      "W": [
+        "72bc5cc077d6a7c44326313c852dfb282c4ed4932c2d8a26b98cd73dedec20a0",
+        "14794a0d82fbe96ab027d27fbc3aeb8d96ae6109b83bfd2723d0af9b8ae3757c"
+      ],
+      "Z": [
+        "eddae551db0cd49ea21ddd7d70dfed3d2d1e2c563d023f4afebb14cc14c7872d",
+        "d238505f62e590858353bc7fabb2ddcb57cf8290e51f6c737cccf3618ac41662"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1021": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1891 mean after cap 0.1891 peak 0.2644 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "b7313aea9aac1ccc52d9b57caf0359128ef6adae264af5494ca234b37ec423de",
+      "9b2db004f832130b4a743a76fdb6ef4f7e5ae8cf9ddbed5ba083757cd3e582c3"
+    ],
+    "evaluator_finished_seconds": 133.42384457588196,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.9025626452062738e-07,
+    "selected": "G0p1891",
+    "source": {
+      "G0p1891": [
+        "eeebf9c85722fbeeaedf9d4d8410706837db6df144b7453f424f872d772db9f2",
+        "da36446cfe30276ac549d564270bd43f35b5fe14809911bf8d8103901a72479e"
+      ],
+      "H0p1891": [
+        "735e87e18fccdfbfbbf55dad23858306ac77ab9b86ddbff825d458fd61b4b4fe"
+      ],
+      "W": [
+        "c309e07ed6a5e4743f7fca97d525d1af44935933adf115398d5402d586dadd83",
+        "0fed1cff5f5fbe5623a263e8038df403b6c2b7d9dd5e6bc84dc2c2622beab3f4"
+      ],
+      "Z": [
+        "e7ade9c7ed799f9165f5f49ee6d0f1b6cc81897183b8b7e857c62cf85da0b568",
+        "9ec39403705f89353facf9ed0cdce71d804922eb261373c4b7b14e1198c462c3"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s1023": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.366 mean after cap 0.366 peak 0.5118 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "56167d86b05b38a739c9537e3ac532986a5cd629debb23d6b53b9693eb38f8c0",
+      "8f806994672a7d7d524c0cd80c81fa226849cb253e19cb82e596b5536f20e363"
+    ],
+    "evaluator_finished_seconds": 134.83479714393616,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.55245247435154e-07,
+    "selected": "G0p366",
+    "source": {
+      "G0p366": [
+        "bc7cc9d2ab8cb4aca1775444e28911d20ae3f98933d5d1c42445aff043794aa1",
+        "d7db9c6fc583252ffc68f0147eb53206aa7ce6ac0bf342f74a7609a9f84c2c82"
+      ],
+      "H0p366": [
+        "99aed6cc8a8be93574009e89873ac2ca7aa9bcf99be77716ef99a93c91035d1e"
+      ],
+      "W": [
+        "ba40eb8746834205e9388943ca5b601e99d419b9738552dd70ba87c29a8365cd",
+        "16ae6e494d1faa68f3fe186c4443586ef5d82cfa9edfc5e7781f6a0dbac9ce53"
+      ],
+      "Z": [
+        "3ffbcc936b63f1196e31b0e9c5554d29d6f4c2b78d957f7d2bcc76848ca3898a",
+        "219cd1c4df8db24a36707f02f8c3a9ad0d46fa11a97308180c171bc8dec6b9c3"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s456": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1896 mean after cap 0.1896 peak 0.2651 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "2dfea5f3456e6a344782fe97979f98b372c4c1c91d16fa736307087f964230ba",
+      "c7802bbe850faa7d6d600a12bfa7adc8be1da8bc05c327da78aacad24a719d12"
+    ],
+    "evaluator_finished_seconds": 134.01664781570435,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.4391892744214374e-07,
+    "selected": "G0p1896",
+    "source": {
+      "G0p1896": [
+        "74ed85057b09e18b1d8b4860c9bc81b880c0976bc220f494b0de517d1b588470",
+        "e7561c3e6073a151395dacb20f784514759dbf6e45c937c6d22b9a1a8276285b"
+      ],
+      "H0p1896": [
+        "6d2ea3d28da4aa9a2f2beb25cec014b8b5aba0c32c85005f3d904720ed96d6d5"
+      ],
+      "W": [
+        "adefcfddbe75b1a5a04aec269d0c5e67aef33ca1ddb83a779697fbdad60e287f",
+        "e731a145676e1dbfec6428d0a7529d72e32bd3e94c7152123ff9a7c9d6ded2d4"
+      ],
+      "Z": [
+        "4922633c661854348c2aa1a00792d0edaf3f25bf42db9eb944482271601b6b4d",
+        "ea3e1c763f95ab014345a0f9b7984f3c1a44b195b3cc985a698d36079628a3f5"
+      ]
+    },
+    "wrapper_exit": 0
+  },
+  "s7": {
+    "checks": 61,
+    "conductance": "dose(mean before cap) 0.1812 mean after cap 0.1812 peak 0.2534 n_pulses 214 erev -0.0250 dt_sub_ms 2",
+    "coverage": {
+      "E_cells": 819,
+      "PFC_cells": 1024,
+      "steps": 820,
+      "trials": 256
+    },
+    "evaluator_final_hash": [
+      "d0248b52e5c896d063c6797cfe50796a7a5568bf99272776563b29b4a154c4af",
+      "7cbef999c11eaeb47f07f8bf0cc450e19a2f910e63c9341fd09576639eacd099"
+    ],
+    "evaluator_finished_seconds": 133.01261019706726,
+    "gain_es_lambda": 0.5,
+    "gain_summaries": 209920,
+    "regularized_correlation_max_error": 1.789204394642141e-07,
+    "selected": "G0p1812",
+    "source": {
+      "G0p1812": [
+        "f70656fec47ecf097363eee69c63613847f89606d45aaf011c81aaa90bb0e651",
+        "d0a20a5080db8e146ea95e92375ab553df4af18f69bf9a5a5bf0b47cbbd87dbc"
+      ],
+      "H0p1812": [
+        "47111a41d70a8f86748ead6764907575f73f678d3a7489f0d87681f40426fb2a"
+      ],
+      "W": [
+        "21b87ca0ac457d75c5e474f174d1e50061170bf3b9b6c588eb13f0453eb57268",
+        "21cf9a71434fe35982afb13daadae30222e923a5b6ce00ff2bc23934c10fc17b"
+      ],
+      "Z": [
+        "45423010d4953bc7c0993385e8510926ce4091c1daf30e1a7ecf3403b85352cf",
+        "5d9a1f064ebcdeb062a41a75e35dd6f8e984928c3c0aa8ca1322ae69fb2c616e"
+      ]
+    },
+    "wrapper_exit": 0
+  }
+}

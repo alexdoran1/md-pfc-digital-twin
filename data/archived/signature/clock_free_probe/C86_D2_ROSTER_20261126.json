@@ -1,0 +1,130 @@
+{
+  "s1001": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt",
+    "G": "0.5464",
+    "P": 0.5948,
+    "E": 0.4481,
+    "sha_dl": "49f7f121edeec20a54c68647cf321a794f1d42bacaf9ba1029b7b4b61d0c2b04",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt"
+  },
+  "s1003": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231640_G3_s1003/checkpoint_E13.pt",
+    "G": "0.3672",
+    "P": 0.7141,
+    "E": 0.2581,
+    "sha_dl": "b20dab19a6d9c8a7aacc2b5172ca09acc740399497a20bd7f3bd12346417bd05",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231640_G3_s1003/checkpoint_E13.pt"
+  },
+  "s1011": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121549_G3_s1011/checkpoint_E13.pt",
+    "G": "-",
+    "P": 0.5269,
+    "E": 0.6963,
+    "sha_dl": "273c8e77033b82b628ac717d0246792d416018d3096bcbde3c3d3cc36e3355ba",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121549_G3_s1011/checkpoint_E13.pt"
+  },
+  "s1012": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121634_G3_s1012/checkpoint_E13.pt",
+    "G": "0.5391",
+    "P": 0.1585,
+    "E": 0.3851,
+    "sha_dl": "47e07fcb2bfd7c23464332a3aeb11be37631163130a804be287a1a531d8f4d64",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121634_G3_s1012/checkpoint_E13.pt"
+  },
+  "s1013": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_193833_G3_s1013/checkpoint_E13.pt",
+    "G": "0.8",
+    "P": 0.8,
+    "E": 0.6254,
+    "sha_dl": "51bc5e9cde23a7d119be398a88340c490482200c01723866f789b90582007b26",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_193833_G3_s1013/checkpoint_E13.pt"
+  },
+  "s1014": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_231755_G3_s1014/checkpoint_E13.pt",
+    "G": "0.6654",
+    "P": 0.0957,
+    "E": 0.439,
+    "sha_dl": "d2db4e0137bbfca6645e7432aec637ad019a581a550557d1105d66565149b857",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_231755_G3_s1014/checkpoint_E13.pt"
+  },
+  "s1015": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_030207_G3_s1015/checkpoint_E13.pt",
+    "G": "0.3222",
+    "P": 0.1616,
+    "E": 0.2957,
+    "sha_dl": "a1292b48127c2eca16db6f55cc84e9ad031333bab4b057c5f5ef70ff2f688659",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_030207_G3_s1015/checkpoint_E13.pt"
+  },
+  "s1016": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_064554_G3_s1016/checkpoint_E13.pt",
+    "G": "0.6649",
+    "P": 0.4001,
+    "E": 0.5789,
+    "sha_dl": "b946a6559e0b816cce58b78c5ede91bb60fae4b5cceafcdb49a655da7103e8ae",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_064554_G3_s1016/checkpoint_E13.pt"
+  },
+  "s1017": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_102832_G3_s1017/checkpoint_E13.pt",
+    "G": "0.6128",
+    "P": 0.1802,
+    "E": 0.6385,
+    "sha_dl": "4d96210d0780b8069c5278134a9e84483cee5ad73412d7597dd255fa45204ed9",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_102832_G3_s1017/checkpoint_E13.pt"
+  },
+  "s1018": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_141201_G3_s1018/checkpoint_E13.pt",
+    "G": "0.8",
+    "P": 0.8,
+    "E": 0.5211,
+    "sha_dl": "06ca1fc54c5e0d1915a6d9095b7af375a5ba09dbb47d34d474aa1eb02ad02376",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_141201_G3_s1018/checkpoint_E13.pt"
+  },
+  "s1019": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_175455_G3_s1019/checkpoint_E14.pt",
+    "G": "0.3389",
+    "P": 0.5827,
+    "E": 0.1932,
+    "sha_dl": "602e286ea15dc3444b2483d5146c52cfa7abb6ae124b3c364208b5df7c45e2c5",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_175455_G3_s1019/checkpoint_E14.pt"
+  },
+  "s1020": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_213947_G3_s1020/checkpoint_E13.pt",
+    "G": "0.5599",
+    "P": 0.2134,
+    "E": 0.293,
+    "sha_dl": "645566e698f5270d0a8e55e45cc3dd62262790119363cd96cfaa727ad3d1d30a",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_213947_G3_s1020/checkpoint_E13.pt"
+  },
+  "s1021": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_012454_G3_s1021/checkpoint_E13.pt",
+    "G": "0.4363",
+    "P": 0.2328,
+    "E": 0.2954,
+    "sha_dl": "12b48e5087194196f404bc85ddb4eba83992ef1735fea39d6fa49401b2b6f777",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_012454_G3_s1021/checkpoint_E13.pt"
+  },
+  "s1023": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_085345_G3_s1023/checkpoint_E13.pt",
+    "G": "0.3675",
+    "P": 0.8,
+    "E": 0.4535,
+    "sha_dl": "b5df1eb4d0fa45ea379d97a8070984cb145e0e6cda0ccbefec922783198845d2",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_085345_G3_s1023/checkpoint_E13.pt"
+  },
+  "s456": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_031525_G3_s456/checkpoint_E13.pt",
+    "G": "0.4972",
+    "P": 0.1825,
+    "E": 0.4989,
+    "sha_dl": "5b0b0bea80160517ab59aff6d8f44a9f0cc627fb3d6f09766941cd29b7441dc2",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_031525_G3_s456/checkpoint_E13.pt"
+  },
+  "s7": {
+    "ck": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_111102_G3_s7/checkpoint_E13.pt",
+    "G": "0.5675",
+    "P": 0.8,
+    "E": 0.331,
+    "sha_dl": "ce648bae130bb9ff1fc30c0f23a95e9cd0050586f035a86f6b5a08b7cfba1598",
+    "ck_workpc": "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_111102_G3_s7/checkpoint_E13.pt"
+  }
+}

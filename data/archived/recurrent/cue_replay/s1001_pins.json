@@ -1,0 +1,68 @@
+{
+  "net": "s1001",
+  "host": "Sage1",
+  "gpu": 3,
+  "command": [
+    "/home/alexdoran/miniconda3/envs/alex_env/bin/python",
+    "/home/alexdoran/remote-work/ZFINAL_20261001/scratchpad/opt/dbs_mechwire_F2R4/study_r300_20261027/source_md2vip_20261114/dbs_eval_mechwire.py",
+    "--mode",
+    "mechwire",
+    "--ckpt",
+    "/home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt",
+    "--name",
+    "cuecontrol_s1001",
+    "--ceilchk_run",
+    "F2R4_pv_output_hypo_s1001",
+    "--fault",
+    "pv_output_hypo",
+    "--sev",
+    "0.5948",
+    "--B",
+    "64",
+    "--checks",
+    "1",
+    "--sanity",
+    "0",
+    "--npz_lite",
+    "1",
+    "--save_current_fields",
+    "1"
+  ],
+  "seed": 96020000,
+  "source": {
+    "dbs_eval_mechwire.py": "75c3da72888d0fb00208e0f42b6cb6a6ed0814b9d454bee42b310ff4f989380c",
+    "mechwire_core.py": "13db2473134fc31f2454a5ba0b01f43bcae4814d3810585713db36c6cef8139e"
+  },
+  "checkpoint_hash": "49f7f121edeec20a54c68647cf321a794f1d42bacaf9ba1029b7b4b61d0c2b04",
+  "arch": "/var/tmp/alexdoran_routescan_seq2_20261116/s1001_EE",
+  "route": "healthy:rec:EE;EE_full:play:healthy:0:820:same:EE;EE_cue:play:healthy:20:420:same:EE",
+  "U": "EE_off:NONE:pyr_synaptic_gain_loss:0.4481:s1001;EE_full:NONE:pyr_synaptic_gain_loss:0.4481:s1001;EE_cue:NONE:pyr_synaptic_gain_loss:0.4481:s1001",
+  "roster": {
+    "Sage1": [
+      "s1001",
+      "s1002",
+      "s1011",
+      "s1017",
+      "s1018",
+      "s1019",
+      "s1020",
+      "s1021",
+      "s1022",
+      "s1023",
+      "s21",
+      "s404",
+      "s456",
+      "s7"
+    ],
+    "dl": [
+      "s1003",
+      "s1010",
+      "s1012",
+      "s1013",
+      "s1014",
+      "s1015",
+      "s1016"
+    ]
+  },
+  "started": 1795882874.8062692
+}

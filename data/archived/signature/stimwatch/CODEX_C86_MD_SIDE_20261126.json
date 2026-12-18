@@ -1,0 +1,1037 @@
+{
+ "source": "STIM_WATCH_READ_20261126.json",
+ "features": [
+  "d_logP_md",
+  "d_msc_fast"
+ ],
+ "results": {
+  "grouped_loo": {
+   "clean": {
+    "accuracy": 0.6333333333333333,
+    "interval": [
+     0.5333333333333333,
+     0.7333333333333333
+    ],
+    "recall": {
+     "gain_half": 0.6666666666666666,
+     "pyr_synaptic_gain_loss": 0.6
+    },
+    "rows": [
+     {
+      "net": "s1001",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1001",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1015",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1015",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1017",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1017",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1019",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1019",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1021",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1021",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s456",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s456",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   },
+   "noise0p5": {
+    "accuracy": 0.6333333333333333,
+    "interval": [
+     0.5,
+     0.7666666666666667
+    ],
+    "recall": {
+     "gain_half": 0.5333333333333333,
+     "pyr_synaptic_gain_loss": 0.7333333333333333
+    },
+    "rows": [
+     {
+      "net": "s1001",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1001",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1015",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1015",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1017",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1017",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1019",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1019",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1021",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1021",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s456",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s456",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   },
+   "gain1p10": {
+    "accuracy": 0.6333333333333333,
+    "interval": [
+     0.5333333333333333,
+     0.7666666666666667
+    ],
+    "recall": {
+     "gain_half": 0.9333333333333333,
+     "pyr_synaptic_gain_loss": 0.3333333333333333
+    },
+    "rows": [
+     {
+      "net": "s1001",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1001",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1015",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1015",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1017",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1017",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1019",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1019",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1021",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1021",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s456",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s456",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   },
+   "gain0p90": {
+    "accuracy": 0.6333333333333333,
+    "interval": [
+     0.5333333333333333,
+     0.7666666666666667
+    ],
+    "recall": {
+     "gain_half": 0.3333333333333333,
+     "pyr_synaptic_gain_loss": 0.9333333333333333
+    },
+    "rows": [
+     {
+      "net": "s1001",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1001",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1013",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1015",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1015",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1017",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1017",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1019",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1019",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1021",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1021",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s456",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s456",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   }
+  },
+  "original_half": {
+   "clean": {
+    "accuracy": 0.625,
+    "interval": [
+     0.5,
+     0.7515624999999773
+    ],
+    "recall": {
+     "gain_half": 0.5,
+     "pyr_synaptic_gain_loss": 0.75
+    },
+    "rows": [
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   },
+   "noise0p5": {
+    "accuracy": 0.625,
+    "interval": [
+     0.5,
+     0.8125
+    ],
+    "recall": {
+     "gain_half": 0.375,
+     "pyr_synaptic_gain_loss": 0.875
+    },
+    "rows": [
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   },
+   "gain1p10": {
+    "accuracy": 0.6875,
+    "interval": [
+     0.5625,
+     0.875
+    ],
+    "recall": {
+     "gain_half": 0.75,
+     "pyr_synaptic_gain_loss": 0.625
+    },
+    "rows": [
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   },
+   "gain0p90": {
+    "accuracy": 0.5625,
+    "interval": [
+     0.5,
+     0.6875
+    ],
+    "recall": {
+     "gain_half": 0.125,
+     "pyr_synaptic_gain_loss": 1.0
+    },
+    "rows": [
+     {
+      "net": "s1003",
+      "label": "gain_half",
+      "guess": "gain_half"
+     },
+     {
+      "net": "s1003",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1012",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1012",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1014",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1016",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1018",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1020",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s1023",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "gain_half",
+      "guess": "pyr_synaptic_gain_loss"
+     },
+     {
+      "net": "s7",
+      "label": "pyr_synaptic_gain_loss",
+      "guess": "pyr_synaptic_gain_loss"
+     }
+    ]
+   }
+  }
+ }
+}

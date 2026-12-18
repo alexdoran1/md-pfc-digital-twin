@@ -1,0 +1,174 @@
+{
+ "manifest_sha256": "90ee6c8c25bed771c724e345dd9881b5e3f43735a10c4c7f656aeb6daddb2427",
+ "controller_sha256": "9d7218e83567081765fecea4270cfa892f0c35a398ab87102074a9015d7d494a",
+ "cells": {
+  "s1001": {
+   "directory": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s1001",
+   "command_sha256": "d9107cd2cc7631e3a7dbe80bf739a3fae218b900bea29ed3607d7bb1afb73e11",
+   "arms": {
+    "off": {
+     "d": 1.7835814466698667,
+     "balanced": 68.03664122137404,
+     "look": 98.47328244274809,
+     "listen": 37.6,
+     "delay_MD1": 8.981984470039606,
+     "delay_MD2": 6.283060705289245,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "65c929f4f3a4ea90dcbafab523f3438125078d5127aab3f26dfd448692473c46",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s1001/MW_s1001_off.npz",
+     "sha256": "06a5b6148c883b23bcc3465ba4837b5515fa0ab3641e98c85ff40cafe8a0d210"
+    },
+    "md1const": {
+     "d": 3.1765408719425707,
+     "balanced": 92.85496183206106,
+     "look": 97.70992366412213,
+     "listen": 88.0,
+     "delay_MD1": 1.38407389447093,
+     "delay_MD2": 6.373697927221656,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "4721f9c356c36608a73f4d652321d91c8f2ba79864b1f073dd0d3f43e3043fde",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s1001/MW_s1001_md1const.npz",
+     "sha256": "7a6c24e83c747f6cfd86344babcdd552054bdb940b21c667b9ccd7751b5b54e1"
+    },
+    "intact_off": {
+     "d": 4.053409011881491,
+     "balanced": 94.81832061068702,
+     "look": 99.23664122137404,
+     "listen": 90.4,
+     "delay_MD1": 9.054260242730379,
+     "delay_MD2": 6.39048258215189,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "c8ace411f1d9e3425fb49fdf513a35144f50a276e2af12a0bc86797ea5ef4e15",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s1001/MW_s1001_intact_off.npz",
+     "sha256": "9bcc3fea3172fd59dc8a207511880fe2181eb27d490594806d87386135864055"
+    },
+    "intact_md1const": {
+     "d": 3.0776827163202762,
+     "balanced": 92.14656488549619,
+     "look": 93.89312977099237,
+     "listen": 90.4,
+     "delay_MD1": 1.4243570929393172,
+     "delay_MD2": 6.556193010881543,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "83933ebc305a7ca6ed2addb926f27ad7fe0a375a604888a26b7c060b6809d544",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s1001/MW_s1001_intact_md1const.npz",
+     "sha256": "efe3e3e26f74ef09e322ac155be0167e4fa247a56dee92491d4d3cf3e967de9a"
+    }
+   },
+   "identical_payload_arrays_by_gate_arm": {
+    "off": 22,
+    "md1const": 22,
+    "intact_off": 22,
+    "intact_md1const": 22
+   }
+  },
+  "s404": {
+   "directory": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s404",
+   "command_sha256": "b65f30ceb6d99e0029f10afbb6f07f0c86028f0f06b466c1013afa684f5cfd7e",
+   "arms": {
+    "off": {
+     "d": 1.7137750454799103,
+     "balanced": 69.79236641221374,
+     "look": 41.98473282442748,
+     "listen": 97.6,
+     "delay_MD1": 10.385996520519257,
+     "delay_MD2": 7.020060211420059,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "a194cbf084d966984e26c37b7c6c7f54de37fa6fef6fb8cfc12210a18f67ae2f",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s404/MW_s404_off.npz",
+     "sha256": "8511b569780caf6672390d3e380ec1c846aeac563649436be2b8d461e572efa9"
+    },
+    "md1const": {
+     "d": 1.9013251753701217,
+     "balanced": 66.73893129770993,
+     "look": 35.87786259541985,
+     "listen": 97.6,
+     "delay_MD1": 6.81208292581141,
+     "delay_MD2": 7.165171287953854,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "9f67307814264fc506c647f604b8a9c68a39590ffd011e23b85d1b284af77b56",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s404/MW_s404_md1const.npz",
+     "sha256": "ffde2d3208d310a938b888082f935bb9d80fb43523062b591ce0b24ff44083e2"
+    },
+    "intact_off": {
+     "d": 2.373474361382858,
+     "balanced": 83.87786259541986,
+     "look": 71.7557251908397,
+     "listen": 96.0,
+     "delay_MD1": 11.524912517517805,
+     "delay_MD2": 7.7716573048383,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "7c7fd9276e9450955dccf3294eda7c2ff31f3ac4a9cf6a910b5cb57bed126d10",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s404/MW_s404_intact_off.npz",
+     "sha256": "98bbc95efb461875de6b435336155db02759ec32f5710ab392654d553ed25196"
+    },
+    "intact_md1const": {
+     "d": 3.0136228492995816,
+     "balanced": 82.06106870229007,
+     "look": 64.12213740458014,
+     "listen": 100.0,
+     "delay_MD1": 7.8377787340432405,
+     "delay_MD2": 7.959493009373546,
+     "task": {
+      "lab": "d12aff0e4ab13ba12038cd7db74fdc08044ba2018a07e181262dd948e9cf7741",
+      "instructed_modality": "8b9a16149a6963f88bb458f523e9f4abbf79a66281e52ce9376e8cc9dd51fbd7",
+      "tc": "a941d43292f2dfd48fe794aa9bf9cefaf445387654e7e58bbbb44697b74999d9",
+      "cue": "0ba1183386ab7b023f3e9fc76c33491b5e5d6c0cb2770f74b8697c0602d0ff6e",
+      "ctxhl": "893a106828fbdb9521e1d868c985aab7ad2ae2f606edc55329265a5e7676006c"
+     },
+     "choice_sha256": "47f58f302235c1a00c52f1dbb8ac17e490f97acd93c63c896c795edd711a3e9d",
+     "path": "/var/tmp/alexdoran_paper1_finish_20261126/l4_d5_c31_extension/out_d5gate1_s404/MW_s404_intact_md1const.npz",
+     "sha256": "7a97d464249727e3ca8e759828b8645298b08f8e2ea7d6ad0e0ab5ca624ba148"
+    }
+   },
+   "identical_payload_arrays_by_gate_arm": {
+    "off": 22,
+    "md1const": 22,
+    "intact_off": 22,
+    "intact_md1const": 22
+   }
+  }
+ }
+}

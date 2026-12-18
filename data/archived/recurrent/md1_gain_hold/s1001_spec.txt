@@ -1,0 +1,5 @@
+off:NONE:pyr_synaptic_gain_loss:0.4481:s1001
+md1const:/var/tmp/alexdoran_sepctl_ee_20261125/tables/pyr_synaptic_gain_loss_s1001_md1const.npz:pyr_synaptic_gain_loss:0.4481:s1001
+offself:NONE:pyr_synaptic_gain_loss:0.4481:s1001
+stimself:/var/tmp/alexdoran_sepctl_ee_20261125/tables/pyr_synaptic_gain_loss_s1001_md1const.npz:pyr_synaptic_gain_loss:0.4481:s1001
+gainhold:/var/tmp/alexdoran_sepctl_ee_20261125/tables/pyr_synaptic_gain_loss_s1001_md1const.npz:pyr_synaptic_gain_loss:0.4481:s1001

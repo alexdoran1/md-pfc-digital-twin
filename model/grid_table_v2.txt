@@ -1,0 +1,25 @@
+s1001 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_182115_G3_s1001/checkpoint_E13.pt gain_half:0.5464 pv_output_hypo:0.5948 pyr_synaptic_gain_loss:0.4481
+s1002 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231638_G3_s1002/checkpoint_E13.pt gain_half:0.3681 pyr_synaptic_gain_loss:0.3995
+s1003 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231640_G3_s1003/checkpoint_E13.pt gain_half:0.3672 pv_output_hypo:0.7141 pyr_synaptic_gain_loss:0.2581
+s1004 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261006_231642_G3_s1004/checkpoint_E15.pt gain_half:0.647 pv_output_hypo:0.208
+s1009 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121419_G3_s1009/checkpoint_E13.pt gain_half:0.4831 pv_output_hypo:0.33
+s1010 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121504_G3_s1010/checkpoint_E13.pt gain_half:0.7377 pyr_synaptic_gain_loss:0.5921
+s1011 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121549_G3_s1011/checkpoint_E13.pt pv_output_hypo:0.5269 pyr_synaptic_gain_loss:0.6963
+s1012 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_121634_G3_s1012/checkpoint_E13.pt gain_half:0.5391 pv_output_hypo:0.1585 pyr_synaptic_gain_loss:0.3851
+s1013 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_193833_G3_s1013/checkpoint_E13.pt gain_half:0.8 pv_output_hypo:0.8 pyr_synaptic_gain_loss:0.6254
+s1014 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261008_231755_G3_s1014/checkpoint_E13.pt gain_half:0.6654 pv_output_hypo:0.0957 pyr_synaptic_gain_loss:0.439
+s1015 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_030207_G3_s1015/checkpoint_E13.pt gain_half:0.3222 pv_output_hypo:0.1616 pyr_synaptic_gain_loss:0.2957
+s1016 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_064554_G3_s1016/checkpoint_E13.pt gain_half:0.6649 pv_output_hypo:0.4001 pyr_synaptic_gain_loss:0.5789
+s1017 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_102832_G3_s1017/checkpoint_E13.pt gain_half:0.6128 pv_output_hypo:0.1802 pyr_synaptic_gain_loss:0.6385
+s1018 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_141201_G3_s1018/checkpoint_E13.pt gain_half:0.8 pv_output_hypo:0.8 pyr_synaptic_gain_loss:0.5211
+s1019 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_175455_G3_s1019/checkpoint_E14.pt gain_half:0.3389 pv_output_hypo:0.5827 pyr_synaptic_gain_loss:0.1932
+s1020 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261009_213947_G3_s1020/checkpoint_E13.pt gain_half:0.5599 pv_output_hypo:0.2134 pyr_synaptic_gain_loss:0.293
+s1021 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_012454_G3_s1021/checkpoint_E13.pt gain_half:0.4363 pv_output_hypo:0.2328 pyr_synaptic_gain_loss:0.2954
+s1022 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_050648_G3_s1022/checkpoint_E13.pt gain_half:0.7461 pyr_synaptic_gain_loss:0.8
+s1023 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_085345_G3_s1023/checkpoint_E13.pt gain_half:0.3675 pv_output_hypo:0.8 pyr_synaptic_gain_loss:0.4535
+s1024 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261010_124457_G3_s1024/checkpoint_E13.pt gain_half:0.5143
+s21 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_033026_G3_s21/checkpoint_E13.pt gain_half:0.7153 pyr_synaptic_gain_loss:0.3916
+s404 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_033926_G3_s404/checkpoint_E14.pt pyr_synaptic_gain_loss:0.5663
+s42 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_112603_G3_s42/checkpoint_E15.pt gain_half:0.5149
+s456 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_031525_G3_s456/checkpoint_E13.pt gain_half:0.4972 pv_output_hypo:0.1825 pyr_synaptic_gain_loss:0.4989
+s7 /home/alexdoran/remote-work/ZFINAL_20261001/scripts/OUTPUT/20261002_111102_G3_s7/checkpoint_E13.pt gain_half:0.5675 pv_output_hypo:0.8 pyr_synaptic_gain_loss:0.331

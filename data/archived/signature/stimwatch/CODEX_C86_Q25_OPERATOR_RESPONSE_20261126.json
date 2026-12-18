@@ -1,0 +1,287 @@
+{
+ "rows": [
+  {
+   "net": "s1013",
+   "recurrent": {
+    "delta": {
+     "gain": 0.024422613782032143,
+     "md2_hz": 1.1637369791666679,
+     "recurrence": 0.02943842425923021
+    },
+    "gain_per_md2_hz": 0.020986369101651095,
+    "recurrence_per_gain": 1.2053756621614444
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.005441361199051665,
+    "recurrence_per_gain": 3.3791913835587692
+   },
+   "sha": "fe5592fc738820043dbbe1767ea47f81b369d8106a9b7b8262d9ddea4e888da8"
+  },
+  {
+   "net": "s1001",
+   "recurrent": {
+    "delta": {
+     "gain": 0.029599081182386744,
+     "md2_hz": 1.003519694010416,
+     "recurrence": 0.05868310088485795
+    },
+    "gain_per_md2_hz": 0.029495266868254922,
+    "recurrence_per_gain": 1.982598734172126
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.017163944232512957,
+    "recurrence_per_gain": 2.613254743355687
+   },
+   "sha": "2c366ab20e86784e03153d3b12c6a68604a94d319e4a83fddd0dbe6f45cdc928"
+  },
+  {
+   "net": "s1003",
+   "recurrent": {
+    "delta": {
+     "gain": 0.028037190471465356,
+     "md2_hz": 1.060638427734375,
+     "recurrence": 0.12100889077177257
+    },
+    "gain_per_md2_hz": 0.026434258592115574,
+    "recurrence_per_gain": 4.316013435616114
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.019784314085810988,
+    "recurrence_per_gain": 5.6248750065719015
+   },
+   "sha": "dca3196c14aac1cde9a009eb401b064fd81f063aa23be7af196a6d94feae8c7b"
+  },
+  {
+   "net": "s1012",
+   "recurrent": {
+    "delta": {
+     "gain": 0.02672381135479851,
+     "md2_hz": 1.238199869791666,
+     "recurrence": 0.07218477657452838
+    },
+    "gain_per_md2_hz": 0.021582792896994035,
+    "recurrence_per_gain": 2.7011407772704144
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.012960063413173057,
+    "recurrence_per_gain": 5.636885736391388
+   },
+   "sha": "178aa34445857d62dd6d48205a23d743ad6b32146ea4c3b0891f2df6811404b6"
+  },
+  {
+   "net": "s1014",
+   "recurrent": {
+    "delta": {
+     "gain": 0.02888477547715107,
+     "md2_hz": 1.129302978515625,
+     "recurrence": 0.06420664223299033
+    },
+    "gain_per_md2_hz": 0.025577525275916398,
+    "recurrence_per_gain": 2.2228541220194065
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.0122845995435841,
+    "recurrence_per_gain": 2.2973239206900278
+   },
+   "sha": "255575b1ddcae47eeab6529775683e492684cfbad46060104a61db89c4db062f"
+  },
+  {
+   "net": "s1015",
+   "recurrent": {
+    "delta": {
+     "gain": 0.026962651347275823,
+     "md2_hz": 1.160176595052084,
+     "recurrence": 0.08498546294712783
+    },
+    "gain_per_md2_hz": 0.023240126944696196,
+    "recurrence_per_gain": 3.151969806400896
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.018755278229840803,
+    "recurrence_per_gain": 6.057541365689922
+   },
+   "sha": "a8f912bd4e1895e4045ef7d94a7a99d808305c048915c9ac5d67fff355b48232"
+  },
+  {
+   "net": "s1016",
+   "recurrent": {
+    "delta": {
+     "gain": 0.03005862119918079,
+     "md2_hz": 1.030120849609375,
+     "recurrence": 0.03696785153821114
+    },
+    "gain_per_md2_hz": 0.02917970373143997,
+    "recurrence_per_gain": 1.2298585252213314
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.013373441967443072,
+    "recurrence_per_gain": 3.7779491799967784
+   },
+   "sha": "a1773fc3907127526846a224d48a095b945e3ddd4e1fb608a508626237665d85"
+  },
+  {
+   "net": "s1017",
+   "recurrent": {
+    "delta": {
+     "gain": 0.027682030700768023,
+     "md2_hz": 1.089935302734375,
+     "recurrence": 0.0383515629455603
+    },
+    "gain_per_md2_hz": 0.02539786593875869,
+    "recurrence_per_gain": 1.3854317033358488
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.012915636804339327,
+    "recurrence_per_gain": 3.771815276652423
+   },
+   "sha": "6a61b23dc0c625db3ff809bf7a74bf7cf5c3631191eb653923bceb9a90f66309"
+  },
+  {
+   "net": "s1018",
+   "recurrent": {
+    "delta": {
+     "gain": 0.02468913008924578,
+     "md2_hz": 1.129201253255209,
+     "recurrence": 0.03311899605828028
+    },
+    "gain_per_md2_hz": 0.021864242550274457,
+    "recurrence_per_gain": 1.3414403803845008
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.005819086452862824,
+    "recurrence_per_gain": 3.1519320618646764
+   },
+   "sha": "f5767528f49813a4bb511f9864912c8d7c8c573c41921293a9ed6d75391adbea"
+  },
+  {
+   "net": "s1019",
+   "recurrent": {
+    "delta": {
+     "gain": 0.03168750486026217,
+     "md2_hz": 0.9309895833333339,
+     "recurrence": 0.13679141334840095
+    },
+    "gain_per_md2_hz": 0.03403636885689697,
+    "recurrence_per_gain": 4.316888122041591
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.026222379472474133,
+    "recurrence_per_gain": 5.3478939853749905
+   },
+   "sha": "90e1521e8869dcfd70b65465793aed5c3b6985abf649b456eac959b5cfbc2251"
+  },
+  {
+   "net": "s1020",
+   "recurrent": {
+    "delta": {
+     "gain": 0.028161117647929723,
+     "md2_hz": 1.087493896484375,
+     "recurrence": 0.10071402211906388
+    },
+    "gain_per_md2_hz": 0.025895425932015187,
+    "recurrence_per_gain": 3.5763503202603864
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.014993203027023196,
+    "recurrence_per_gain": 4.048785990836616
+   },
+   "sha": "f59672a00e5ec39ccae75ed3dc34099caee8dea775b04c61f027faaed23fe0ed"
+  },
+  {
+   "net": "s1021",
+   "recurrent": {
+    "delta": {
+     "gain": 0.02790507417249799,
+     "md2_hz": 1.010182698567709,
+     "recurrence": 0.10898428862138343
+    },
+    "gain_per_md2_hz": 0.027623789451218374,
+    "recurrence_per_gain": 3.905536604120319
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.01811974404061156,
+    "recurrence_per_gain": 4.550213599167696
+   },
+   "sha": "690854caa97e48ae37b19ef2220462f73ab01c7b59cfbc0afebcdd173532c60f"
+  },
+  {
+   "net": "s1023",
+   "recurrent": {
+    "delta": {
+     "gain": 0.026303580331150433,
+     "md2_hz": 1.178843180338541,
+     "recurrence": 0.04886615844598663
+    },
+    "gain_per_md2_hz": 0.022313044491292344,
+    "recurrence_per_gain": 1.857775931290848
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.017184803374463445,
+    "recurrence_per_gain": 5.737883800839235
+   },
+   "sha": "a21320aaf8d2e482bfda551d256489ee904405ac13845c2ce992e33bd2dfb987"
+  },
+  {
+   "net": "s456",
+   "recurrent": {
+    "delta": {
+     "gain": 0.028759483213070758,
+     "md2_hz": 1.123046875,
+     "recurrence": 0.06362433052272531
+    },
+    "gain_per_md2_hz": 0.025608444182769093,
+    "recurrence_per_gain": 2.2122904661168947
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.016829961817600325,
+    "recurrence_per_gain": 4.699991795975667
+   },
+   "sha": "fa4a5cadb38068ccc200d59c4bd5560d745e8cfa995a323ddd282824101d0f92"
+  },
+  {
+   "net": "s7",
+   "recurrent": {
+    "delta": {
+     "gain": 0.025231383750215164,
+     "md2_hz": 1.229654947916666,
+     "recurrence": 0.08927135500047978
+    },
+    "gain_per_md2_hz": 0.020519076341670685,
+    "recurrence_per_gain": 3.538107774200791
+   },
+   "gain": {
+    "gain_per_md2_hz": 0.011645911919106406,
+    "recurrence_per_gain": 6.576875468206028
+   },
+   "sha": "b1eb78c04a6ba2073cb73fca92ddc74d2062c32ed88a7965bedcc3e8fc8abc1d"
+  }
+ ],
+ "results": {
+  "gain_per_md2_hz": {
+   "medians": [
+    0.014993203027023196,
+    0.025577525275916398
+   ],
+   "paired_med": -0.009504045410606815,
+   "positive": 0,
+   "interval": [
+    -0.012482229134419364,
+    -0.007813989384422834
+   ]
+  },
+  "recurrence_per_gain": {
+   "medians": [
+    4.550213599167696,
+    2.2228541220194065
+   ],
+   "paired_med": 2.173815721397325,
+   "positive": 15,
+   "interval": [
+    1.0310058633333998,
+    2.548090654775447
+   ]
+  }
+ },
+ "source": "/var/tmp/alexdoran_stimwatch_20261126/CODEX_C86_MECHANISM_20261126.json",
+ "events": "/var/tmp/alexdoran_paper1_finish_20261126/C86_DOSE_STEP_EVENTS_20261126.jsonl"
+}

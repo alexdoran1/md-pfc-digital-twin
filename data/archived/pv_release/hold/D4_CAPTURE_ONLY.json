@@ -1,0 +1,585 @@
+{
+  "stamp_utc": "2026-11-26T21:15:05.169768+00:00",
+  "gate_sha256": "747d229e6af95929fc779d7f32481f499da4950133133b69ee84ac4858ddd012",
+  "assignment": {
+    "workpc_gpu": "3",
+    "cpu": "7"
+  },
+  "workpc_gpu3_compute_pids": [],
+  "gpu3_idle": true,
+  "n": 18,
+  "raw_count": 62,
+  "audit_sha256": "d89fac3eb8d33bfce10fdfd6f32e566d8bd079015a05f36a1482565d12d0f06c",
+  "network_cells": {
+    "s1001": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:18:31.046993+00:00",
+      "finished_utc": "2026-11-26T20:22:20.227786+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "a7ec3c3598c0306a3b48c3180413410a2cad723bcb581a07cd65141bba9c8f27",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "72688ea509863d380fa2cda6dda55eb17b1dfe1aa710ea7837ebf7b3e804a0ea",
+        "227661e183edd8f1b47eab7b54f4028720a0d509ec62ffacf6026d08731cdacb",
+        "f4147d7fdbe061c58a9fadf3fe726a9efd1f57d9759720ea3a819f9dd0b56616",
+        "9a3ed0cb00cebb396719f6e443f64c1295ad843999d1c6e1349b23bdaf2ab8d9"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001/MW_s1001_B.npz": "80c86485dc82bd70fc0928e890f39485aca10561c5f210317d73e79e633ac259",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001/MW_s1001_Fself.npz": "29a106ff88f29d5272bcc41cb30068789accc45f561eca4badf23d02c9df86c5",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001/MW_s1001_Low.npz": "b5ae9e833004496ee5f64b7466a5724a59dfa364a1aaf8a3dc0c46ca61020249",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001/MW_s1001_R0.npz": "60e07d9bea659b69bbd8c7a0b40c377f67694ed57167337f164f74a56faf9d34",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001/MW_s1001_U.npz": "c14f21a992d96f1adccba29602117394c5df38cc43fc7a8c3b04e154768b6d27",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001/MW_s1001_Uself.npz": "74ff6cf88a3f425c2bac2b8f1a95d9355cad1e29e878a2560003f8a1b1ec1a9a",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1001/MW_s1001_W.npz": "f997da4431aa56291ec9e38391747ba50bc8d2027f6081be8b16f68958f3bb5e"
+      }
+    },
+    "s1003": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1003",
+      "dose_multiplier": 2.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:27:28.651174+00:00",
+      "finished_utc": "2026-11-26T20:31:32.040908+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "9eab80ffd0e08f13fcaad8f0da584a2b059ea6e8d2dccb20c13e0a4e9439ec68",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "f93358e2d130495c5bc83bdca73cbbb1066c15f7c22734d2c64068798696c169",
+        "a60041efcca6011f33fb05b75ea6875fe714a16429a8a12a53c699d8789be404",
+        "3cae0e3c2aabf1efbc9589992f209cdadfa20abd55db348656c449069dd109a0",
+        "788322c4d03ae7dfb9260d4ea1436b67375f3f07df4570a99c65888988dacf22"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1003/MW_s1003_B.npz": "4100b5e07b2675bcb085fdd4f924419ab001005c3e042181927988c314b6c2ed",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1003/MW_s1003_U.npz": "28d07c61279a8b5be29c103e690c15a27118a334a33c4a31327382ca14d6b445",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1003/MW_s1003_W.npz": "36ec73a0b1bf52926f5de42b29ea7478690210bdbfd7096cfcc12308437aa240"
+      }
+    },
+    "s1004": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:22:20.432785+00:00",
+      "finished_utc": "2026-11-26T20:26:35.097453+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "c962e74c1e8a333732290c217d7fe182382632110fbbb1518a76c58fd8814501",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "eeaed5e8f6db57b7009840a2574443ec4fd73f364bbd2932fa065e15be557cda",
+        "dd9299e1cc42e60bab7e7b23aa797124eda8483e449aee545629411a396c7c86",
+        "8359d654f85321b33f977e733f633d0396f3eb24e6caec0ce6d1fd7ccd64832b",
+        "4f0d0adc0fb4a1c802a9031ac89d7fc567f0418398da134181af8cacda3c1200"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004/MW_s1004_B.npz": "a794713a6a9f4248157446671b8e01749cd9e6b1f9923832fa446a9bb7039e98",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004/MW_s1004_Fself.npz": "1110480e36b8139685cd8b0aebe78c2bfd89529f465f5a973774f864fc88ec82",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004/MW_s1004_Low.npz": "07c53e93df167e95f8ee165fda9cc55ebfe19a29aff99321266aed10bd1e7358",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004/MW_s1004_R0.npz": "d00eb7c5cc35cf781ed38efba14aa7394b63a47b457e74ab3077b0d7de81d1a0",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004/MW_s1004_U.npz": "b4d909ce98bee58dda1e5d68b085c9cb2b30025e89d31d1cba9d0a64cc2ba991",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004/MW_s1004_Uself.npz": "0413218616325f9b99160613069cc29619ae534c4dcb995e19483cbaa3dedb67",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1004/MW_s1004_W.npz": "50184d636170a7c5d8378a1d4510e65b6d4e829cf82c8f6e661fc7575c4e7010"
+      }
+    },
+    "s1009": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1009",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:31:32.244907+00:00",
+      "finished_utc": "2026-11-26T20:34:55.687802+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "82dd6012e0dcc9aab804603cce0f3acc66025c4d42c6f021fe329222fd93da80",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "b7713856351c6cc8c8db3774b18a2cf5a86207007596bc8db5c64642ae5e9a20",
+        "f5d75d6eec40fbe13818d3a14d587cec4a3aaadeaf69a25b4bc865d31dcf1168",
+        "94303d86ae6f8d01f6ec2feeaa81fa463ad62863dfef22c33047d8f6b3eb1113",
+        "62216e0859c6faed0fc637adae2d7244b385dbb36e037e67decd04eb8061014b"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1009/MW_s1009_B.npz": "ee17d2c52a1d25120d9468eea3bdc7aac522809edd82094d4afc3b1d11d89a9a",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1009/MW_s1009_U.npz": "e71f1e0e308fbe4697d72a42d879e6b11be62a24ffd43a4c58ab7e358bd189b2",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1009/MW_s1009_W.npz": "a3e52f1ec20c6d2e573876d80ac51c1da245087e5980857ce5608661fe04934c"
+      }
+    },
+    "s1011": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1011",
+      "dose_multiplier": 0.25,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:34:55.886801+00:00",
+      "finished_utc": "2026-11-26T20:37:29.266915+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "60edd0cdc850d5a36f009dbf84e69bf9c5671d45a16cbfe71b687253c76d7041",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "ef466cd18ba860bcef47c3039bdba4089fa87f04b77a895388c12d7c5afdd35a",
+        "e81b9973a82b9525e1d4776deea7f09ef2bc3ae04dedc8e03d73b544392f9bf1",
+        "dbad209a2a6bb434612b11dfb68567f487964e0970d3dc512ec020ea637d0796",
+        "031bce0ad60305235f4e6c7942b1a3de19193e1542d95edacfa4687cb2d970c3"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1011/MW_s1011_B.npz": "6fbc982ddf7b511353be6ddef2599a9bb52be3071554b532e2698f36647af8ec",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1011/MW_s1011_U.npz": "6f9cd69b714ccdd4b4611ad290f3e4833ad27da17d6b696271259c0f6603248c",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1011/MW_s1011_W.npz": "4f3087fcebe7c5d9d234f58fd5cadcbc9f62bec873834c51fe4ee0dbc72a1f88"
+      }
+    },
+    "s1012": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1012",
+      "dose_multiplier": 2.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:37:29.468914+00:00",
+      "finished_utc": "2026-11-26T20:40:04.129042+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "ef9085718b407b494d5256e16047801ef1eff03ff731713659a9af9ce5ca5f6b",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "db28e6873bad4f007ba36593e195d1232d35fcaa8cb803f683d5f8b73ddff451",
+        "1a6df08d92b8533c7cc32be4e72d5ff865a94c5a9405fd7d4d48a5dc48e3c447",
+        "bb0bdf1c38f8de835fa41b36ccf2759903bb363b4fe724055de2308b4aeea330",
+        "5b821e8f6b248ebbb33d16e7e0eaec14c8d58784806761edf105e2564b8f3200"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1012/MW_s1012_B.npz": "8de58746fa4e69276198bede0120f3386b42835584daae7753d0e368324a3e37",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1012/MW_s1012_U.npz": "1ed456d5b71718414c07a4c16fe2c39346f7f4ec043f69f5031e4178880f1455",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1012/MW_s1012_W.npz": "188a4816b6d182176f4e0c57cff377a2950951ea5f8122c0889dab6dd09f5af5"
+      }
+    },
+    "s1013": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1013",
+      "dose_multiplier": 2.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:40:04.327041+00:00",
+      "finished_utc": "2026-11-26T20:42:46.870141+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "fb1ad26004c3af4eb1233653cc03d00c7c180b5131a49f74427f4311f7a90627",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "d39e328d313ea252f77f198729a649ac93aad98db6985eb4ff0a9cabd78f0a51",
+        "efdbf4e55443c7cce751d9778aff46e49abae87a60e0bb1702ab3ebfa382b5a9",
+        "3f83e4c99e77cc78bb409c35f0d87bec9e7fdc6c131f7e2715bf112cd72cabb4",
+        "a2ca0897bcb5c8bbe4e6dad566102d68ad75efe9c0c587de30eeed5e873b02cb"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1013/MW_s1013_B.npz": "26b30b31bd3fe4ec85d0b67ec8554e4dec0b3ceae44faa8ebebeb01a439f2298",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1013/MW_s1013_U.npz": "639f570fc9ce8d4fbf8d31571635468ffe19d625e88e48343c987511b673f109",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1013/MW_s1013_W.npz": "c5244ecde27c54920ccc624e07ff43717d2e276ce188f5bafa4a121502e68d4c"
+      }
+    },
+    "s1014": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1014",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:42:47.073140+00:00",
+      "finished_utc": "2026-11-26T20:46:03.607068+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "82dd6012e0dcc9aab804603cce0f3acc66025c4d42c6f021fe329222fd93da80",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "4d2c1185686d2b1d8e17a1136141b0f94b3bbd24e908a3daa8e0d563dc258649",
+        "8e791b76ae8214139e3f7d30c0ac129978b14bb559688d2312020b4ae5be6f99",
+        "b33bbbf3557c86297372c1601281199e9199dec3e55b49a1b82cbca2e9056e5c",
+        "9c80ee02b9930866be9464a99541fb806cf8858f9ddccef894cf63600b1b72dc"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1014/MW_s1014_B.npz": "0ca73a21e2326b4447f604ca02bcf1f51700db2f9ad626baa4e5bd0580408850",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1014/MW_s1014_U.npz": "d85ce6b4604cf240f88ee37d9797f7a12a9050ed2a59e44a3e32902c06dd70d4",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1014/MW_s1014_W.npz": "ede9af181874142b7f305f711f001f2da71cec257efb79b83d743750f73cc508"
+      }
+    },
+    "s1015": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1015",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:46:03.859066+00:00",
+      "finished_utc": "2026-11-26T20:50:02.262783+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "92e211fbb2f054c727342f47f64c2ecd1d60960c025cc00c6adb7e93a7c3a08a",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "999cc0abe808dcc7fb99106b8b96dd60e1a326813d57f8d34a11396383a2825d",
+        "3f5256bc39ceec162af3e5ccb4f713489949b26df506ce6c202d1ddd6906e20a",
+        "908f71f9d33f33e03ea15df3d96a8e52a197c5c32e2eef70258d8142049949a1",
+        "7c9929a5e1b785bff8feb7505802207cb8ca3610802973c3ed4938fb899cc6fa"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1015/MW_s1015_B.npz": "bd123e51efc8a079bf7acac9a4c1f1a8201f857fc26cc48169e035665ac65a85",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1015/MW_s1015_U.npz": "f18cabe933dd884d12d077f8d1cf370ec49a4932b4e2fdbd5e17dc83afd8c96f",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1015/MW_s1015_W.npz": "243d3ed32ff80c8a1303605dec69cd4cff9ffc71bd5b5d442f63094d392c9912"
+      }
+    },
+    "s1016": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1016",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:50:02.464782+00:00",
+      "finished_utc": "2026-11-26T20:53:05.408804+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "8d796de58112077664b3275ecd5f8e098a9fbd3ccbe2723c4956177fbdd48f25",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "101d14fd193184073b1da967dfb292b2de825bff3d05850a61b8ef8cc5c37ea5",
+        "6cee7deb862fb2fd072f8a2b93dae226c09408a9f69e6276a276dd2da16a1363",
+        "f5d871e18c5aa2e4b3df678f79598eab8db1eaddd82ab6e444dd8cae2f6efb2c",
+        "38286e8448db172acd4b4ab3e55594ebc53b101a600e750da727c21b434cf08b"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1016/MW_s1016_B.npz": "975e387de5a20df358c8c461eb0ed87a287e2b094b0e4eb0a7f285e5963d8c96",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1016/MW_s1016_U.npz": "8f8907dade833dd523be5508eec877cac4ce0e7b47114cc8b4607658052a20b8",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1016/MW_s1016_W.npz": "83d7466ca623e450925403b3630fb5f0ebf1a5b10286803776be454d5b00b9e8"
+      }
+    },
+    "s1017": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1017",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:53:05.607803+00:00",
+      "finished_utc": "2026-11-26T20:55:42.017972+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "4fea3dba776b69a4010292d312fc6b1b9cebea074213f76711e17c641707d02d",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "b8d0552c4e1304c87d20b184d6ce42a0533529537b54ed82fefb472726ef5a98",
+        "a3f948379c0008f55d2858df720580790d38ec66ef0b4dcc6cc09b392dee2dbb",
+        "7e59e8b3889c78de0ba8d9a7c8ed79b9c8d3341053d78f72733bab2eb838a9c1",
+        "9c5288536f4ad316f13afbc9b3a6e1af03cc12d88428fa98f0ad275a04a453c3"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1017/MW_s1017_B.npz": "7b5b065617589a7adde5331292ae3fa2160cf4e45f485fb31f7f1341eec91b92",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1017/MW_s1017_U.npz": "8b55fe4ebd287abe0179a4bdc97549f0edf3b40170952a47577f928c5e2a70c9",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1017/MW_s1017_W.npz": "df7fa259ee6fc959729afbbb1071a313ef7d69d6c585775a8720d6ea83c90b43"
+      }
+    },
+    "s1018": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1018",
+      "dose_multiplier": 0.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:55:42.216971+00:00",
+      "finished_utc": "2026-11-26T20:58:17.784146+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "ccf24ebbb096a8c4c65c6508e3a114b9418984cc554191ab15e6b897dc526b54",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "d8cc523d0976c83aa21252d4e0d7b373145bf5ae97ab8a9237ff3f9b9f6eda50",
+        "62afcf178cae1546146e6feb911a2458694dfebf356263f60f1ed1ff36a1f492",
+        "d36425e336ed724d523795463db2c13c02c8279db81878a835af034a6ea1de6c",
+        "d12c150553fd67199a8cf9346a2c8a792f9cdd81e84b4c830b6c28f2a53a8ad6"
+      ],
+      "zero_matching_WU_WB_arrays": [
+        20,
+        21
+      ],
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1018/MW_s1018_B.npz": "f58c5ca29fcf9dc665057be733c434f835f05532afe2d19c8a02e8bf05b0b93e",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1018/MW_s1018_U.npz": "785360181d1ce2d49268d47c0458ab300e023ac502a4c55fe5e2b85069825865",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1018/MW_s1018_W.npz": "73d36d4ae0c5caafe3785933d9b609ff121189a76b061a53c23f44358877a4d8"
+      }
+    },
+    "s1019": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1019",
+      "dose_multiplier": 0.25,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T20:58:17.982145+00:00",
+      "finished_utc": "2026-11-26T21:00:51.224335+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "03affaf64491164deed2f6616c434fc6583a78531fe783976e5fd537fb11c3da",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "753afe20031af130ba06de5c40efafbd1a3425dcfa9121a16597e006796cbb12",
+        "634a7ca88feb2afc222951671ae71c2320722321c45bde439361debdfef6c8d2",
+        "042919e3a01d4fa2b929cd592c9cc4ecb56e78ec995209f6d58e5ef5756db335",
+        "cd5e8d9c16e31dc8ee5aafc9ecf9827bb0712149a051df5c4593d4c7a4d61d0d"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1019/MW_s1019_B.npz": "85b1dc034bb47cdd3131c039192d37c2cfc98581a17275230ebe5668cbf54aaa",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1019/MW_s1019_U.npz": "e2401bd67a854daf98d0cd33d5e1db469395a0c27d1ad13448d6e64aff0ca60e",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1019/MW_s1019_W.npz": "f81c12effa17cc6a9d9346aa03c0b08ee2dfeb613b5e71027e17ed5c693454f3"
+      }
+    },
+    "s1020": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1020",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T21:00:51.424334+00:00",
+      "finished_utc": "2026-11-26T21:04:32.763165+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "8d796de58112077664b3275ecd5f8e098a9fbd3ccbe2723c4956177fbdd48f25",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "9f98fb4f499d925d0494da43893cdccc974574958ff7900736b93eb040da61f9",
+        "28cc13cf5c26fcfca9b94411c6d1ef608068dcc1bd42f9c3d2413629f645f301",
+        "cd5167c1fd38b62a49fa503f7c301f67e1f70a63c927511bc79fc001d7af334d",
+        "663a1cf6fbcea7e2b1d69123828e10eb8f20739f54c31bc24d5cdee2e4ee0e3e"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1020/MW_s1020_B.npz": "f7f05ac14f5504112ebdf97dcf7dd1f5a80a63973786120ae63a243c27eb43c7",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1020/MW_s1020_U.npz": "d08fee2e276f6cb59e15fe521cb8547cec1be95ff2c6dd7327ef524f08edf4eb",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1020/MW_s1020_W.npz": "29498454e56df7e0e23b555708b71f30277f4a98b02ff194d04e4b2e664dbd77"
+      }
+    },
+    "s1021": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1021",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T21:04:32.964164+00:00",
+      "finished_utc": "2026-11-26T21:07:09.360340+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "4fea3dba776b69a4010292d312fc6b1b9cebea074213f76711e17c641707d02d",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "fb73a28e15d9a8af436cf0ce5a0dbfd446bc2866c6e25dc8ccd2e09feaf5c6ac",
+        "b334cb6214861350be4c8258b2803abac0c58f257d99781bd38d5fe353f10b64",
+        "fa887ec2d41154ed1a5d222b5eac69a53783b7f790ad3263232c0404de789b68",
+        "6f98f49664a1cfcb178e184665bc502aaf1e3bfbd4f9269b32e02cd135d5f2d8"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1021/MW_s1021_B.npz": "cb29b827f17501f0d844ebc07222ff4722adb7305455f6f27616b62b02cb6f9e",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1021/MW_s1021_U.npz": "d9a91ad95f520a261725763f022d74f73d18a070a7559089b48ad1a84fb73911",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1021/MW_s1021_W.npz": "8ffbcc67bc9f39be95192cfedc1d5588a136a4279172757a20aee9eea27d957d"
+      }
+    },
+    "s1023": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1023",
+      "dose_multiplier": 2.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T21:07:09.583339+00:00",
+      "finished_utc": "2026-11-26T21:09:43.985484+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "1408bb6faada0537e69d848b79ad46bb9bbfaae0ec7b796e6d0f5a0d74d1f9ea",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "bcd3969229da13c02161e18dac1f3abcbfb0d7572e3309dd7b7c0e1a092a3dbd",
+        "9e037c58eda876647635ff3e5c7e465afa290dd6a5da0994b0b288622b868e5f",
+        "58116d519d261410ffa009cd419e2cd98f8e2b2c21a11e82ac7bc8bcc1cd7fdd",
+        "9e078aebf1a4cebb4c8b1c6946d63bfdefce880a8025d5c286760f43269d46ab"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1023/MW_s1023_B.npz": "6a6a0ad62d114c273bae35546963757247122a5da3f1f740eaf5b3e7dd7e1467",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1023/MW_s1023_U.npz": "77c0ff3bc35bddb0d4f69941fb377460cbbfa7a48446fed841950edaff609a4a",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s1023/MW_s1023_W.npz": "23f6b206c05367f411ea9768aaa73e52793bffe86d2b2372d02ceb149b8f8545"
+      }
+    },
+    "s456": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s456",
+      "dose_multiplier": 1.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T21:09:44.186483+00:00",
+      "finished_utc": "2026-11-26T21:12:18.396624+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "92e211fbb2f054c727342f47f64c2ecd1d60960c025cc00c6adb7e93a7c3a08a",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "d86f21835bf150ce930d5993a527085d60010a40d25a031ef02a28e0219e3c90",
+        "85561ca3a5c9db9bd00b259d26e365bc9e3d4c2441a38dfede5c6d79ae6a65d8",
+        "e13300b42a3260c34fa9216ab965705a5a9afb01bb5cf1095e1834dbbed649a6",
+        "5f55fc529258c35dc787a142782661dfacf407b6018b1a55f814acab12ca6715"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s456/MW_s456_B.npz": "b8e3fb2baaca664e95eee6b695f5f2c593f3b04fc86054fb68f4f4e0c6044496",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s456/MW_s456_U.npz": "85c03652d33eab1cd3ecc44c6e21fd203471b631b8f1f69b17c09941978573cd",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s456/MW_s456_W.npz": "45d585f2e160c207644d6218552cf501864ba1ce6098d67732c3486e310d278e"
+      }
+    },
+    "s7": {
+      "cell": "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s7",
+      "dose_multiplier": 2.0,
+      "exit_code": 0,
+      "started_utc": "2026-11-26T21:12:18.596623+00:00",
+      "finished_utc": "2026-11-26T21:14:52.170778+00:00",
+      "full_cell_K_count_and_max_error": [
+        214958080.0,
+        0.0
+      ],
+      "command_hash": "4659b3a2bd9b08773235cc06579ed5043a5488fbff28c19630f2f13cf99ed67a",
+      "command_equal_every_substep": true,
+      "command_calls_MD_cells_Erev_broadcast_error": [
+        3280.0,
+        256.0,
+        -0.025,
+        0.0
+      ],
+      "donor_sha256_batches": [
+        "f43d8934013e9f421ba2af665c17c0b9aa1aec434f140a217a90e41b9971e160",
+        "85f2ce044c1fb17273c0620d59ac77f4e77baafc8073bd390770e87722f2be79",
+        "bf8cea1e1d936e8de6702051f50c75161fabd26c8f4f2d4fac2f6469a8309a0f",
+        "44d1fb584c8b7554c87615a1633e5752053408be7b3748474dc3a0a48149995f"
+      ],
+      "zero_matching_WU_WB_arrays": null,
+      "raw_files": {
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s7/MW_s7_B.npz": "21fc97ed275e1aab3e3b33ce91b3751f74124c3238fa9d6f5d2938f07eb46ec9",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s7/MW_s7_U.npz": "4ab53c18a29fff3cc14f5775f6e595a6c1e1d96d63cc636afd5c841cb4b00e75",
+        "/var/tmp/alexdoran_paper1_l4_pvseq_20261126/D4_FINITE_RELEASE_HOLD/s7/MW_s7_W.npz": "f6ad66545992fc119d9b2ab30bb01ede1cbc7a2e0ce85184070377db821387f0"
+      }
+    }
+  },
+  "parity_requirement": "C74 original free and finite-release arms must match on every network before scoring"
+}

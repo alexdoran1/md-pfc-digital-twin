@@ -1,0 +1,331 @@
+{
+  "s1003": {
+    "EE_off": {
+      "dprime": 1.8979867670138901,
+      "criterion": 1.0980848219971815,
+      "balanced": 69.96574504526548,
+      "look": 95.90163934426229,
+      "listen": 44.02985074626866,
+      "wrong_stream": 30.078125,
+      "ignored_stronger": 30.078125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 1.171875
+    },
+    "healthy": {
+      "dprime": 4.176986285107502,
+      "criterion": 0.5581261966548913,
+      "balanced": 96.19525324198679,
+      "look": 98.36065573770492,
+      "listen": 94.02985074626866,
+      "wrong_stream": 3.125,
+      "ignored_stronger": 3.125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_full": {
+      "dprime": 4.176986285107502,
+      "criterion": 0.5581261966548913,
+      "balanced": 96.19525324198679,
+      "look": 98.36065573770492,
+      "listen": 94.02985074626866,
+      "wrong_stream": 3.125,
+      "ignored_stronger": 3.125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_cue": {
+      "dprime": 3.3989506351637995,
+      "criterion": 0.9471440216267426,
+      "balanced": 87.9862980181062,
+      "look": 98.36065573770492,
+      "listen": 77.61194029850746,
+      "wrong_stream": 11.71875,
+      "ignored_stronger": 11.71875,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "discordant_cue_vs_healthy": 24
+  },
+  "s1010": {
+    "EE_off": {
+      "dprime": 1.6907736823903652,
+      "criterion": -0.9885277946207316,
+      "balanced": 70.26547589919255,
+      "look": 44.26229508196721,
+      "listen": 96.26865671641791,
+      "wrong_stream": 28.125,
+      "ignored_stronger": 28.125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.390625
+    },
+    "healthy": {
+      "dprime": 2.450742853291707,
+      "criterion": -0.4377092052119444,
+      "balanced": 86.28578419378516,
+      "look": 77.04918032786885,
+      "listen": 95.52238805970148,
+      "wrong_stream": 12.5,
+      "ignored_stronger": 12.5,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_full": {
+      "dprime": 2.450742853291707,
+      "criterion": -0.4377092052119444,
+      "balanced": 86.28578419378516,
+      "look": 77.04918032786885,
+      "listen": 95.52238805970148,
+      "wrong_stream": 12.5,
+      "ignored_stronger": 12.5,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_cue": {
+      "dprime": 2.4917703452110076,
+      "criterion": -1.040662778705477,
+      "balanced": 77.53241986787374,
+      "look": 56.557377049180324,
+      "listen": 98.50746268656717,
+      "wrong_stream": 20.3125,
+      "ignored_stronger": 20.3125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 1.171875
+    },
+    "discordant_cue_vs_healthy": 37
+  },
+  "s1012": {
+    "EE_off": {
+      "dprime": 1.326777002482245,
+      "criterion": 0.18114028640319935,
+      "balanced": 74.49229263518473,
+      "look": 80.32786885245902,
+      "listen": 68.65671641791045,
+      "wrong_stream": 25.78125,
+      "ignored_stronger": 25.78125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.0
+    },
+    "healthy": {
+      "dprime": 3.3286297710487274,
+      "criterion": 0.3827633199797629,
+      "balanced": 93.13677514068999,
+      "look": 96.72131147540983,
+      "listen": 89.55223880597015,
+      "wrong_stream": 5.859375,
+      "ignored_stronger": 5.859375,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 1.171875
+    },
+    "EE_full": {
+      "dprime": 3.3286297710487274,
+      "criterion": 0.3827633199797629,
+      "balanced": 93.13677514068999,
+      "look": 96.72131147540983,
+      "listen": 89.55223880597015,
+      "wrong_stream": 5.859375,
+      "ignored_stronger": 5.859375,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 1.171875
+    },
+    "EE_cue": {
+      "dprime": 2.609475566315544,
+      "criterion": 1.3418815560508703,
+      "balanced": 73.8438952777098,
+      "look": 99.18032786885246,
+      "listen": 48.507462686567166,
+      "wrong_stream": 26.953125,
+      "ignored_stronger": 26.953125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.390625
+    },
+    "discordant_cue_vs_healthy": 59
+  },
+  "s1013": {
+    "EE_off": {
+      "dprime": 1.1193562107281687,
+      "criterion": -0.9133600759417541,
+      "balanced": 64.67457793002202,
+      "look": 36.0655737704918,
+      "listen": 93.28358208955224,
+      "wrong_stream": 33.984375,
+      "ignored_stronger": 33.984375,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.0
+    },
+    "healthy": {
+      "dprime": 2.5208438158466224,
+      "criterion": 0.05910844399298554,
+      "balanced": 89.48495228774162,
+      "look": 90.1639344262295,
+      "listen": 88.80597014925374,
+      "wrong_stream": 10.15625,
+      "ignored_stronger": 10.15625,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.390625
+    },
+    "EE_full": {
+      "dprime": 2.5208438158466224,
+      "criterion": 0.05910844399298554,
+      "balanced": 89.48495228774162,
+      "look": 90.1639344262295,
+      "listen": 88.80597014925374,
+      "wrong_stream": 10.15625,
+      "ignored_stronger": 10.15625,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.390625
+    },
+    "EE_cue": {
+      "dprime": 2.060466680706982,
+      "criterion": -1.2563146109574899,
+      "balanced": 70.11866895033032,
+      "look": 40.98360655737705,
+      "listen": 99.25373134328358,
+      "wrong_stream": 28.515625,
+      "ignored_stronger": 28.515625,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.0
+    },
+    "discordant_cue_vs_healthy": 75
+  },
+  "s1014": {
+    "EE_off": {
+      "dprime": 1.4730381813058384,
+      "criterion": -0.7365190906529192,
+      "balanced": 71.26865671641791,
+      "look": 50.0,
+      "listen": 92.53731343283582,
+      "wrong_stream": 27.34375,
+      "ignored_stronger": 27.34375,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.390625
+    },
+    "healthy": {
+      "dprime": 4.0848403323187075,
+      "criterion": 0.20850553034343977,
+      "balanced": 97.27795448984585,
+      "look": 97.54098360655738,
+      "listen": 97.01492537313433,
+      "wrong_stream": 1.953125,
+      "ignored_stronger": 1.953125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_full": {
+      "dprime": 4.0848403323187075,
+      "criterion": 0.20850553034343977,
+      "balanced": 97.27795448984585,
+      "look": 97.54098360655738,
+      "listen": 97.01492537313433,
+      "wrong_stream": 1.953125,
+      "ignored_stronger": 1.953125,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_cue": {
+      "dprime": 3.7379116802666466,
+      "criterion": 0.03504120431740909,
+      "balanced": 96.86811842427208,
+      "look": 96.72131147540983,
+      "listen": 97.01492537313433,
+      "wrong_stream": 2.734375,
+      "ignored_stronger": 2.734375,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.390625
+    },
+    "discordant_cue_vs_healthy": 8
+  },
+  "s1015": {
+    "EE_off": {
+      "dprime": 1.9439783549385052,
+      "criterion": 0.5104954832510944,
+      "balanced": 79.52043063371667,
+      "look": 92.62295081967213,
+      "listen": 66.4179104477612,
+      "wrong_stream": 19.921875,
+      "ignored_stronger": 19.921875,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 1.171875
+    },
+    "healthy": {
+      "dprime": 4.590981015937446,
+      "criterion": 0.35112883123991945,
+      "balanced": 98.06092488377783,
+      "look": 98.36065573770492,
+      "listen": 97.76119402985076,
+      "wrong_stream": 1.171875,
+      "ignored_stronger": 1.171875,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_full": {
+      "dprime": 4.590981015937446,
+      "criterion": 0.35112883123991945,
+      "balanced": 98.06092488377783,
+      "look": 98.36065573770492,
+      "listen": 97.76119402985076,
+      "wrong_stream": 1.171875,
+      "ignored_stronger": 1.171875,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 0.78125
+    },
+    "EE_cue": {
+      "dprime": 3.97157702810162,
+      "criterion": 0.6608308251578323,
+      "balanced": 93.9931490090531,
+      "look": 99.18032786885246,
+      "listen": 88.80597014925374,
+      "wrong_stream": 4.6875,
+      "ignored_stronger": 4.6875,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 1.5625
+    },
+    "discordant_cue_vs_healthy": 13
+  },
+  "s1016": {
+    "EE_off": {
+      "dprime": 1.3618342864257682,
+      "criterion": -0.4128113493345754,
+      "balanced": 71.59897235135796,
+      "look": 57.377049180327866,
+      "listen": 85.82089552238806,
+      "wrong_stream": 25.78125,
+      "ignored_stronger": 25.390625,
+      "ignored_weaker": 0.390625,
+      "wrong_side_same_stream": 1.953125
+    },
+    "healthy": {
+      "dprime": 3.0329371113685957,
+      "criterion": -0.14661207617350025,
+      "balanced": 91.24051871788598,
+      "look": 87.70491803278688,
+      "listen": 94.77611940298507,
+      "wrong_stream": 6.25,
+      "ignored_stronger": 6.25,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 2.34375
+    },
+    "EE_full": {
+      "dprime": 3.0329371113685957,
+      "criterion": -0.14661207617350025,
+      "balanced": 91.24051871788598,
+      "look": 87.70491803278688,
+      "listen": 94.77611940298507,
+      "wrong_stream": 6.25,
+      "ignored_stronger": 6.25,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 2.34375
+    },
+    "EE_cue": {
+      "dprime": 2.9674476490730486,
+      "criterion": -0.8028241267744566,
+      "balanced": 85.28260337655982,
+      "look": 71.31147540983606,
+      "listen": 99.25373134328358,
+      "wrong_stream": 12.109375,
+      "ignored_stronger": 12.109375,
+      "ignored_weaker": 0.0,
+      "wrong_side_same_stream": 1.953125
+    },
+    "discordant_cue_vs_healthy": 27
+  }
+}

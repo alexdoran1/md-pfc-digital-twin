@@ -1,0 +1,221 @@
+{
+ "audit": "Independent CPU reanalysis of dose calibration from archived trial choices and fields; November 26 2026",
+ "code": "889af53e033aa58425d7a1be168d8b507166f0b7711ce89d47192cd2e1d4bd4b",
+ "max_contrast_error": 2.842170943040401e-14,
+ "max_field_shift_error": 1.0661457050531453e-06,
+ "max_summary_error": 1.4210854715202004e-14,
+ "method": "Calibration trials 1\u2013128 only, evaluation 129\u2013256 only. Confirmed seeds and masks, cross-arm trial identity, frozen-model fingerprints, correct C59 and C42 behavior comparator, every recorded CRC, dose histograms, signed markers, marker\u2013efficacy Spearman correlations and 10,000 draw paired bootstrap summaries. Gain used 300-sample segments, PV used independently convolved double-exponential excitatory/inhibitory currents and successive 1600-sample windows. SciPy periodogram used a symmetric Hann window and [1,8), [13,60) Hz masks. Sensitivity by four-by-four choice/label count and scipy.special.ndtri, +0.5 counts. Accuracy averaged by instructed modality.",
+ "ncrcs": 3092,
+ "nfiles": 364,
+ "npaired_contrasts": 984,
+ "npicks": 82,
+ "receipt": "f453d3d3a8364ed2672c3be5919b548a8a6ba3536cadee30d331c57d73b032e7",
+ "summary": {
+  "gain": {
+   "behavior": {
+    "off": 4,
+    "q100": 16,
+    "q25": 3
+   },
+   "n": 23,
+   "n_same_pick": 8,
+   "neural": {
+    "off": 1,
+    "q100": 12,
+    "q25": 1,
+    "q50": 9
+   },
+   "reference": "/var/tmp/alexdoran_paper1_finish_20261126/clock_results.json",
+   "reference_sha256": "18093ce56d0cd38fe58454c9780013e86b2f3717cd27acc22a1bc46924d3c85b",
+   "summary": {
+    "intact_behavior_minus_off": {
+     "balanced": [
+      -1.5721,
+      -5.0847,
+      0
+     ],
+     "dprime": [
+      -0.434,
+      -0.5676,
+      -0.0725
+     ],
+     "improved": 1,
+     "lost5": 8
+    },
+    "intact_neural_minus_behavior": {
+     "balanced": [
+      0,
+      0,
+      0.8475
+     ],
+     "dprime": [
+      0,
+      0,
+      0.1556
+     ],
+     "improved": 10,
+     "lost5": 2
+    },
+    "intact_neural_minus_off": {
+     "balanced": [
+      -2.4196,
+      -6.055,
+      0
+     ],
+     "dprime": [
+      -0.412,
+      -0.539,
+      -0.1672
+     ],
+     "improved": 3,
+     "lost5": 8
+    },
+    "lesion_behavior_minus_off": {
+     "balanced": [
+      5.3304,
+      1.5721,
+      10.1695
+     ],
+     "dprime": [
+      0.3282,
+      0.1098,
+      0.6325
+     ],
+     "improved": 16,
+     "lost5": 2
+    },
+    "lesion_neural_minus_behavior": {
+     "balanced": [
+      -0.8597,
+      -3.1442,
+      0
+     ],
+     "dprime": [
+      0,
+      -0.0568,
+      0
+     ],
+     "improved": 6,
+     "lost5": 5
+    },
+    "lesion_neural_minus_off": {
+     "balanced": [
+      3.8565,
+      0.2456,
+      5.3304
+     ],
+     "dprime": [
+      0.3282,
+      0.1456,
+      0.6325
+     ],
+     "improved": 18,
+     "lost5": 1
+    }
+   }
+  },
+  "pv": {
+   "behavior": {
+    "R0p25": 2,
+    "R1": 10,
+    "R2": 5,
+    "W": 1
+   },
+   "n": 18,
+   "n_same_pick": 11,
+   "neural": {
+    "R0p5": 1,
+    "R1": 9,
+    "R2": 8
+   },
+   "reference": "/var/tmp/alexdoran_mdrel_20261125/REL_ROSTER_20261125.json",
+   "reference_sha256": "d113d114c916bae917ca3573109d7ac2ce8c5c02970f65db5ad379a0c689f5f4",
+   "summary": {
+    "intact_behavior_minus_off": {
+     "balanced": [
+      -6.5279,
+      -12.2267,
+      -2.9047
+     ],
+     "dprime": [
+      -0.6214,
+      -1.4741,
+      -0.3047
+     ],
+     "improved": 1,
+     "lost5": 11
+    },
+    "intact_neural_minus_behavior": {
+     "balanced": [
+      0,
+      -3.6232,
+      0
+     ],
+     "dprime": [
+      0,
+      -0.441,
+      0
+     ],
+     "improved": 2,
+     "lost5": 5
+    },
+    "intact_neural_minus_off": {
+     "balanced": [
+      -8.9904,
+      -21.383,
+      -4.2311
+     ],
+     "dprime": [
+      -0.7939,
+      -1.9205,
+      -0.4477
+     ],
+     "improved": 0,
+     "lost5": 12
+    },
+    "lesion_behavior_minus_off": {
+     "balanced": [
+      11.8644,
+      5.5023,
+      15.7885
+     ],
+     "dprime": [
+      1.0562,
+      0.5618,
+      1.5088
+     ],
+     "improved": 16,
+     "lost5": 0
+    },
+    "lesion_neural_minus_behavior": {
+     "balanced": [
+      0,
+      -0.3685,
+      0
+     ],
+     "dprime": [
+      0,
+      0,
+      0
+     ],
+     "improved": 4,
+     "lost5": 3
+    },
+    "lesion_neural_minus_off": {
+     "balanced": [
+      11.6863,
+      7.2464,
+      15.3709
+     ],
+     "dprime": [
+      0.9191,
+      0.5588,
+      1.5216
+     ],
+     "improved": 15,
+     "lost5": 2
+    }
+   }
+  }
+ }
+}

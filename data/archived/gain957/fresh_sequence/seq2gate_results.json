@@ -1,0 +1,88 @@
+{
+ "s1001": {
+  "gain_half": {
+   "net": "s1001",
+   "state": "gain_half",
+   "seed": 97526000,
+   "coherence": 0.65,
+   "off_hz": 7.547266967594624,
+   "small_hz": 8.616759069263935,
+   "seconds": 240.83698177337646,
+   "finite_gain_currents_rates_and_fields": true
+  },
+  "healthy": {
+   "net": "s1001",
+   "state": "healthy",
+   "seed": 97526000,
+   "coherence": 0.65,
+   "off_hz": 7.587498053908348,
+   "small_hz": 8.67164433002472,
+   "seconds": 256.9804208278656,
+   "finite_gain_currents_rates_and_fields": true
+  },
+  "gain_hold": {
+   "seconds": 196.8694865750149,
+   "audit": {
+    "trial_steps": 209920,
+    "full_vector_and_offtarget_max_abs_error": [
+     0.0,
+     0.0
+    ],
+    "gain_hook_calls_per_four_batches": 3280,
+    "command_q_U_B": [
+     4889.59912109375,
+     4889.59912109375
+    ],
+    "intended_kick_U_B": [
+     0.47797614336013794,
+     0.47797614336013794
+    ],
+    "source_control_matches": true,
+    "two_self_replays_passed": true
+   }
+  }
+ },
+ "s1003": {
+  "gain_half": {
+   "net": "s1003",
+   "state": "gain_half",
+   "seed": 97526000,
+   "coherence": 0.65,
+   "off_hz": 8.341030962765217,
+   "small_hz": 9.458941966295242,
+   "seconds": 210.29088592529297,
+   "finite_gain_currents_rates_and_fields": true
+  },
+  "healthy": {
+   "net": "s1003",
+   "state": "healthy",
+   "seed": 97526000,
+   "coherence": 0.65,
+   "off_hz": 8.579775132238865,
+   "small_hz": 9.757539443671703,
+   "seconds": 202.20952320098877,
+   "finite_gain_currents_rates_and_fields": true
+  },
+  "gain_hold": {
+   "seconds": 187.0502546709031,
+   "audit": {
+    "trial_steps": 209920,
+    "full_vector_and_offtarget_max_abs_error": [
+     0.0,
+     0.0
+    ],
+    "gain_hook_calls_per_four_batches": 3280,
+    "command_q_U_B": [
+     4889.59912109375,
+     4889.59912109375
+    ],
+    "intended_kick_U_B": [
+     0.47797614336013794,
+     0.47797614336013794
+    ],
+    "source_control_matches": true,
+    "two_self_replays_passed": true
+   }
+  }
+ }
+}

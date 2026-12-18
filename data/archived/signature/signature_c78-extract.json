@@ -1,0 +1,221 @@
+{
+ "n_states": 87,
+ "n_networks": 25,
+ "computed_features": [
+  "M_lr_beta/theta",
+  "M_lr_gamma/beta",
+  "M_lr_hgamma/beta",
+  "M_lr_slow/beta",
+  "M_share_alpha",
+  "M_share_beta",
+  "P_cv_rec",
+  "P_kurt",
+  "P_lr_alpha/theta",
+  "P_lr_beta/theta",
+  "P_lr_hgamma/theta",
+  "P_lr_slow/alpha",
+  "P_lr_slow/beta",
+  "P_lr_slow/hgamma",
+  "P_peakf",
+  "P_share_hgamma",
+  "P_share_slow",
+  "P_share_theta",
+  "PxM_envcorr_theta",
+  "PxM_lr_share_alpha",
+  "PxM_lr_share_theta"
+ ],
+ "healthy_half_sd": {
+  "s1001": [
+   88.06256103515625,
+   0.34699997305870056
+  ],
+  "s1002": [
+   92.47017669677734,
+   0.3700650632381439
+  ],
+  "s1003": [
+   108.7439193725586,
+   0.3523447513580322
+  ],
+  "s1004": [
+   87.80282592773438,
+   0.40234991908073425
+  ],
+  "s1009": [
+   88.35203552246094,
+   0.2945651412010193
+  ],
+  "s1010": [
+   94.9032211303711,
+   0.2862728536128998
+  ],
+  "s1011": [
+   81.28876495361328,
+   0.35039517283439636
+  ],
+  "s1012": [
+   68.66402435302734,
+   0.3708858788013458
+  ],
+  "s1013": [
+   67.2747573852539,
+   0.3456733822822571
+  ],
+  "s1014": [
+   81.30945587158203,
+   0.3115694522857666
+  ],
+  "s1015": [
+   73.36488342285156,
+   0.29927417635917664
+  ],
+  "s1016": [
+   88.33358001708984,
+   0.3024764060974121
+  ],
+  "s1017": [
+   80.3183822631836,
+   0.29671958088874817
+  ],
+  "s1018": [
+   68.64122772216797,
+   0.3494813144207001
+  ],
+  "s1019": [
+   100.00904083251953,
+   0.37543219327926636
+  ],
+  "s1020": [
+   90.00563049316406,
+   0.3024842143058777
+  ],
+  "s1021": [
+   90.06944274902344,
+   0.3479234576225281
+  ],
+  "s1022": [
+   71.91976165771484,
+   0.33847323060035706
+  ],
+  "s1023": [
+   70.86318969726562,
+   0.3253421485424042
+  ],
+  "s1024": [
+   91.38618469238281,
+   0.30192938446998596
+  ],
+  "s21": [
+   72.8075942993164,
+   0.34178391098976135
+  ],
+  "s404": [
+   90.77620697021484,
+   0.3318517506122589
+  ],
+  "s42": [
+   78.81505584716797,
+   0.3366868793964386
+  ],
+  "s456": [
+   86.2598876953125,
+   0.29745447635650635
+  ],
+  "s7": [
+   79.70995330810547,
+   0.3611554801464081
+  ]
+ },
+ "source_hashes": {
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1001/MW_s1001_gain_half_untreated.npz": "26f4c927647e035539e323ff0528b9d101f991579de137ab7370070af77c5995",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1001/MW_s1001_pv_output_hypo_untreated.npz": "7664eb74d09db102552cbd43d58c7b9be6e9e2800491828cb7c15d1c2ee9187b",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1001/MW_s1001_pyr_synaptic_gain_loss_untreated.npz": "9d24e7ebeccbc3c1b98bce4facf58b6731511cb8b3ee546bc99dfef70e4a7497",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1002/MW_s1002_gain_half_untreated.npz": "cd02883d0c31e0780c96a6b3c045822598608c659efc65453254dd5021d5c16a",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1002/MW_s1002_pyr_synaptic_gain_loss_untreated.npz": "3ef56000bfd2e4d5697813934f6eb28dc88c15f2298e5601fa7f3341e7b73ca6",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1003/MW_s1003_gain_half_untreated.npz": "c370b99462272bdd50a2fafc016cd7d3bc1e5b599ddf8ecfff4b33b9fadf80fb",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1003/MW_s1003_pv_output_hypo_untreated.npz": "1fbbf68bec5c1b216d1ca4dd3a3ad4ab5d7c51dcad790aec1f58dc3bc653502c",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1003/MW_s1003_pyr_synaptic_gain_loss_untreated.npz": "e322afe0545984f9e8a3f8da1f9ab92ada35633ae2c4a3cc5cb8dca6493efc6f",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1004/MW_s1004_gain_half_untreated.npz": "e2131ba06aec3e89298bf0d5db0393b004f86c0e5c949ed177a4f4e9f7960d4c",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1004/MW_s1004_pv_output_hypo_untreated.npz": "256aba985b1b176d6213bac0feaafc85276825fd928f96718da83348b50c002d",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1009/MW_s1009_gain_half_untreated.npz": "ad20a24d2fd0eeb60c667e33f97c494fcb9130f17d0981a73654592d95b57b6d",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1009/MW_s1009_pv_output_hypo_untreated.npz": "d4c0c3d1a31f34b0dae74e70f36bd3e21299a60c2f2e8e24a89386e607fe0f9c",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1010/MW_s1010_gain_half_untreated.npz": "2e868361be912410779fad7e846d3ef9bbb2fadfa07ebc829a142ffaa2f7b19f",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1010/MW_s1010_pyr_synaptic_gain_loss_untreated.npz": "9a718f5588968cff73fe06c7ab7e2d58d1f5c8760fe29326d067e3c50d703a8e",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1011/MW_s1011_pv_output_hypo_untreated.npz": "2bc1f99c32c7d296d45319f6210cb99f771c0e2dcc639a49a29970d6710eb548",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1011/MW_s1011_pyr_synaptic_gain_loss_untreated.npz": "764d3a3472414e77aaed5b91588d45149f587bc1af7a4a37c8a9162ff7405ca3",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1012/MW_s1012_gain_half_untreated.npz": "d53a1224daaa1206f800ad0296a34ff8a25ddb3600b65e725a7f5b3e2fe69b66",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1012/MW_s1012_pv_output_hypo_untreated.npz": "24e79d45d9a68f667b7255b9bba7574a0d005a4dd7bf69b1ce8e7a548291b068",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1012/MW_s1012_pyr_synaptic_gain_loss_untreated.npz": "6f28c1ca3a8163aae66dc18a5ce35fa2d26a377f739f81daa6061e01d6ec0ae3",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1013/MW_s1013_gain_half_untreated.npz": "99845150789fa143dd568da7a23632a40578527ab713f53174b5b1c79d628e45",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1013/MW_s1013_pv_output_hypo_untreated.npz": "8afb9bec2f6233614eee3cbf6e61ce13b10df8f1edac2be431fd6fe97e2205d5",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1013/MW_s1013_pyr_synaptic_gain_loss_untreated.npz": "98a26e3f780d6e38c81045f59e573572f5d5b3a17b98533e69420aa3ec35bb67",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1014/MW_s1014_gain_half_untreated.npz": "100214017c304e0857389805a1356f969389431ae8309cce5c6c2abf10ab9da7",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1014/MW_s1014_pv_output_hypo_untreated.npz": "4ec5ba95ffef7492457182f861501e4a57bf200bda2ab7efe42eb596a22cac88",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1014/MW_s1014_pyr_synaptic_gain_loss_untreated.npz": "35b8850a7b53beaeabb8e08130cfd2c828f2c7f0d41e0187322ec00744e97767",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1015/MW_s1015_gain_half_untreated.npz": "0acaa5ea6d527fae3dc5f94f4e80af6dbafcb459d83a7b6bdef75ca6dd990b92",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1015/MW_s1015_pv_output_hypo_untreated.npz": "62a4cda21cc8195a82620481cb3999b44ec3205d8799a4ff5684a04adb2502d2",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1015/MW_s1015_pyr_synaptic_gain_loss_untreated.npz": "0e00257aaf8ce64669f798020266d5e77e396a4734c9e3aaa37dba56f53ccae1",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1016/MW_s1016_gain_half_untreated.npz": "7dc6d42cc6f98c0e8b24669ad02311df3122227e07b4ffe6b8b3a78968533a79",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1016/MW_s1016_pv_output_hypo_untreated.npz": "bb0098039af6488c789a692c44aa39424f816637f789601c763674f766484e84",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1016/MW_s1016_pyr_synaptic_gain_loss_untreated.npz": "56578c55b4299a313d3d8b68fab1d560a673a9a9c8facfffd765ece8ffac6f5e",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1017/MW_s1017_gain_half_untreated.npz": "c0fc8a6aeb7bed211f16e7801584e8cccc4440ed2f7185098748558f784fe442",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1017/MW_s1017_pv_output_hypo_untreated.npz": "68fcab9946f4d9d6db4c06c1a3f4e13dd3368805a992bf68802f4780cb0f3138",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1017/MW_s1017_pyr_synaptic_gain_loss_untreated.npz": "2b074ca4db91dcbb4adcd05b5fe89eab5c811c118d1d8fe00309c0299da919c2",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1018/MW_s1018_gain_half_untreated.npz": "5de37692309d32886d99a0706dfade308ac6f21faf5a5e74facb5fcea8850b4f",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1018/MW_s1018_pv_output_hypo_untreated.npz": "230a93b8fd6eebe413a94770a8090862f25cf276ec78e6172869ec297b9da90d",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1018/MW_s1018_pyr_synaptic_gain_loss_untreated.npz": "7f82cfffbe85641f0f1e70e937149b0e742e29f5f7afbf035126ed06c21608dd",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1019/MW_s1019_gain_half_untreated.npz": "3bc46b8aa9b789b382c41c0feaff4bf953914dfd82f51ddb5e231b6692cd2dae",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1019/MW_s1019_pv_output_hypo_untreated.npz": "3df11e34587ff5456891e652c6b5cd9603519c53142caed90e130fcdc21abd14",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1019/MW_s1019_pyr_synaptic_gain_loss_untreated.npz": "a8043fb40bea438568175619e2c50cb98640b7b7bd09453abd2cdb443cbe8036",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1020/MW_s1020_gain_half_untreated.npz": "020dd8075d49c84115a170720c8ad2f14f8c0410af13afacc45c66fd150dff08",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1020/MW_s1020_pv_output_hypo_untreated.npz": "569ec961c6e0ee1e05536213d4678b1b51705da2f6ed89b88c05e7aef9c8d2ad",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1020/MW_s1020_pyr_synaptic_gain_loss_untreated.npz": "4a68b842905b44c21fbbcd99e7675ac0c1702e218c828c63cdb5ed27a3f6d3f5",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1021/MW_s1021_gain_half_untreated.npz": "e8e1063f1d96faa16e6d27d594ad63c47724f822352e96c8eae44356b0d0c297",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1021/MW_s1021_pv_output_hypo_untreated.npz": "247b54e76e5b17df1a6fbd78ef1bac909972862223c9e8e881ab3d9732919200",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1021/MW_s1021_pyr_synaptic_gain_loss_untreated.npz": "5e919d25c52905403dd72a45068567557058b7d54b83619bacdd0073ea1a86ca",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1022/MW_s1022_gain_half_untreated.npz": "8c5647e32d3ecbf9de1f2d6424b91384a5a2b2f0ef37d13c7d62d6d88db47941",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1022/MW_s1022_pyr_synaptic_gain_loss_untreated.npz": "5cfed46f3fa103f3bc13882c03cf61482352665b883683b8136b57ccf474199e",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1023/MW_s1023_gain_half_untreated.npz": "102b3c9b74c73c50f40193b826b98fb01be077fb4d347ba583c31391f2e1f6ff",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1023/MW_s1023_pv_output_hypo_untreated.npz": "6324c74a5d6796ab8f05f35b991498c1667462b8a984d6af6c4787cc20d3eb5d",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1023/MW_s1023_pyr_synaptic_gain_loss_untreated.npz": "1b612aba839b405db18332e4190c80612f3c32f8aae52fd82928a26455f022ce",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1024/MW_s1024_gain_half_untreated.npz": "cffceff81b0489e160b66215096c57e19391806aaddf35f8513eda86c2445aa2",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s21/MW_s21_gain_half_untreated.npz": "a5fdb14f724648dfae82ea819d5deac38dbc867e3ce3a6d2650825de373a7268",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s21/MW_s21_pyr_synaptic_gain_loss_untreated.npz": "ee128060796e368221275f20f3adb035d38931e743cc6c5ce77de6e9de0c642a",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s404/MW_s404_pyr_synaptic_gain_loss_untreated.npz": "e241cab17f8048ddae15b9074b6b7080e777d6215d8efc9c8383cc63bf18327a",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s42/MW_s42_gain_half_untreated.npz": "ede56639f6b555c3452c60f20b9c403101c29340aa9a3eabaf2a104a8b5b710e",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s456/MW_s456_gain_half_untreated.npz": "37ade975a7eaa853a50dfc9823a09931c91839bdbca05b90a8cdaf2c5244b3f2",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s456/MW_s456_pv_output_hypo_untreated.npz": "b4ddbbec0cb203db77a04b774cacf99126a4f1c99c6246fc23bdaba660024df4",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s456/MW_s456_pyr_synaptic_gain_loss_untreated.npz": "0ba4b4943b15ef57efafd121c0f4c3ad9454d8b82b6596ae634edb8e98767013",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s7/MW_s7_gain_half_untreated.npz": "b013530edba91716a49cef3eaee5c9f0c2359d97c01bfae555f66dc3a641f99a",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s7/MW_s7_pv_output_hypo_untreated.npz": "82d34cd1ba99480e02d23de2ff36b31bbc7d60252f1d8f3eb1085b87791470e9",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s7/MW_s7_pyr_synaptic_gain_loss_untreated.npz": "230bdd4df3fc93e3a75f4137f61e9c09c94144e6467e295943cf4c08f0b583c3",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1001/MW_s1001_healthy.npz": "053ddb8c9454e879cb59848ee8bbfc6d83225ef8063b7dd43592abf5fe741103",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1002/MW_s1002_healthy.npz": "d29effff70e2f963b00c4b86061b5d24ecf587e1017fa5a4739fe03cfe12cc17",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1003/MW_s1003_healthy.npz": "751598fe117fcb9a6e2564fa1464bc74f7ca2abeb755b874cd8c21e61672745f",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1004/MW_s1004_healthy.npz": "cfd3ff79261dfd65a0bde6603834459ba053f51bddd4b0a9db1b9657e5988d1f",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1009/MW_s1009_healthy.npz": "79eddbc84843a69bcced42d8c830006142e529bfb47500c19899345a4dce5efc",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1010/MW_s1010_healthy.npz": "64abf6cf1456a40534ebbba52232de8e9258e59cabe5258aa4890d2a62a3704e",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1011/MW_s1011_healthy.npz": "820f41071b2b5f3101a3e55684a67af471d43d6f156d9380e4223ff049fe3cdc",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1012/MW_s1012_healthy.npz": "924e4e87dfcf0ed99d87ac7b75f730f24ffa8a6033236727102b133c645bf92c",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1013/MW_s1013_healthy.npz": "3d1a5d11d6e68d63522f36e83c974b081bd20d0e0189629027ace462fb2a35d1",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1014/MW_s1014_healthy.npz": "1c1e4f66304136e357e5fd378cbb2177c4476ab13b40f2b5d46e8d21f203d7dc",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1015/MW_s1015_healthy.npz": "8f56f6212a5f9d90da76ba4d2bad7dcf7bf8492ee5554a4fc09e4ea70a4f48ce",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1016/MW_s1016_healthy.npz": "2f6f12e37f281088a114542f31abba694ee691fccf9c66b20f6833eb673ae6e8",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1017/MW_s1017_healthy.npz": "e1d58a6f4c81b4b24b574dd86d61c91c30e1ef3e01b7de92b74dbffcb1733c63",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1018/MW_s1018_healthy.npz": "15ccfa99bc4dc3f175a6528fd267ee38e05daad28fc09697613636372204539c",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1019/MW_s1019_healthy.npz": "2b0031bd3138179811594015e7e708c952fcdba4cd1f1df42b8ee4d83f1d454e",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1020/MW_s1020_healthy.npz": "f5d5dc253c4018782fff12510a4e325f7589a4a7a0de0bd754def354a52c122a",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1021/MW_s1021_healthy.npz": "88cb51cb53ad621bdf2834aaab79ff25f9b4bf0c8ee0aed3cdb3b361a5f27a5d",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1022/MW_s1022_healthy.npz": "71ad482fbd513d2f56ada3b9c9b6651effacce11d094758a739d6e201ec125d1",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1023/MW_s1023_healthy.npz": "ccf3fc2ac835b127d35b1eb8a610926269e8829848400b30c66e6a908f2fb413",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s1024/MW_s1024_healthy.npz": "d33708ba341d97758114a898e13a148206065278f8dad7697ddd506592905fcd",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s21/MW_s21_healthy.npz": "50e0e2ab3a4447d2393322403f156599e8a3818853387fc96d6dbee2298032f6",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s404/MW_s404_healthy.npz": "32b064e3a3040450c32bdf0e79193d4497aaae3b2acd3417c6d6b054bbf8ded6",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s42/MW_s42_healthy.npz": "d7f2d21bf59f437474c88467dc3dec617c314a8b9dbfda0186ead76b46c1edce",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s456/MW_s456_healthy.npz": "aa8768d14dcca04a60c22f5d7d559593836c2884dd78f33351111f444cc10159",
+  "/var/tmp/alexdoran_wholetrial_20261116/out/s7/MW_s7_healthy.npz": "d4ba6d3b859ea2d6b90b5700fe486def8b8cae43344a4e0ea4cee0f800558389"
+ },
+ "feature_owner_sha256": "b2840487852094a6afb69165e4e4a9e27e1cff13de771b3351a53fa4e93824c3",
+ "seconds": 1009.8043132275343,
+ "scorer_sha256": "f2007da28e79ae9eb6e07812757a0faaedda82c9a0c70f28004b15aa79674ce0"
+}
